@@ -41,6 +41,22 @@ a schema should be produced and maintained with ROMA for id values, autority lis
 * work-list.xml -- TEI corpus for each monastry
    * x:include `teiheader`from relevant manuscripts
    * naming of ids of manuscripts will follow on the monastry id structure
+* auth list, gazetteer, people, texts lists with collection of individual files
+
+## url design
+gazeteer.ScA.de
+canon.ScA.de
+manuscripts.ScA.de
+prosopography.ScA.de
+bibliography.ScA.de
+
+hypothetically ids could be
+
+gazeteer.ScA.de/place/1
+canon.ScA.de/work/1
+canon.ScA.de/LIT1001Homili
+canon.ScA.de/1 namespaced cScA:0001 or somthing similar
+prosopography.ScA.de/PRS1002Aaron
 
 ## Data
 * corpus 
@@ -52,6 +68,8 @@ a schema should be produced and maintained with ROMA for id values, autority lis
 * vocabulary
 
 ## Main views
+
+SEE PROJECT DESCRIPTION
 * Manuscript
    * all info in catalogue record
    * links to other entities referred to
