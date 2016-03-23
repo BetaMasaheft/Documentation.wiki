@@ -1,4 +1,4 @@
-# Name of Requirement
+# Export Mycore geo data to geoJSON
 
 ## Description
 
