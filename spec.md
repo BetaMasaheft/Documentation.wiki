@@ -5,28 +5,35 @@
 | ID   | Name | [Users](users) | [Priority](priority) | Status |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [APP1](APP1)| Login | Team | 1||
+| [APP2](APP2)| Add Data | Team | 1||
+| [APP3](APP3)| Edit Existing Data | Team | 1||
+| [APP4](APP4)| lookup ids of items in edit mode | Team | 1||
+| [APP5](APP5)| Compare draft and published status | Team | 1||
 
 ## Server
 
 | ID   | Name | [Users](users) | [Priority](priority) | Status |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [SER1](SERV1)| Production | Team | 1||
+| [SER1](SERV1)| Analyze and find best server for production | Team | 1||
+| [SER2](SERV2)| Setup server for production | Team | 1||
 
 ## Architecture
 
 | ID   | Name | [Users](users) | [Priority](priority) | Status |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [ARC1](ARC1)| TEI schema | Team | 1||
+| [ARC2](ARC2)| IDs and URIs structure | Team | 1||
+| [ARC3](ARC3)| Models design | Team | 1||
+| [ARC4](ARC4)| Validating Forms | Team | 1||
 
 ## Functional requirements
 
 ### Search
-
 | ID   | Name | [Users](users) | [Priority](priority) | Status |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [SRC1](SRC1)| Full Text Search | Team | 1||
 
-### Browse
+### Browse (views)
 | ID   | Name | [Users](users) | [Priority](priority) | Status |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [NAV1](NAV1)| Catalogue Browsing | Team | 1||
