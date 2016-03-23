@@ -1,4 +1,4 @@
-# Name of Requirement
+# Edit Text Critical Edition from Manuscript Transcription
 
 ## Description
 
