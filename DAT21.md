@@ -1,4 +1,4 @@
-# Name of Requirement
+# Export geo data to geoJSON Pleiades Schema
 
 ## Description
 
