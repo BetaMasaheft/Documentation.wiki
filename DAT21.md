@@ -8,9 +8,9 @@ Some initial work has been done to convert MyCore XML to something similar to th
 Currently the schema does not take altitude, which is recorded in the mycore data
 
 ## Implementation
-The transoform is operated by a simple XSLT. All data in MyCore needs to be downloaded and converted. The Place entity type must be also convertible when it has coordinates
+The transoform is operated by a simple XSLT. All data in MyCore needs to be downloaded and converted. The Place entity type must be also convertible when it has coordinates.
 
 ## Prerequisites
-Data needs to have coordinates.
+Data needs to have coordinates. Place data entity definition.
 
 [back to list](spec)
