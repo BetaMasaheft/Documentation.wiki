@@ -1,5 +1,4 @@
-# Name of Requirement
-
+# Show related resources from other projects
 ## Description
 
 ## Notes
