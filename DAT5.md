@@ -1,4 +1,4 @@
-# Name of Requirement
+# Avoid record duplication with duplicate suggestion tools
 
 ## Description
 
