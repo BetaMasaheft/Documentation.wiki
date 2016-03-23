@@ -1,4 +1,4 @@
-# Name of Requirement
+# Expose Images in IIIF
 
 ## Description
 
