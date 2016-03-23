@@ -78,6 +78,12 @@
 | [NAV19](NAV19)| Institution Browsing | Generic | 1||
 | [NAV20](NAV20)| Institution List View | Generic | 1||
 | [NAV21](NAV21)| Institution Record View | Generic | 1||
+| [NAV22](NAV22)| Browse Catalogue by Title | Generic | 1||
+| [NAV23](NAV23)| Browse Catalogue by Author | Generic | 1||
+| [NAV24](NAV24)| Browse Catalogue by Toponym | Generic | 1||
+| [NAV25](NAV25)| Browse Catalogue by Date | Generic | 1||
+| [NAV26](NAV26)| Visualize graph or related entities | Generic | 1||
+
 
 ## Design (GUI)
 
@@ -105,3 +111,9 @@
 | [DAT8](DAT8)| Import data from other catalogues | Team | 1||
 | [DAT9](DAT9)| Extract data from digitized printed catalogues | Team | 1||
 | [DAT10](DAT10)| Guidelines for cataloguers | Team | 1||
+| [DAT11](DAT11)| Expose Pelagios places annotations | Team | 1||
+| [DAT12](DAT12)| Expose SNAP:DRNG places annotations | Team | 1||
+| [DAT13](DAT13)| Expose GODOT dates and periods annotations | Team | 1||
+| [DAT14](DAT14)| Expose PROV text reuse annotations | Team | 1||
+| [DAT15](DAT15)| Include data in print publications | Team | 1||
+| [DAT16](DAT16)| Canonical DTS-URN citation scheme for texts | Team | 1||
