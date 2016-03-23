@@ -1,4 +1,4 @@
-# Name of Requirement
+# Export Mycore data to TEI
 
 ## Description
 
