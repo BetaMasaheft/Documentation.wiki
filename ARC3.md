@@ -14,7 +14,8 @@
 
 +
 Controlled Vocabularies and Biblio Auth files
-
+Controlled values lists follow the simple TEI taxonomy structure.
+Bibliography is in ZOTERO RDf
 ## Implementation
 
 ## Prerequisites
