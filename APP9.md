@@ -1,4 +1,4 @@
-# Name of Requirement
+# Cite record as publication
 
 ## Description
 
