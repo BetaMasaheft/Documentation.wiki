@@ -108,10 +108,12 @@
 | [GUI3](GUI3)| index | Generic | 1||
 | [GUI4](GUI4)| Navigation | Generic | 1||
 | [GUI5](GUI5)| Data Entry | Team | 1||
-| [GUI6](GUI6)| Map Layers | Generic | 1||
+| [GUI6](GUI6)| Project specific Map Layers | Generic | 5||
 | [GUI7](GUI7)| Mouse Over Named Entity popups | Generic | 1||
 | [GUI8](GUI8)| Visualize parallel versions of complex works | Generic | 1||
 | [GUI9](GUI9)| General Timeline | Generic | 1||
+| [GUI10](GUI10)| Images Viewer | Generic | 1||
+| [GUI11](GUI11)| Map Viewer | Generic | 1||
 
 ## Data Management 
 
