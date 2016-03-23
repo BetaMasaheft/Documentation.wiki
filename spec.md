@@ -116,8 +116,8 @@
 
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [DAT1](DAT1)| Bibliography | Team | 1||
-| [DAT2](DAT2)| Authority lists | Team | 1||
+| [DAT1](DAT1)| Bibliography | Team | 1|PROGRESS|
+| [DAT2](DAT2)| Authority lists in TEI | Team | 1|PROGRESS|
 | [DAT3](DAT3)| Collections Architecture | Team | 1||
 | [DAT4](DAT4)| Exports of files in XML, JSON | Team | 1||
 | [DAT5](DAT5)| Avoid record duplication with duplicate suggestion tools | Team | 5||
@@ -134,6 +134,6 @@
 | [DAT16](DAT16)| Canonical DTS-URN citation scheme for texts | Team | 1||
 | [DAT17](DAT17)| Align transcriptions from different manuscripts of a work | Team | 1||
 | [DAT18](DAT18)| Expose Images in IIIF | Team | 1||
-| [DAT19](DAT19)| Export Mycore data to TEI | Team | 1||
-| [DAT20](DAT20)| Export Mycore geo data to geoJSON | Team | 1||
-| [DAT21](DAT21)| Export geo data to geoJSON Pleiades Schema | Team | 1||
+| [DAT19](DAT19)| Export Mycore data to TEI | Team | 1|PROGRESS|
+| [DAT20](DAT20)| Export Mycore geo data to geoJSON | Team | 1|PROGRESS|
+| [DAT21](DAT21)| Export geo data to geoJSON Pleiades Schema | Team | 1|PROGRESS|
