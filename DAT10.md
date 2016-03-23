@@ -1,4 +1,4 @@
-# Name of Requirement
+# Guidelines for cataloguers
 
 ## Description
 
