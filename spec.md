@@ -134,3 +134,6 @@
 | [DAT16](DAT16)| Canonical DTS-URN citation scheme for texts | Team | 1||
 | [DAT17](DAT17)| Align transcriptions from different manuscripts of a work | Team | 1||
 | [DAT18](DAT18)| Expose Images in IIIF | Team | 1||
+| [DAT19](DAT19)| Export Mycore data to TEI | Team | 1||
+| [DAT20](DAT20)| Export Mycore geo data to geoJSON | Team | 1||
+| [DAT21](DAT21)| Export geo data to geoJSON Pleiades Schema | Team | 1||
