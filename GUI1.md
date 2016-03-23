@@ -1,4 +1,4 @@
-# Name of Requirement
+# CSS definition
 
 ## Description
 
