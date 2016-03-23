@@ -1,4 +1,4 @@
-# Name of Requirement
+# Anchor images to page numbers
 
 ## Description
 
