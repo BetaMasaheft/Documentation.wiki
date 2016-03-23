@@ -1,1 +1,1 @@
-To create new requirements please use this [template](templaterequirement)
+To create new requirements please use this [template](templaterequirement). For a new use case please use  this [template](templateusecase)
