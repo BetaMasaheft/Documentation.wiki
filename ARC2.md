@@ -11,6 +11,7 @@ In the XML files
 * with `locus` to specify the pages `@from` and `@to` whenever possible so the full structure is navigable also from search views
   * `@from` and `@to` should be used with stable values
 * using this markup should allow grouping of different types of production units
+
 ### URIs
 ??
 * gazeteer.ScA.de 
