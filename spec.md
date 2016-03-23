@@ -104,3 +104,4 @@
 | [DAT7](DAT7)| Anchor images to page numbers | Team | 1||
 | [DAT8](DAT8)| Import data from other catalogues | Team | 1||
 | [DAT9](DAT9)| Extract data from digitized printed catalogues | Team | 1||
+| [DAT10](DAT10)| Guidelines for cataloguers | Team | 1||
