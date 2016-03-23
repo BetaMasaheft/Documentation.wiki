@@ -12,7 +12,7 @@ There need to be several distinct entities
 * Person
 * Image
 
-Each of this will have a model and a view for a single record which includes data from other entities. Each dataset will be univocally identified.
+Each of this will have a [model](ARC3) and a view for a single record which includes data from other entities. Each dataset will be univocally identified.
 
 The Collections in the eXist db shall have a similar structure, whereas each collection also has a driver which facilitates dat access for visualization.
 
