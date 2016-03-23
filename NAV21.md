@@ -1,5 +1,4 @@
-# Name of Requirement
-
+# Institution Record View
 ## Description
 
 ## Notes
