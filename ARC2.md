@@ -3,6 +3,15 @@
 ## Description
 
 ## Notes
+### ids 
+IDS have a prefix, a numeric value and a quick identification string e.g. PRS10001Waldmei
+In the XML files
+* manuscript Structure and cesuras should be represented and identified in the `msDesc``msPart` `msItem` `msItemStruct`
+* `@xml:id` can be used on each element and values could follow Andrist et al. 2013
+* with `locus` to specify the pages `@from` and `@to` whenever possible so the full structure is navigable also from search views
+  * `@from` and `@to` should be used with stable values
+* using this markup should allow grouping of different types of production units
+### URIs
 ??
 * gazeteer.ScA.de 
 * canon.ScA.de 
