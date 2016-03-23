@@ -1,5 +1,4 @@
-# Name of Requirement
-
+# Expose Pelagios places annotations
 ## Description
 
 ## Notes
