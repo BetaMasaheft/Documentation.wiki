@@ -64,9 +64,9 @@
 | [NAV13](NAV13)| Auth. List Browsing | Generic | 1||
 | [NAV14](NAV14)| Auth. List List View | Generic | 1||
 | [NAV15](NAV15)| Auth. List Record View | Generic | 1||
-| [NAV13](NAV13)| Texts Browsing | Generic | 1||
-| [NAV14](NAV14)| Texts List View | Generic | 1||
-| [NAV15](NAV15)| Text Record View | Generic | 1||
+| [NAV16](NAV16)| Texts Browsing | Generic | 1||
+| [NAV17](NAV17)| Texts List View | Generic | 1||
+| [NAV18](NAV18)| Text Record View | Generic | 1||
 
 ## Design (GUI)
 
