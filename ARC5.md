@@ -1,4 +1,4 @@
-# Name of Requirement
+# Alignment of Authority lists
 
 ## Description
 
