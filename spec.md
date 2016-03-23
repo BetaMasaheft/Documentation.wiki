@@ -10,6 +10,9 @@
 | [APP4](APP4)| Lookup ids and Authority files of items in edit mode | Team | 1||
 | [APP5](APP5)| Compare draft and published status | Team | 1||
 | [APP6](APP6)| Public API | Team, Extra | 1||
+| [APP7](APP7)| Print PDF | Generic | 1||
+| [APP8](APP8)| Print EPUB | Generic | 1||
+| [APP9](APP9)| Cite record as publication | Generic | 1||
 
 ## Server
 
@@ -38,7 +41,10 @@
 | [SRC3](SRC3)| Simple Search | General | 1||
 | [SRC4](SRC4)| Advanced Search | General | 1||
 | [SRC5](SRC5)| Filter searches | General | 1||
-| [SRC6](SRC6)| Related Results | General | 1||
+| [SRC6](SRC6)| Facets in results lists | General | 1||
+| [SRC7](SRC7)| Related Results | General | 1||
+| [SRC8](SRC8)| Switch Keyboard for string search | General | 1||
+| [SRC8](SRC8)| Results list view | General | 1||
 
 ### Browse (views)
 | ID   | Name | [Users](users) | [Priority](priority) | Status |
@@ -64,13 +70,19 @@
 
 | ID   | Name | [Users](users) | [Priority](priority) | Status |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [GUI1](GUI1)| index | Generic | 1||
-| [GUI1](GUI1)| Navigation | Generic | 1||
-| [GUI1](GUI1)| Data Entry | Team | 1||
+| [GUI1](GUI1)| CSS definition | Generic | 1||
+| [GUI2](GUI2)| Interaction | Generic | 1||
+| [GUI3](GUI3)| index | Generic | 1||
+| [GUI4](GUI4)| Navigation | Generic | 1||
+| [GUI5](GUI5)| Data Entry | Team | 1||
+| [GUI6](GUI6)| Map Layers | Generic | 1||
+
 
 ## Data Management 
 
 | ID   | Name | [Users](users) | [Priority](priority) | Status |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [DAT1](DAT1)| bibliography | Team | 1||
+| [DAT2](DAT2)| Authority list | Team | 1||
+| [DAT2](DAT2)| Exports of files in XML, JSON | Team | 1||
 
