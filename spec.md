@@ -30,9 +30,9 @@
 
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [SER1](SERV1)| Analyze and find best server for production | Team | 1||
-| [SER2](SERV2)| Setup server for production | Team | 1||
-| [SER3](SERV3)| Make server IIIF ready (LORIS) | Team | 1||
+| [SER1](SER1)| Analyze and find best server for production | Team | 1||
+| [SER2](SER2)| Setup server for production | Team | 1||
+| [SER3](SER3)| Make server IIIF ready (LORIS) | Team | 1||
 
 ## Architecture
 
