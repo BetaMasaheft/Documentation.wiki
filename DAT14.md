@@ -1,4 +1,4 @@
-# Name of Requirement
+# Expose PROV text reuse annotations
 
 ## Description
 
