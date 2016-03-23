@@ -2,7 +2,7 @@
 
 # Application requirements
 
-| ID   | Name | [Users](users) | [Priority](priority) | Status |
+| ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [APP1](APP1)| Login | Team | 1||
 | [APP2](APP2)| Add Data | Team | 1||
@@ -27,7 +27,7 @@
 
 ## Server
 
-| ID   | Name | [Users](users) | [Priority](priority) | Status |
+| ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [SER1](SERV1)| Analyze and find best server for production | Team | 1||
 | [SER2](SERV2)| Setup server for production | Team | 1||
@@ -35,7 +35,7 @@
 
 ## Architecture
 
-| ID   | Name | [Users](users) | [Priority](priority) | Status |
+| ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [ARC1](ARC1)| TEI schema | Team | 1||
 | [ARC2](ARC2)| IDs and URIs structure | Team | 1||
@@ -46,7 +46,7 @@
 ## Functional requirements
 
 ### Search
-| ID   | Name | [Users](users) | [Priority](priority) | Status |
+| ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [SRC1](SRC1)| Full Text Search | General | 1||
 | [SRC2](SRC2)| Help menus for search | General | 1||
@@ -63,7 +63,7 @@
 | [SRC11](SRC11)| Save queries | General | 1||
 
 ### Browse (views)
-| ID   | Name | [Users](users) | [Priority](priority) | Status |
+| ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [NAV1](NAV1)| Catalogue Browsing | Generic | 1||
 | [NAV2](NAV2)| Catalogue List View (clavis) | Generic | 1||
@@ -100,7 +100,7 @@
 
 ## Design (GUI)
 
-| ID   | Name | [Users](users) | [Priority](priority) | Status |
+| ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [GUI1](GUI1)| CSS definition | Generic | 1||
 | [GUI2](GUI2)| Interaction | Generic | 1||
@@ -114,7 +114,7 @@
 
 ## Data Management 
 
-| ID   | Name | [Users](users) | [Priority](priority) | Status |
+| ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [DAT1](DAT1)| Bibliography | Team | 1||
 | [DAT2](DAT2)| Authority lists | Team | 1||
