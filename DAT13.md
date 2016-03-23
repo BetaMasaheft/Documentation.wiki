@@ -1,4 +1,4 @@
-# Name of Requirement
+# Expose GODOT dates and periods annotations
 
 ## Description
 
