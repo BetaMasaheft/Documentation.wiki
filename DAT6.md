@@ -1,4 +1,4 @@
-# Name of Requirement
+# Anchor images to parts of transcription
 
 ## Description
 
