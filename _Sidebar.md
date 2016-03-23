@@ -1,4 +1,10 @@
 * [Project requirements and specifications](spec)
-    * ff
+    * [Application Req & Func](spec#application-requirements)
+    * [Server](spec#server)
+    * [Architecture](spec#architecture)
+    * [Search](spec#search)
+    * [Browse](spec#browse-views)
+    * [Design](spec#design-gui)
+    * [Data](spec#data-management)
 * [Markup guidelines](guidelines)
 * [Boilerplate](Ideas)
