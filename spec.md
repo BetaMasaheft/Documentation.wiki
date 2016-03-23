@@ -24,6 +24,7 @@
 | [APP18](APP18)| Review and vet submitted contents before publication | Team | 1||
 | [APP19](APP19)| Report bugs | Team | 1||
 | [APP20](APP20)| Report uncatalogued data | Team | 1||
+| [APP21](APP21)| Data Languages | Team | 1||
 
 ## Server
 
