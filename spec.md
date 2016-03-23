@@ -17,6 +17,13 @@
 | [APP11](APP11)| Save results to personal account | Generic | 5||
 | [APP12](APP12)| Retrive results from personal account | Generic | 5||
 | [APP13](APP13)| Add notes to records | Generic | 1||
+| [APP14](APP14)| Treebanking annotation | Team | 1||
+| [APP15](APP15)| Align Transcription and Translation Text | Team | 1||
+| [APP16](APP16)| Edit Text Critical Edition from Manuscript Transcription | Team | 1||
+| [APP17](APP17)| Annotate images and align portions to text | Team | 1||
+| [APP18](APP18)| Review and vet submitted contents before publication | Team | 1||
+| [APP19](APP19)| Report bugs | Team | 1||
+| [APP20](APP20)| Report uncatalogued data | Team | 1||
 
 ## Server
 
@@ -24,6 +31,7 @@
 | ------------- | ------------- |------------- |------------- |------------- |
 | [SER1](SERV1)| Analyze and find best server for production | Team | 1||
 | [SER2](SERV2)| Setup server for production | Team | 1||
+| [SER3](SERV3)| Make server IIIF ready (LORIS) | Team | 1||
 
 ## Architecture
 
@@ -58,14 +66,16 @@
 | ID   | Name | [Users](users) | [Priority](priority) | Status |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [NAV1](NAV1)| Catalogue Browsing | Generic | 1||
-| [NAV2](NAV2)| Catalogue List View | Generic | 1||
+| [NAV2](NAV2)| Catalogue List View (clavis) | Generic | 1||
 | [NAV3](NAV3)| Catalogue Record View | Generic | 1||
 | [NAV4](NAV4)| Places Browsing | Generic | 1||
-| [NAV5](NAV5)| Places List View | Generic | 1||
+| [NAV5](NAV5)| Places List View (gazetteer) | Generic | 1||
 | [NAV6](NAV6)| Place Record View | Generic | 1||
 | [NAV7](NAV7)| People Browsing | Generic | 1||
-| [NAV8](NAV8)| People List View | Generic | 1||
-| [NAV9](NAV9)| Person Record View | Generic | 1||
+| [NAV8](NAV8)| People List View (Onomasticon) | Generic | 1||
+| [NAV9a](NAV9a)| Person Record View | Generic | 1||
+| [NAV9b](NAV9b)| Donor Record View | Generic | 1||
+| [NAV9c](NAV9c)| Copist Record View | Generic | 1||
 | [NAV10](NAV10)| Images Browsing | Generic | 1||
 | [NAV11](NAV11)| Images List View | Generic | 1||
 | [NAV12](NAV12)| Image Record View | Generic | 1||
@@ -82,7 +92,10 @@
 | [NAV23](NAV23)| Browse Catalogue by Author | Generic | 1||
 | [NAV24](NAV24)| Browse Catalogue by Toponym | Generic | 1||
 | [NAV25](NAV25)| Browse Catalogue by Date | Generic | 1||
-| [NAV26](NAV26)| Visualize graph or related entities | Generic | 1||
+| [NAV26](NAV26)| Browse Catalogue by object characteristics | Generic | 1||
+| [NAV27](NAV27)| Visualize graph or related entities | Generic | 1||
+| [NAV28](NAV28)| Show related resources from other projects | Generic | 1||
+| [NAV29](NAV29)| View Full Bibliography | Generic | 1||
 
 
 ## Design (GUI)
@@ -95,7 +108,9 @@
 | [GUI4](GUI4)| Navigation | Generic | 1||
 | [GUI5](GUI5)| Data Entry | Team | 1||
 | [GUI6](GUI6)| Map Layers | Generic | 1||
-
+| [GUI7](GUI7)| Mouse Over Named Entity popups | Generic | 1||
+| [GUI8](GUI8)| Visualize parallel versions of complex works | Generic | 1||
+| [GUI9](GUI9)| General Timeline | Generic | 1||
 
 ## Data Management 
 
@@ -117,3 +132,5 @@
 | [DAT14](DAT14)| Expose PROV text reuse annotations | Team | 1||
 | [DAT15](DAT15)| Include data in print publications | Team | 1||
 | [DAT16](DAT16)| Canonical DTS-URN citation scheme for texts | Team | 1||
+| [DAT17](DAT17)| Align transcriptions from different manuscripts of a work | Team | 1||
+| [DAT18](DAT18)| Expose Images in IIIF | Team | 1||
