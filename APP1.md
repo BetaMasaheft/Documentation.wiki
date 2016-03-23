@@ -1,15 +1,10 @@
-## Goal
-
-## Main Actor
-
 ## Description
 
-### related user stories
+## Notes
 
-## Preconditions
+## Implementation
 
-## Basic Flow 
+## Prerequisites
 
-## Alternate Flow
 
-## Postconditions 
+[back to list](spec)
