@@ -1,4 +1,4 @@
-# Name of Requirement
+# Align Transcription and Translation Text
 
 ## Description
 
