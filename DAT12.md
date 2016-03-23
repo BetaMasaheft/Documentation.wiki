@@ -1,4 +1,4 @@
-# Name of Requirement
+# Expose SNAP:DRNG places annotations
 
 ## Description
 
