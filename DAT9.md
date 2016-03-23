@@ -1,4 +1,4 @@
-# Name of Requirement
+# Extract data from digitized printed catalogues
 
 ## Description
 
