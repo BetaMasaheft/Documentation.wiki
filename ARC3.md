@@ -10,6 +10,10 @@
 * Text
 * Place
 * Person
+* Image
+
++
+Controlled Vocabularies and Biblio Auth files
 
 ## Implementation
 
