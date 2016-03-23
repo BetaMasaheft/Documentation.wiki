@@ -31,7 +31,12 @@
 ### Search
 | ID   | Name | [Users](users) | [Priority](priority) | Status |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [SRC1](SRC1)| Full Text Search | Team | 1||
+| [SRC1](SRC1)| Full Text Search | General | 1||
+| [SRC2](SRC2)| Help menus for search | General | 1||
+| [SRC3](SRC3)| Simple Search | General | 1||
+| [SRC4](SRC4)| Advanced Search | General | 1||
+| [SRC5](SRC5)| Filter searches | General | 1||
+| [SRC6](SRC6)| Related Results | General | 1||
 
 ### Browse (views)
 | ID   | Name | [Users](users) | [Priority](priority) | Status |
