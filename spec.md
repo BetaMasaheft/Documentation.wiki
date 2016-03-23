@@ -67,7 +67,7 @@
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [NAV1](NAV1)| Catalogue Browsing | Generic | 1||
-| [NAV2](NAV2)| Catalogue List View (clavis) | Generic | 1||
+| [NAV2](NAV2)| Catalogue List View | Generic | 1||
 | [NAV3](NAV3)| Catalogue Record View | Generic | 1||
 | [NAV4](NAV4)| Places Browsing | Generic | 1||
 | [NAV5](NAV5)| Places List View (gazetteer) | Generic | 1||
@@ -84,7 +84,7 @@
 | [NAV14](NAV14)| Auth. List List View | Generic | 1||
 | [NAV15](NAV15)| Auth. List Record View | Generic | 1||
 | [NAV16](NAV16)| Texts Browsing | Generic | 1||
-| [NAV17](NAV17)| Texts List View | Generic | 1||
+| [NAV17](NAV17)| Texts List View (clavis) | Generic | 1||
 | [NAV18](NAV18)| Text Record View | Generic | 1||
 | [NAV19](NAV19)| Institution Browsing | Generic | 1||
 | [NAV20](NAV20)| Institution List View | Generic | 1||
