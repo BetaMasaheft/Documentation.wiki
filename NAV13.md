@@ -1,4 +1,4 @@
-# Name of Requirement
+# Auth. List Browsing
 
 ## Description
 
