@@ -2,6 +2,6 @@ Welcome to the ScAthiop wiki!
 
 [Project requirements and specifications](spec)
 
-Markup guidelines
+[Markup guidelines](guidelines)
 
-Boilerplate
+[Boilerplate](Ideas)
