@@ -54,17 +54,19 @@
 | [NAV3](NAV3)| Catalogue Record View | Generic | 1||
 | [NAV4](NAV4)| Places Browsing | Generic | 1||
 | [NAV5](NAV5)| Places List View | Generic | 1||
-| [NAV6](NAV6)| Places Record View | Generic | 1||
+| [NAV6](NAV6)| Place Record View | Generic | 1||
 | [NAV7](NAV7)| People Browsing | Generic | 1||
 | [NAV8](NAV8)| People List View | Generic | 1||
-| [NAV9](NAV9)| People Record View | Generic | 1||
+| [NAV9](NAV9)| Person Record View | Generic | 1||
 | [NAV10](NAV10)| Images Browsing | Generic | 1||
 | [NAV11](NAV11)| Images List View | Generic | 1||
-| [NAV12](NAV12)| Images Record View | Generic | 1||
+| [NAV12](NAV12)| Image Record View | Generic | 1||
 | [NAV13](NAV13)| Auth. List Browsing | Generic | 1||
 | [NAV14](NAV14)| Auth. List List View | Generic | 1||
 | [NAV15](NAV15)| Auth. List Record View | Generic | 1||
-
+| [NAV13](NAV13)| Texts Browsing | Generic | 1||
+| [NAV14](NAV14)| Texts List View | Generic | 1||
+| [NAV15](NAV15)| Text Record View | Generic | 1||
 
 ## Design (GUI)
 
@@ -83,6 +85,7 @@
 | ID   | Name | [Users](users) | [Priority](priority) | Status |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [DAT1](DAT1)| bibliography | Team | 1||
-| [DAT2](DAT2)| Authority list | Team | 1||
-| [DAT2](DAT2)| Exports of files in XML, JSON | Team | 1||
+| [DAT2](DAT2)| Authority lists | Team | 1||
+| [DAT3](DAT3)| Collections Architecture | Team | 1||
+| [DAT4](DAT4)| Exports of files in XML, JSON | Team | 1||
 
