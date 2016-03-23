@@ -1,4 +1,4 @@
-# Name of Requirement
+# Authority lists in TEI
 
 ## Description
 
