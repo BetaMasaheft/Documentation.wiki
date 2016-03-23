@@ -37,5 +37,10 @@
 | ------------- | ------------- |------------- |------------- |------------- |
 | [GUI1](GUI1)| index | Team | 1||
 
+## Data Management 
+
+| ID   | Name | [Users](users) | [Priority](priority) | Status |
+| ------------- | ------------- |------------- |------------- |------------- |
+| [DAT1](DAT1)| bibliography | Team | 1||
 
 
