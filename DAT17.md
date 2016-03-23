@@ -1,4 +1,4 @@
-# Name of Requirement
+# Align transcriptions from different manuscripts of a work
 
 ## Description
 
