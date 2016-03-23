@@ -1,4 +1,4 @@
-# Name of Requirement
+# People's names List View (Onomasticon)
 
 ## Description
 
