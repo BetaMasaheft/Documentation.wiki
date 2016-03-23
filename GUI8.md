@@ -1,4 +1,4 @@
-# Name of Requirement
+# Visualize parallel versions of complex works
 
 ## Description
 
