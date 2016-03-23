@@ -1,4 +1,4 @@
-# Name of Requirement
+# Image Record View
 
 ## Description
 
