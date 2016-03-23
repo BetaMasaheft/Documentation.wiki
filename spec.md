@@ -59,9 +59,9 @@
 | [SRC8](SRC8)| Switch Keyboard for string search | General | 1||
 | [SRC8](SRC8)| Results list view | General | 1||
 | [SRC9](SRC9)| Export Results list | General | 1||
-| [SRC9](SRC9)| View/Download source file for record | General | 1||
-| [SRC10](SRC10)| Search from Map | General | 1||
-| [SRC11](SRC11)| Save queries | General | 1||
+| [SRC10](SRC10)| View/Download source file for record | General | 1||
+| [SRC11](SRC11)| Search from Map | General | 1||
+| [SRC11](SRC12)| Save queries | General | 1||
 
 ### Browse (views)
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
