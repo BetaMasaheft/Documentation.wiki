@@ -1,4 +1,4 @@
-# Name of Requirement
+# Facets in results lists
 
 ## Description
 
