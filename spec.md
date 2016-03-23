@@ -13,6 +13,9 @@
 | [APP7](APP7)| Print PDF | Generic | 1||
 | [APP8](APP8)| Print EPUB | Generic | 1||
 | [APP9](APP9)| Cite record as publication | Generic | 1||
+| [APP10](APP10)| Register Account | Generic | 5||
+| [APP11](APP11)| Save results to personal account | Generic | 5||
+| [APP12](APP12)| Retrive results from personal account | Generic | 5||
 
 ## Server
 
@@ -45,6 +48,9 @@
 | [SRC7](SRC7)| Related Results | General | 1||
 | [SRC8](SRC8)| Switch Keyboard for string search | General | 1||
 | [SRC8](SRC8)| Results list view | General | 1||
+| [SRC9](SRC9)| Export Results list | General | 1||
+| [SRC9](SRC9)| View/Download source file for record | General | 1||
+| [SRC10](SRC10)| Search from Map | General | 1||
 
 ### Browse (views)
 | ID   | Name | [Users](users) | [Priority](priority) | Status |
@@ -67,6 +73,9 @@
 | [NAV16](NAV16)| Texts Browsing | Generic | 1||
 | [NAV17](NAV17)| Texts List View | Generic | 1||
 | [NAV18](NAV18)| Text Record View | Generic | 1||
+| [NAV19](NAV19)| Institution Browsing | Generic | 1||
+| [NAV20](NAV20)| Institution List View | Generic | 1||
+| [NAV21](NAV21)| Institution Record View | Generic | 1||
 
 ## Design (GUI)
 
@@ -88,4 +97,5 @@
 | [DAT2](DAT2)| Authority lists | Team | 1||
 | [DAT3](DAT3)| Collections Architecture | Team | 1||
 | [DAT4](DAT4)| Exports of files in XML, JSON | Team | 1||
+| [DAT4](DAT4)| Avoid record duplication with duplicate suggestion tools | Team | 5||
 
