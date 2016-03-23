@@ -17,8 +17,8 @@ For the project one of these should be used only or a third group library.
 Handles used in the data should be usable for API calls to Zotero, e.g. univocally assigned, humanly readable, syntax inferable TAGs such as AuthorYEAR
 
 ## Progress
-* COMST bibliography in bespoke TEI converted to Zotero RDF importable in Zotero
-* .CLS style available
+* COMST bibliography in bespoke [TEI converted to Zotero](https://github.com/SChAth/ScAthiop/tree/master/biblio) [RDF importable in Zotero](https://github.com/SChAth/ScAthiop/blob/master/biblio/COMStZoteroBibl.xml). https://www.zotero.org/groups/comst/items
+* [.CLS style available](https://github.com/SChAth/ScAthiop/blob/master/biblio/hlces-hamburg.csl)
 
 
 [back to list](spec)
