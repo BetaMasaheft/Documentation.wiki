@@ -16,4 +16,9 @@ For the project one of these should be used only or a third group library.
 ## Prerequisites
 Handles used in the data should be usable for API calls to Zotero, e.g. univocally assigned, humanly readable, syntax inferable TAGs such as AuthorYEAR
 
+## Progress
+* COMST bibliography in bespoke TEI converted to Zotero RDF importable in Zotero
+* .CLS style available
+
+
 [back to list](spec)
