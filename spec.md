@@ -5,8 +5,8 @@
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [APP1](APP1)| Login | Team | 1||
-| [APP2](APP2)| Add Data | Team | 1||
-| [APP3](APP3)| Edit Existing Data | Team | 1||
+| [APP2](APP2)| Create and save Data | Team | 1||
+| [APP3](APP3)| Update and save existing Data | Team | 1||
 | [APP4](APP4)| Lookup ids and Authority files of items in edit mode | Team | 1||
 | [APP5](APP5)| Compare draft and published status | Team | 1||
 | [APP6](APP6)| Public API | Team, Extra | 1||
