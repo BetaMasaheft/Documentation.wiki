@@ -16,6 +16,7 @@
 | [APP10](APP10)| Register Account | Generic | 5||
 | [APP11](APP11)| Save results to personal account | Generic | 5||
 | [APP12](APP12)| Retrive results from personal account | Generic | 5||
+| [APP13](APP13)| Add notes to records | Generic | 1||
 
 ## Server
 
@@ -51,6 +52,7 @@
 | [SRC9](SRC9)| Export Results list | General | 1||
 | [SRC9](SRC9)| View/Download source file for record | General | 1||
 | [SRC10](SRC10)| Search from Map | General | 1||
+| [SRC11](SRC11)| Save queries | General | 1||
 
 ### Browse (views)
 | ID   | Name | [Users](users) | [Priority](priority) | Status |
@@ -93,9 +95,12 @@
 
 | ID   | Name | [Users](users) | [Priority](priority) | Status |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [DAT1](DAT1)| bibliography | Team | 1||
+| [DAT1](DAT1)| Bibliography | Team | 1||
 | [DAT2](DAT2)| Authority lists | Team | 1||
 | [DAT3](DAT3)| Collections Architecture | Team | 1||
 | [DAT4](DAT4)| Exports of files in XML, JSON | Team | 1||
-| [DAT4](DAT4)| Avoid record duplication with duplicate suggestion tools | Team | 5||
-
+| [DAT5](DAT5)| Avoid record duplication with duplicate suggestion tools | Team | 5||
+| [DAT6](DAT6)| Anchor images to parts of transcription | Team | 1||
+| [DAT7](DAT7)| Anchor images to page numbers | Team | 1||
+| [DAT8](DAT8)| Import data from other catalogues | Team | 1||
+| [DAT9](DAT9)| Extract data from digitized printed catalogues | Team | 1||
