@@ -1,4 +1,4 @@
-# Name of Requirement
+# Review and vet submitted contents before publication
 
 ## Description
 
