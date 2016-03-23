@@ -1,4 +1,4 @@
-# Name of Requirement
+# Compare draft and published status
 
 ## Description
 
