@@ -1,4 +1,4 @@
-# Name of Requirement
+# Lookup ids and Authority files of items in edit mode
 
 ## Description
 
