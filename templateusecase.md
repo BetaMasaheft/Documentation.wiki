@@ -14,4 +14,4 @@
 
 ## Postconditions 
 
-[back to list](spec)
+[back to list](stories)
