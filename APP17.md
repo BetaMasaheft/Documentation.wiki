@@ -1,4 +1,4 @@
-# Name of Requirement
+# Annotate images and align portions to text
 
 ## Description
 
