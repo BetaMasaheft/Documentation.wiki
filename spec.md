@@ -1,7 +1,10 @@
 # [User stories](stories)
 
 # Application requirements
-* [APP1 - Login](APP1)
+
+| ID   | Name | [Users](users) | [Priority](priority) |
+| ------------- | ------------- |------------- |------------- |
+| [APP1](APP1)| Login | Team | 1|
 
 ## Server
 
