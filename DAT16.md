@@ -1,4 +1,4 @@
-# Name of Requirement
+# Canonical DTS-URN citation scheme for texts
 
 ## Description
 
