@@ -1,4 +1,4 @@
-# Name of Requirement
+# Make server IIIF ready (LORIS)
 
 ## Description
 
