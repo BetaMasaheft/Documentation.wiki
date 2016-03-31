@@ -15,5 +15,7 @@ If you want to report an issue of any kind, please [update or open a ticket/issu
 ### Guidelines
 Cataloguers will find [Markup guidelines](guidelines) in this wiki which record project decisions on encoding within TEI guidelines. 
 
+### [CALENDAR](https://calendar.google.com/calendar/embed?src=umkrldas5ktnif8uvdl7l39uio%40group.calendar.google.com&ctz=Europe/Berlin)
+
 ### [Boilerplate](Ideas)
 Stick here anything you did not find a place for
