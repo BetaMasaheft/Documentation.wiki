@@ -42,7 +42,7 @@
 | [ARC2](ARC2)| IDs and URIs structure | Team | 1||
 | [ARC3](ARC3)| Models design | Team | 1||
 | [ARC4](ARC4)| Validating Forms | Team | 1||
-| [ARC5](ARC5)| Alignment of Authority lists | Team | 1||
+| [ARC5](ARC5)| Alignment of Authority lists | Team | 3||
 
 ## Functional requirements
 
@@ -50,12 +50,12 @@
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [SRC1](SRC1)| Full Text Search | General | 1||
-| [SRC2](SRC2)| Help menus for search | General | 1||
+| [SRC2](SRC2)| Help menus for search | General | 4||
 | [SRC3](SRC3)| Simple Search | General | 1||
 | [SRC4](SRC4)| Advanced Search | General | 1||
-| [SRC5](SRC5)| Filter searches | General | 1||
-| [SRC6](SRC6)| Facets in results lists | General | 1||
-| [SRC7](SRC7)| Related Results | General | 1||
+| [SRC5](SRC5)| Filter searches | General | 2||
+| [SRC6](SRC6)| Facets in results lists | General | 5||
+| [SRC7](SRC7)| Related Results | General | 3||
 | [SRC8](SRC8)| Switch Keyboard for string search | General | 1||
 | [SRC8](SRC8)| Results list view | General | 1||
 | [SRC9](SRC9)| Export Results list | General | 1||
