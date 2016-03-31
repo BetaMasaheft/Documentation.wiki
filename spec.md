@@ -7,24 +7,24 @@
 | [APP1](APP1)| Login | Team | 1||
 | [APP2](APP2)| Create and save Data | Team | 1||
 | [APP3](APP3)| Update and save existing Data | Team | 1||
-| [APP4](APP4)| Lookup ids and Authority files of items in edit mode | Team | 1||
-| [APP5](APP5)| Compare draft and published status | Team | 1||
-| [APP6](APP6)| Public API | Team, Extra | 1||
-| [APP7](APP7)| Print PDF | Generic | 1||
-| [APP8](APP8)| Print EPUB | Generic | 1||
-| [APP9](APP9)| Cite record as publication | Generic | 1||
+| [APP4](APP4)| Lookup ids and Authority files of items in edit mode | Team | 3||
+| [APP5](APP5)| Compare draft and published status | Team | 4||
+| [APP6](APP6)| Public API | Team, Extra | 5||
+| [APP7](APP7)| Print PDF | Generic | 5||
+| [APP8](APP8)| Print EPUB | Generic | 5||
+| [APP9](APP9)| Cite record as publication | Generic | 4||
 | [APP10](APP10)| Register Account | Generic | 5||
 | [APP11](APP11)| Save results to personal account | Generic | 5||
 | [APP12](APP12)| Retrive results from personal account | Generic | 5||
-| [APP13](APP13)| Add notes to records | Generic | 1||
-| [APP14](APP14)| Treebanking annotation | Team | 1||
-| [APP15](APP15)| Align Transcription and Translation Text | Team | 1||
-| [APP16](APP16)| Edit Text Critical Edition from Manuscript Transcription | Team | 1||
-| [APP17](APP17)| Annotate images and align portions to text | Team | 1||
-| [APP18](APP18)| Review and vet submitted contents before publication | Team | 1||
-| [APP19](APP19)| Report bugs | Team | 1||
-| [APP20](APP20)| Report uncatalogued data | Team | 1||
-| [APP21](APP21)| Data Languages | Team | 1||
+| [APP13](APP13)| Add notes to records | Generic | 5||
+| [APP14](APP14)| Treebanking annotation | Team | 5||
+| [APP15](APP15)| Align Transcription and Translation Text | Team | 5||
+| [APP16](APP16)| Edit Text Critical Edition from Manuscript Transcription | Team | 5||
+| [APP17](APP17)| Annotate images and align portions to text | Team | 5||
+| [APP18](APP18)| Review and vet submitted contents before publication | Team | 3||
+| [APP19](APP19)| Report bugs | Team | 1|Done|
+| [APP20](APP20)| Report uncatalogued data | Generic | 2||
+| [APP21](APP21)| Data Languages | Team | 1|Done|
 
 ## Server
 
