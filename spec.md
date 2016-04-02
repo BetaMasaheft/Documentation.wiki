@@ -25,6 +25,8 @@
 | [APP19](APP19)| Report bugs | Team | 1|Done|
 | [APP20](APP20)| Report uncatalogued data | Generic | 2||
 | [APP21](APP21)| Data Languages | Team | 1|Done|
+| [APP22](APP22)| View/Download source file for record | General | 1||
+| [APP23](APP23)| Connection to other catalogues | General | 1||
 
 ## Server
 
@@ -49,19 +51,17 @@
 ### Search
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [SRC1](SRC1)| Full Text Search | General | 1||
+| [SRC1](SRC1)| Full Text Search (simple search) | General | 1||
 | [SRC2](SRC2)| Help menus for search | General | 4||
-| [SRC3](SRC3)| Simple Search | General | 1||
+| [SRC2](SRC2)| Ignore Diacritics | General | 4||
 | [SRC4](SRC4)| Advanced Search | General | 1||
 | [SRC5](SRC5)| Filter searches | General | 2||
 | [SRC6](SRC6)| Facets in results lists | General | 5||
 | [SRC7](SRC7)| Related Results | General | 3||
 | [SRC8](SRC8)| Switch Keyboard for string search | General | 1||
-| [SRC8](SRC8)| Results list view | General | 1||
 | [SRC9](SRC9)| Export Results list | General | 1||
-| [SRC10](SRC10)| View/Download source file for record | General | 1||
-| [SRC11](SRC11)| Search from Map | General | 1||
-| [SRC12](SRC12)| Save queries | General | 1||
+| [SRC10](SRC10)| Search from Map | General | 1||
+| [SRC11](SRC11)| Save queries | General | 1||
 
 ### Browse (views)
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
@@ -85,6 +85,7 @@
 | [NAV15](NAV15)| Auth. List Record View | Generic | 1||
 | [NAV16](NAV16)| Texts Browsing | Generic | 1||
 | [NAV17](NAV17)| Texts List View (clavis) | Generic | 1||
+| [NAV17.1](NAV17.1)| use numeric value in ids as generic value for a text in the CLAVIS view | Generic | 1||
 | [NAV18](NAV18)| Text Record View | Generic | 1||
 | [NAV19](NAV19)| Institution Browsing | Generic | 1||
 | [NAV20](NAV20)| Institution List View | Generic | 1||
@@ -97,6 +98,7 @@
 | [NAV27](NAV27)| Visualize graph or related entities | Generic | 1||
 | [NAV28](NAV28)| Show related resources from other projects | Generic | 1||
 | [NAV29](NAV29)| View Full Bibliography | Generic | 1||
+| [NAV30](NAV30)| Results list view | General | 1||
 
 
 ## Design (GUI)
@@ -114,6 +116,8 @@
 | [GUI9](GUI9)| General Timeline | Generic | 1||
 | [GUI10](GUI10)| Images Viewer | Generic | 1||
 | [GUI11](GUI11)| Map Viewer | Generic | 1||
+| [GUI12](GUI12)| Add Ludulfus for use in exist-db css | Team | 3||
+| [GUI13](GUI13)| Use numeric values only for Display of ids and urls | Team | 3||
 
 ## Data Management 
 
@@ -128,7 +132,6 @@
 | [DAT7](DAT7)| Anchor images to page numbers | Team | 1||
 | [DAT8](DAT8)| Import data from other catalogues | Team | 1||
 | [DAT9](DAT9)| Extract data from digitized printed catalogues | Team | 1||
-| [DAT10](DAT10)| Guidelines for cataloguers | Team | 1||
 | [DAT11](DAT11)| Expose Pelagios places annotations | Team | 1||
 | [DAT12](DAT12)| Expose SNAP:DRNG places annotations | Team | 1||
 | [DAT13](DAT13)| Expose GODOT dates and periods annotations | Team | 1||
@@ -140,3 +143,17 @@
 | [DAT19](DAT19)| Export Mycore data to TEI | Team | 1|PROGRESS|
 | [DAT20](DAT20)| Export Mycore geo data to geoJSON | Team | 1|PROGRESS|
 | [DAT21](DAT21)| Export geo data to geoJSON Pleiades Schema | Team | 1|PROGRESS|
+| [DAT22](DAT22)| Abbreviations from EAE | Team | 1||
+| [DAT23](DAT23)| Typologies abbreviations from EAE | Team | 1||
+| [DAT24](DAT24)| Classical Text Editor TEI export | Team | 1||
+
+
+# Workflow
+
+| ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
+| ------------- | ------------- |------------- |------------- |------------- |
+| [WFL1](WFL1)| Add Ludulfus Font to Oxygen | Team | 3||
+| [WFL2](WFL2)| Guidelines for cataloguers | Team | 1||
+| [WFL3](WFL3)| Oxygen Annotated Template | Team | 1||
+| [WFL4](WFL4)| Data Entry Control | Team | 1||
+

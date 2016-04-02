@@ -1,5 +1,4 @@
-# Search from Map
-
+# Save queries
 ## Description
 
 ## Notes
