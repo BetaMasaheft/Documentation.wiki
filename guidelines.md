@@ -13,3 +13,5 @@ However TEI is not a prescriptive system or a schema, and the present guidelines
 ## id structure
 
 ## bibliographic references
+
+Bibliographic references are marked up by a bibl element containing at least a ptr element with a `@target`.
