@@ -15,6 +15,9 @@ However TEI is not a prescriptive system or a schema, and the present guidelines
 ## bibliographic references
 
 Bibliographic references are marked up by a `bibl` element containing at least a `ptr` element with a `@target`, as in the following example:
-` <bibl><ptr target="Villa"/></bibl>`
+
+    ` <bibl><ptr target="Villa"/></bibl>`
+
 If need an indication of exact reference, it should be given in a `citedRange` element, as in the following example:
-` <bibl><ptr target="Villa"/><citedRange unit="page">5-13</citedRange></bibl>`
+
+    ` <bibl><ptr target="Villa"/><citedRange unit="page">5-13</citedRange></bibl>`
