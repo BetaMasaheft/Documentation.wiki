@@ -19,6 +19,11 @@ Throughout the document `placeName` and `persName` will take a `@corresp` contai
 
     <placeName corresp="LOC2969Ensala"/>
 
+`repository` takes a `@corresp` as well, pointing to the institution id, which will contain further place pointers.
+
+     <repository corresp="INS00000030Addaqaharsi">
+
+
 ### In-text placeName and persName
 
 All information related to places or people should be stored in the authority file. If a long description needs to be provided, then the name of the place should not be omitted.
