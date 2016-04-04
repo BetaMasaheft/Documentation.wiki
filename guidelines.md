@@ -11,6 +11,8 @@ Authors and editors are referred to only by `@xml:id`
 
 a [list of ids of project members and editors is here](TEAMid)
 
+***
+
 ## Named Entities
 
 Throughout the document `placeName` and `persName` will take a `@corresp` containing the `xml:id` of the place in the authority file. 
@@ -23,12 +25,15 @@ All information related to places or people should be stored in the authority fi
 
    > The manuscript was perhaps found in `<placeName corresp="LOC2969Ensala"> Ǝnsälale </placeName>` but there is no agreement about this.
 
+***
+
 ## Cross references
 
 ## locus
 
 ## id structure
 
+***
 ## Bibliographic References
 
 Bibliographic references are marked up by a `bibl` element containing at least a `ptr` element with a `@target`, as in the following example:
