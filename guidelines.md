@@ -91,7 +91,7 @@ If there are other possible identifiers, add them with the following elements In
                   </altIdentifier>
 
 
-A `@class` can also be used with the abbreviated name of the unit type as in [Andrist et. al. 2013.](https://www.zotero.org/groups/comst/items/itemKey/55FG9BDS)
+A `@class` can also be used with the abbreviated name of the unit type as in [Andrist et. al. 2013.](https://www.zotero.org/groups/comst/items/itemKey/55FG9BDS) [TBD]
 
 There should be a `msIdentifier` for the manuscript as a whole, with a `repository[@corresp]`. If this contains `msPart`s than each of these only needs to contain `msIdentifier` with an `idno`
 
