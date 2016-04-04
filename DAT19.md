@@ -11,6 +11,9 @@ una tantum XSLT transformation. The XSLT can not only map but in many cases also
 
 Needs to add publicationStmt date taking it from the myCore original last modified date (not creation date?) 
 
+Institutions should be exported to a separate institution file, containing place references.
+Coordinates in MyCore refer to the institution and not to the settlement. 
+
 ## Prerequisites
 homogeneous data in mycore text fields
 
