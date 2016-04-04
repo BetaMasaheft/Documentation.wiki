@@ -49,7 +49,11 @@ All information related to places or people should be stored in the authority fi
 ***
 
 ## ID structure
- * Manuscripts = MAN00000384Gadla (MAN + 8 digit number + first world of title)
+ * Manuscripts 
+    * EMML2312
+    * ES15 (ethiosphere)
+    * BLadd100 (British Library, fondo, numero)
+    * BNFabb3 (Bibliotheque nationale de France, fondo, numero)
  * Works = LIT1001Homili (LIT + incremental number + first world of title)
  * Places =  LOC2969Ensala (LOC + incremental number + first world of place name)
  * People =  PRS1001AbbaTam (PRS + incremental number + first world of name) 
