@@ -47,7 +47,44 @@ Reading of [TEI guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/de/html/
 
 This means that for manuscripts made of only one part we will use only `msDesc` only, but in any case where a structure in units occurs we will use `msPart`. msPart can contain other msPart. msFrag can be used when there are at least two parts of one manuscript kept in different repositories. 
 
-Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` formed of a letter (p for part, i for item, f for fragment) and a progressive number e.g. p1, i2, f3
+Each `msPart`, `msItem` and `msFrag` should have an `@n` with a progressive number. for nested msParts numeration should restart.
+
+```
+<msDesc>
+               <msIdentifier>
+                  <repository corresp="INS00000030Addaqaharsi"/>
+                  <idno>MR-023</idno>
+               </msIdentifier>
+               <msPart n="1">
+                  <msIdentifier><idno></idno></msIdentifier>
+                  <msContents></msContents>
+                  <msPart n="1">
+                     <msIdentifier><idno></idno></msIdentifier>
+                     <msContents></msContents>
+                  </msPart>
+                  <msPart n="2">
+                     <msIdentifier><idno></idno></msIdentifier>
+                     <msContents></msContents>
+                  </msPart>
+                  <msPart n="2">
+                     <msIdentifier><idno></idno></msIdentifier>
+                     <msContents></msContents>
+                  </msPart>
+               </msPart>
+               <msPart n="2">
+                  <msIdentifier>
+                     <idno></idno>
+                  </msIdentifier>
+```
+
+### More than one identifier for a manuscript or a part of manuscript
+If there are other possible identifiers, add them with the following elements Inside msIdentifier
+                     
+                     <altIdentifier>
+                     <repository></repository> 
+                     <idno>XX0000</idno>
+                  </altIdentifier>
+
 
 A `@class` can also be used with the abbreviated name of the unit type as in [Andrist et. al. 2013.](https://www.zotero.org/groups/comst/items/itemKey/55FG9BDS)
 
