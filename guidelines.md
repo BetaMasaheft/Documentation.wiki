@@ -32,16 +32,20 @@ All information related to places or people should be stored in the authority fi
 
 ***
 
-## Cross references
-
-## locus
-
 ## ID structure
  * Manuscripts = MAN00000384Gadla (MAN + 8 digit number + first world of title)
  * Works = LIT1001Homili (LIT + incremental number + first world of title)
  * Places =  LOC2969Ensala (LOC + incremental number + first world of place name)
  * People =  PRS1001AbbaTam (PRS + incremental number + first world of name) 
  * Institutions =  INS00000030Addaqaharsi (INS + 8 digit number + first world of name) 
+
+***
+## Manuscript Structure
+Reading of [TEI guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/de/html/MS.html#mspt) is highly recommended. It also says
+> Since each component of such a composite manuscript will in all likelihood have its own content, physical description, history, and so on, the structure of msPart is in the main identical to that of msDesc, allowing one to retain the top level of identity (msIdentifier), but to branch out thereafter into as many parts, or even subparts, as necessary.
+
+This means that for manuscripts made of only one part we will use only `msDesc` only, but in any case where a structure in units occurs we will use `msPart`. 
+
 
 ***
 ## Bibliographic References
