@@ -41,11 +41,17 @@ All information related to places or people should be stored in the authority fi
 
 ***
 ## Manuscript Structure
+
 Reading of [TEI guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/de/html/MS.html#mspt) is highly recommended. It also says
 > Since each component of such a composite manuscript will in all likelihood have its own content, physical description, history, and so on, the structure of msPart is in the main identical to that of msDesc, allowing one to retain the top level of identity (msIdentifier), but to branch out thereafter into as many parts, or even subparts, as necessary.
 
-This means that for manuscripts made of only one part we will use only `msDesc` only, but in any case where a structure in units occurs we will use `msPart`. 
+This means that for manuscripts made of only one part we will use only `msDesc` only, but in any case where a structure in units occurs we will use `msPart`. msPart can contain other msPart. msFrag can be used when there are at least two parts of one manuscript kept in different repositories. 
 
+Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` formed of a letter (p for part, i for item, f for fragment) and a progressive number e.g. p1, i2, f3
+
+A `@class` can also be used with the abbreviated name of the unit type as in [Andrist et. al. 2013.](https://www.zotero.org/groups/comst/items/itemKey/55FG9BDS)
+
+There should be a `msIdentifier` for the manuscript as a whole, with a `repository[@corresp]`. If this contains `msPart`s than each of these only needs to contain `msIdentifier` with an `idno`
 
 ***
 ## Bibliographic References
