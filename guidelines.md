@@ -55,6 +55,7 @@ Each `msPart`, `msItem` and `msFrag` should have an `@n` with a progressive numb
                   <repository corresp="INS00000030Addaqaharsi"/>
                   <idno>MR-023</idno>
                </msIdentifier>
+
                <msPart n="1">
                   <msIdentifier><idno></idno></msIdentifier>
                   <msContents></msContents>
@@ -66,7 +67,7 @@ Each `msPart`, `msItem` and `msFrag` should have an `@n` with a progressive numb
                      <msIdentifier><idno></idno></msIdentifier>
                      <msContents></msContents>
                   </msPart>
-                  <msPart n="2">
+                  <msPart n="3">
                      <msIdentifier><idno></idno></msIdentifier>
                      <msContents></msContents>
                   </msPart>
@@ -75,6 +76,10 @@ Each `msPart`, `msItem` and `msFrag` should have an `@n` with a progressive numb
                   <msIdentifier>
                      <idno></idno>
                   </msIdentifier>
+
+               </msPart>
+
+        </msDesc>
 ```
 
 ### More than one identifier for a manuscript or a part of manuscript
