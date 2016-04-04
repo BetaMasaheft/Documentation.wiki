@@ -12,6 +12,22 @@ Authors and editors are referred to only by `@xml:id`
 a [list of ids of project members and editors is here](TEAMid)
 
 ***
+## References
+Any `@xml:id` within the file can be pointed to with an element `ref` with a target attribute.
+
+    <ref target="#DN"/>
+
+This example will point to the author.
+
+If no `@type` is specified, the reference will be intended as a reference to a part of the manuscript.
+`@type` can have the values
+   * mspart (default)
+   * author 
+   * place
+   * manuscript
+   * 
+
+***
 
 ## Named Entities
 
