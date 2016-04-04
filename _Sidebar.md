@@ -6,5 +6,6 @@
     * [Browse](spec#browse-views)
     * [Design](spec#design-gui)
     * [Data](spec#data-management)
+    * [Workflow](spec#workflow)
 * [Markup guidelines](guidelines)
 * [Boilerplate](Ideas)
