@@ -4,6 +4,13 @@ TEI should always be referred to for definitions and use of elements and attribu
 
 However TEI is not a prescriptive system or a schema, and the present guidelines describe the declension of the TEI for this project and its purposes. Whenever possible the reason for a particular encoding decision is given. This shall help also to track bugs related to data entry.
 
+## Title
+Authors and editors are referred to only by `@xml:id`
+
+    <author xml:id="DN"/>
+
+a [list of ids of project members and editors is here](TEAMid)
+
 ## Named Entities
 
 ## Cross references
