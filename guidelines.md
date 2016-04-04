@@ -17,7 +17,7 @@ a [list of ids of project members and editors is here](TEAMid)
 
 Throughout the document `placeName` and `persName` will take a `@corresp` containing the `xml:id` of the place in the authority file. 
 
-   <placeName corresp="LOC2969Ensala"/>
+    <placeName corresp="LOC2969Ensala"/>
 
 ### In-text placeName and persName
 
