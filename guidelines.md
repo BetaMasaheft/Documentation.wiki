@@ -21,7 +21,7 @@ Throughout the document `placeName` and `persName` will take a `@corresp` contai
 
 All information related to places or people should be stored in the authority file. If a long description needs to be provided, then the name of the place should not be omitted.
 
-   > The manuscript was perhaps found in <placeName corresp="LOC2969Ensala"> Ǝnsälale </placeName> but there is no agreement about this.
+   > The manuscript was perhaps found in `<placeName corresp="LOC2969Ensala"> Ǝnsälale </placeName>` but there is no agreement about this.
 
 ## Cross references
 
