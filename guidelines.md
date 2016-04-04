@@ -36,6 +36,7 @@ All information related to places or people should be stored in the authority fi
  * Works = LIT1001Homili (LIT + incremental number + first world of title)
  * Places =  LOC2969Ensala (LOC + incremental number + first world of place name)
  * People =  PRS1001AbbaTam (PRS + incremental number + first world of name) 
+ * Institutions =  INS00000030Addaqaharsi (INS + 8 digit number + first world of name) 
 
 ***
 ## Bibliographic References
