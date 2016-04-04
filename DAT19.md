@@ -9,6 +9,8 @@ Catalogue records from Ethio-Sphere project like http://mycms-vs03.rrz.uni-hambu
 ## Implementation
 una tantum XSLT transformation. The XSLT can not only map but in many cases also split and structure information in the coherently entered data.
 
+Needs to add publicationStmt date taking it from the myCore original last modified date (not creation date?) 
+
 ## Prerequisites
 homogeneous data in mycore text fields
 
