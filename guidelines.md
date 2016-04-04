@@ -47,7 +47,7 @@ Reading of [TEI guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/de/html/
 
 This means that for manuscripts made of only one part we will use only `msDesc` only, but in any case where a structure in units occurs we will use `msPart`. msPart can contain other msPart. msFrag can be used when there are at least two parts of one manuscript kept in different repositories. 
 
-Each `msPart`, `msItem` and `msFrag` should have an `@n` with a progressive number. for nested msParts numeration should restart.
+Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (respectively p, i or f) and a progressive number. for nested msParts numeration should restart.
 
 ```
 <msDesc>
@@ -56,23 +56,23 @@ Each `msPart`, `msItem` and `msFrag` should have an `@n` with a progressive numb
                   <idno>MR-023</idno>
                </msIdentifier>
 
-               <msPart n="1">
+               <msPart xml:id="p1">
                   <msIdentifier><idno></idno></msIdentifier>
                   <msContents></msContents>
-                  <msPart n="1">
+                  <msPart xml:id="p1.1">
                      <msIdentifier><idno></idno></msIdentifier>
                      <msContents></msContents>
                   </msPart>
-                  <msPart n="2">
+                  <msPart xml:id="p1.2">
                      <msIdentifier><idno></idno></msIdentifier>
                      <msContents></msContents>
                   </msPart>
-                  <msPart n="3">
+                  <msPart xml:id="p1.3">
                      <msIdentifier><idno></idno></msIdentifier>
                      <msContents></msContents>
                   </msPart>
                </msPart>
-               <msPart n="2">
+               <msPart xml:id="p2">
                   <msIdentifier>
                      <idno></idno>
                   </msIdentifier>
@@ -84,12 +84,13 @@ Each `msPart`, `msItem` and `msFrag` should have an `@n` with a progressive numb
 
 ### More than one identifier for a manuscript or a part of manuscript
 If there are other possible identifiers, add them with the following elements Inside msIdentifier
-                     
-                     <altIdentifier>
+                  
+```   
+                  <altIdentifier>
                      <repository></repository> 
                      <idno>XX0000</idno>
                   </altIdentifier>
-
+```
 
 A `@class` can also be used with the abbreviated name of the unit type as in [Andrist et. al. 2013.](https://www.zotero.org/groups/comst/items/itemKey/55FG9BDS) [TBD]
 
@@ -102,25 +103,25 @@ The contents of the manuscript should be given into the smallest possible unit t
 
 ```
 <msContents>
-                  <msItem n="1">
+                  <msItem xml:id="i1">
                      <locus from="1ra" to="182vb"/>
                      <title type="uniform" xml:lang="la" corresp="LIT2317Senodo">Sinodos </title>
                      <textLang mainLang="gez">Ge'ez</textLang>
                   </msItem>
-                  <msItem n="2">
+                  <msItem xml:id="i2">
                      <locus from="1ra" to="2vb"/>
                      <title type="uniform" xml:lang="la">Index of the Statutes or Commandments (təˀəzazat) of the Apostles </title>
                      <textLang mainLang="gez">Ge'ez</textLang>
                   </msItem>
 </msContents>
 ```
-Note that the `locus` element contains always the two attributes `@from` and `to`. Do not use other numbering systems or spaces within these attributes.
+Note that the `locus` element contains always the two attributes `@from` and `to`. Do not use other numbering systems or spaces within these attributes. There will be i
 
 ### Colophon
 ```
 <msItem>
   <colophon>
-                        <locus>Fol. 49rb, l.28</locus>በአስተሐምሞ፡ በትእዛዘ። እግዚአብሔር፡ ገበርክዎ፡ ለዝንቱ፡ ነገር ።Written in hand c, cp. also Additiones 1, 4, 8, 10, 12. The note is written
+<locus>Fol. 49rb, l.28</locus>በአስተሐምሞ፡ በትእዛዘ። እግዚአብሔር፡ ገበርክዎ፡ ለዝንቱ፡ ነገር ።Written in hand c, cp. also Additiones 1, 4, 8, 10, 12. The note is written
                     over erased punctuation sign.</colophon>
                   </msItem>
 ```
