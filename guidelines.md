@@ -95,6 +95,35 @@ A `@class` can also be used with the abbreviated name of the unit type as in [An
 
 There should be a `msIdentifier` for the manuscript as a whole, with a `repository[@corresp]`. If this contains `msPart`s than each of these only needs to contain `msIdentifier` with an `idno`
 
+
+## Manuscript Contents
+
+The contents of the manuscript should be given into the smallest possible unit to which they refer to, into an `msContent`. 
+
+```
+<msContents>
+                  <msItem n="1">
+                     <locus from="1ra" to="182vb"/>
+                     <title type="uniform" xml:lang="la" corresp="LIT2317Senodo">Sinodos </title>
+                     <textLang mainLang="gez">Ge'ez</textLang>
+                  </msItem>
+                  <msItem n="2">
+                     <locus from="1ra" to="2vb"/>
+                     <title type="uniform" xml:lang="la">Index of the Statutes or Commandments (təˀəzazat) of the Apostles </title>
+                     <textLang mainLang="gez">Ge'ez</textLang>
+                  </msItem>
+</msContents>
+```
+Note that the `locus` element contains always the two attributes `@from` and `to`. Do not use other numbering systems or spaces within these attributes.
+
+### Colophon
+```
+<msItem>
+  <colophon>
+                        <locus>Fol. 49rb, l.28</locus>በአስተሐምሞ፡ በትእዛዘ። እግዚአብሔር፡ ገበርክዎ፡ ለዝንቱ፡ ነገር ።Written in hand c, cp. also Additiones 1, 4, 8, 10, 12. The note is written
+                    over erased punctuation sign.</colophon>
+                  </msItem>
+```
 ***
 ## Bibliographic References
 
