@@ -11,6 +11,7 @@
 * [Place](placemodel)
 * [Person](personmodel)
 * [Image](imagemodel)
+* [Institution](institutionmodel)
 
 +
 Controlled Vocabularies and Biblio Auth files
