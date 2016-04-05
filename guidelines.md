@@ -223,7 +223,7 @@ you can use `@type` to give information about the completeness of the text. Allo
 Within the text all TEI markup can be used to indicate mistakes, lacunas, editorial interventions, etc.
 
 
-> N.B.: You can nest into the msItem also msItems which describe part of a work. In this case, please use `@class` with value “content”. 
+> N.B.: You can nest into a `msItem` also other `msItems` which describe part of a work. In this case, please use `@class` with value “content”. 
 
 
 ```
@@ -243,6 +243,10 @@ Within the text all TEI markup can be used to indicate mistakes, lacunas, editor
 </msItem>
 
 ```
+A `listBibl` containing `bibl` elements as in the bibliographical references can be given in each `msItem`.
+A special `listBibl` with `@type=‘mss’` will contain references to similar manuscripts. Note that informations about these manuscripts should be stored with the manuscripts for coherence. 
+
+ 
 
 ### Colophon
 ```
