@@ -183,24 +183,29 @@ The contents of each manuscript part should be given into the smallest possible 
 `msItem` will hold information about contents of the manuscript.
 ```
  <msItem xml:id=“p1_i5”>
-                     <locus from="1ra" to="182vb">1ra-182vb</locus>
-                     <title type="Complete">I. Sinodos</title>
-                     <rubric>Numbers and incipit of canons;
+     <textLang mainLang="gez">Ge'ez</textLang>
+     <locus from="1ra" to="182vb">1ra-182vb</locus>
+     <title type="Complete">I. Sinodos</title>
+     <rubric>Numbers and incipit of canons;
                 incipit of prayers; incipit of texts; elements of the punctuation
                 signs.</rubric>
-                     <incipit>Fol. 1ra, l.1: በስመ፡ አብ፡ ወልድ፡ ወመልድ[sic]፡ ወመንፈስ፡ ቅዱስ፡ አሐዱ፡ አምላክ። ንቅድም፡ በረድኤተ፡ እግዚአብሔር፡ በሠናይ፡ ኅብረት፡ ወበጽሕፈተ፡ ሲኖዶስ፡ ዘአብው፡ ሐዋርያት፡ ቅዱሳን፡ ዘሠርዑ፡ ለአርትዖ፡ ቤተ፡ ክርስዲያን፡ ቅድስት። አሕብሮተ፡ ሲኖዶስ፡ ዘአበው፡ ሐዋርያት፡ ኅሩያን።<foreign xml:lang="en">Fol. 1ra, l.1 ( Index of the Statutes or Commandments of the Apostles): In the name of the Father, and the Son, and the Holy Spirit, one God. With the help of God, we begin with the good collection, with the writing of of Sinodos of fathers, the Apostles, which they established for the guidance of the holy Church. The gathering of the Sinodos of the fathers, the chosen Apostles.</foreign>
+     <incipit>
+                        <locus from="1ra" n="1"/>
+                        በስመ፡ አብ፡ ወልድ፡ ወመልድ[sic]፡ ወመንፈስ፡ ቅዱስ፡ አሐዱ፡ አምላክ። ንቅድም፡ በረድኤተ፡ እግዚአብሔር፡ በሠናይ፡ ኅብረት፡ ወበጽሕፈተ፡ ሲኖዶስ፡ ዘአብው፡ ሐዋርያት፡ ቅዱሳን፡ ዘሠርዑ፡ ለአርትዖ፡ ቤተ፡ ክርስዲያን፡ ቅድስት። አሕብሮተ፡ ሲኖዶስ፡ ዘአበው፡ ሐዋርያት፡ ኅሩያን።
+                        <foreign xml:lang="en">Index of the Statutes or Commandments of the Apostles): In the name of the Father, and the Son, and the Holy Spirit, one God. With the help of God, we begin with the good collection, with the writing of of Sinodos of fathers, the Apostles, which they established for the guidance of the holy Church. The gathering of the Sinodos of the fathers, the chosen Apostles.</foreign>
                      </incipit>
-                     <explicit>Fol. 182vb, l.25: ኦኤጲስ፡ ቆጶሳት፡ ወከመዝ፡ ሥርዑ፡ ወሐግጉ። ሥርዓተ፡ ንስሐ፡ ከመ፡ ኢይሙት፡ ኀጥእ፡ በኀጢአቱ። ሀብዎሙ፡ ንሥሐ፡ ለእለ፡ ይፈቅዱ፡ ይነስሑ። <foreign xml:lang="en">Fol. 182vb, l. 25 (</foreign>
-                     </explicit>
-                     <listBibl>
-…
-</listBibl>
-<note/>
+       <explicit>
+       …
+       </explicit>
+       <listBibl>
+        …
+       </listBibl>
+       <note/>
 </msItem>
 
 ```
 
-Note that the `locus` element contains always the two attributes `@from` and `to`. Do not use other numbering systems or spaces within these attributes.
+`locus` element can be used almost everywhere to indicate the physical location of an item. It contains always the two attributes `@from` and `to`. Please do not use other numbering systems or spaces within these attributes. When a line number is given, use also `@n`.
 
 `title` will point to a univocally identified work, for `msItem`s which correspond to an identifiable work or can be identified as a work. The id of the work in the authority list file will be given in a `@corresp`
      
@@ -211,12 +216,32 @@ you can use `@type` to give information about the completeness of the text. Allo
 * Incomplete
 * 
 
+`rubric` contains the text of any rubric or heading attached to a particular manuscript item.
+
+`incipit` and `explicit` will contain a `locus` and the original text directly within the element. their language will be assumed to be the one given in `textLang` if not otherway specified. Translations of the text will have to be into a `foreign` specifying the language of the translation. More than one translation can be added. 
+
+Within the text all TEI markup can be used to indicate mistakes, lacunas, editorial interventions, etc.
 
 
-You can nest into the msItem also msItems which describe part of a work. In this case, please use `@class` with value “content”. 
+> N.B.: You can nest into the msItem also msItems which describe part of a work. In this case, please use `@class` with value “content”. 
+
 
 ```
-SENODOS example
+<msItem xml:id=“p1_i5”>
+…
+ <msItem xml:id=“p1_i5.1”  class="content">
+                     <locus from="1ra" to="2vb">fols. 1ra-2vb</locus>
+                     <title type="uniform" xml:lang="la">Index of the Statutes or Commandments (təˀəzazat) of the Apostles </title>
+                     <textLang mainLang="gez">Ge'ez</textLang>
+                  </msItem>
+<msItem xml:id="p1_i5.2”  class="content">
+                     <locus from="3ra" to="40vb">fols. 3ra-40vb</locus>
+                     <title type="uniform" xml:lang="la">Statutes or Commandments (təˀəzazat) of the Apostles </title>
+                     <textLang mainLang="gez">Ge'ez</textLang>
+                  </msItem>
+…
+</msItem>
+
 ```
 
 ### Colophon
