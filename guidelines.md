@@ -325,9 +325,24 @@ The physical description of a Manuscript or manuscript part is contained in an e
 
 ##### Object Description
 
-
+`objectDesc` contains all the information about the object as such.
 
 ###### Support Description
+
+Into `supportDesc` a series of information about the material support are given. 
+```
+<support>
+  <watermark/>
+  <material corresp="WMat01">Parchment</material>
+  <objectType>Codex</objectType>
+</support>
+
+```
+In `material` enter the id of the value from the Forms taxonomy.
+
+In `objectType` if different from Codex, enter one of the following values
+* Scroll
+* Leporello
 
 ###### Layout Description
 
@@ -364,10 +379,10 @@ In the attribute `@who` enter your id, in the `@when` enter the date of the chan
 
 ```
 <revisionDesc>
-         <change when="2010-12-04">registered</change>
-         <change who="DN" when="2015-09-11T19:18:15.444Z">last edited</change>
-         <change who="PL” when="2016-03-10T17:51:23.806Z">transformed from mycore to TEI P5</change>
-      </revisionDesc>
+   <change when="2010-12-04">registered</change>
+   <change who="DN" when="2015-09-11T19:18:15.444Z">last edited</change>
+   <change who="PL” when="2016-03-10T17:51:23.806Z">transformed from mycore to TEI P5</change>
+</revisionDesc>
 ```
 
 
