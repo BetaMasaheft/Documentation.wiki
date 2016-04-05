@@ -147,7 +147,7 @@
 | [DAT22](DAT22)| Abbreviations from EAE | Team | 1||
 | [DAT23](DAT23)| Typologies abbreviations from EAE | Team | 1||
 | [DAT24](DAT24)| Classical Text Editor TEI export | Team | 1||
-| [DAT25](DAT25)| import and Taxonomies from myCore | Team | 1||
+| [DAT25](DAT25)| Import Taxonomies from myCore | Team | 1||
 
 
 # Workflow
