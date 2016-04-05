@@ -389,7 +389,7 @@ For example for measurement a series of specific purpose attributes and elements
 
 ```
 <layout columns="1" writtenLines="18">
-   <dimensions unit="mm">
+   <dimensions unit="mm" rend="pricked ruled">
       <height>245</height>
       <width>210</width>
       <dim type="intercolumn">15</dim>
@@ -414,7 +414,48 @@ or
          …
       </layout>
 
-`@columns` contains the number of columns on a page, 
+* `@columns` contains the number of columns on a page.
+* `@writtenLines` contains the number of lines on a page.
+
+The first `dimensions` contains the information about the text area. A `@rend` can be used to list separated by spaces other visible characteristics. Allowed values are:
+* pricked
+* ruled
+
+The second `dimension` with `@type=‘margin’` contains the measures of the margins.
+
+Within a `layout` you can also use `ab` as in the following example 
+
+     <ab type="ruling" subtype="pattern">Ruling pattern: 1A-1A/0-0/0-0/A.</ab>
+     <ab type="pricking" subtype="pattern">Primary pricks are partly visible (s., e.g., fol. 37v).</ab>
+
+Allowed values of `@type` here are
+* ruling
+* pricking
+* punctuation
+
+Allowed values of `@subtype` here are 
+* pattern
+* usage
+* executed
+* dividers
+
+`ab` can contain `locus` if you need to state precisely where an event occours.
+
+```
+<ab type="punctuation" subtype="dividers">
+    <list>
+       <item xml:id="div1" corresp="#p.1">Colon</item>
+       <item xml:id="div2" corresp="#p.2">
+           Five red and black dot vertical colon. 
+           <locus from="30v" n="3"/>
+           <locus from="30v" n="11"/>
+           <locus from="31r" n="14"/>
+           <locus from="31v" n="10"/>
+       </item>
+    </list>
+</ab>
+```
+ 
 
 ##### Hands Description
 
