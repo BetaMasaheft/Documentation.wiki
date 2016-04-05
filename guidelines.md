@@ -162,13 +162,6 @@ A `@class` can also be used in `msItem` with the abbreviated name of the unit ty
 
 The description of the manuscript part is contained in [`physDesc`](Description), the events which affected the history of the manuscript can be added in [`history`](History) while additional informations about the manuscript (e.g. surrogates, further bibliography, etc.) have a specific element for them: [`additional`](additional).
 
-#### Description
-
-The physical description of a Manuscript or manuscript part is contained in an element called `physDesc`.
-
-
-
-#### History
 
 #### Manuscript Contents
 
@@ -315,6 +308,48 @@ At any point of the description of the contents a `msItem` with `@xml:id=‘colo
 ```
 
 
+#### Description
+
+The physical description of a Manuscript or manuscript part is contained in an element called `physDesc`.
+
+
+##### Object Description
+
+##### Hands Description
+
+##### Decoration Description
+
+##### Additions
+
+##### Binding Description
+
+
+#### History
+
+##### Origin
+
+
+
+#### Additional 
+
+#### People
+
+#### Keywords
+
+#### Languages
+
+
+#### Revisions
+It is very important, at the end of each section of work of improvement of a record to record a `change`in the `revisionDesc` element of the `teiHeader`.
+
+```
+<revisionDesc>
+         <change when="2010-12-04">registered</change>
+         <change who="ethioleader" when="2010-06-10T13:13:52.299Z">created</change>
+         <change who="DNosnitsin" when="2015-09-11T19:18:15.444Z">last edited</change>
+         <change who="PietroLiuzzo" when="2016-03-10T17:51:23.806Z">transformed from mycore to TEI P5</change>
+      </revisionDesc>
+```
 
 
 
