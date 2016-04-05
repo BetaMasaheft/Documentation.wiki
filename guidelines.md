@@ -28,6 +28,17 @@ If no `@type` is specified, the reference will be intended as a reference to a p
    * 
 
 ***
+## Bibliographic References
+
+Bibliographic references are marked up by a `bibl` element containing at least a `ptr` element with a `@target`, as in the following example:
+
+    <bibl><ptr target="Villa"/></bibl>
+
+If need an indication of exact reference, it should be given in a `citedRange` element, as in the following example:
+
+    <bibl><ptr target="Villa"/><citedRange unit="page">5-13</citedRange></bibl>
+
+***
 
 ## Named Entities
 
@@ -276,13 +287,3 @@ If the range indicated differs from the one specified for that unit in the targe
                     over erased punctuation sign.</colophon>
                   </msItem>
 ```
-***
-## Bibliographic References
-
-Bibliographic references are marked up by a `bibl` element containing at least a `ptr` element with a `@target`, as in the following example:
-
-    <bibl><ptr target="Villa"/></bibl>
-
-If need an indication of exact reference, it should be given in a `citedRange` element, as in the following example:
-
-    <bibl><ptr target="Villa"/><citedRange unit="page">5-13</citedRange></bibl>
