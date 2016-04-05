@@ -142,7 +142,6 @@ If there are other possible identifiers, add them with the following elements In
 ```
 
 ### Into msPart 
-Each msPart can also contain a `summary` of the contents and a more precise description in the element [msContent](manuscript-contents).
 
 There should be a `msIdentifier` for the manuscript as a whole, with a `repository[@corresp]`. If this contains `msPart`s than each of these only needs to contain `msIdentifier` with an `idno`
 
@@ -160,19 +159,34 @@ The contents of each manuscript part should be given into the smallest possible 
 
 ```
 <msContents>
-                  <msItem xml:id="i1">
-                     <locus from="1ra" to="182vb"/>
-                     <title type="uniform" xml:lang="la" corresp="LIT2317Senodo">Sinodos </title>
+                  <summary>
+                I) Gädlä Kiros (fols. 5ra-43rb)
+               II) Mälkəˀa Kiros (II) (fols. 43va-50va)
+              III) Mälkəˀa Kiros (III) (fols. 50vb-51va)
+ 				</summary>
+                  <msItem xml:id=“p1.1_i1">
+                     <locus from=“5ra" to=“43vb"/>
+                     <title type="uniform" xml:lang="la" corresp="">Gädlä Kiros</title>
                      <textLang mainLang="gez">Ge'ez</textLang>
                   </msItem>
-                  <msItem xml:id="i2">
-                     <locus from="1ra" to="2vb"/>
-                     <title type="uniform" xml:lang="la">Index of the Statutes or Commandments (təˀəzazat) of the Apostles </title>
+                  <msItem xml:id=“p1.1_i2">
+                     <locus from=“43va” to=“50va”/>
+                     <title type="uniform" xml:lang="la" corresp="">Mälkəˀa Kiros (II)</title>
                      <textLang mainLang="gez">Ge'ez</textLang>
                   </msItem>
+…
 </msContents>
 ```
-Note that the `locus` element contains always the two attributes `@from` and `to`. Do not use other numbering systems or spaces within these attributes. There will be i
+
+`msContents` can contain a `summary` of the contents, but these can be structurally described with nested `msItem`s. 
+
+
+Note that the `locus` element contains always the two attributes `@from` and `to`. Do not use other numbering systems or spaces within these attributes.
+
+`title` will point to a univocally identified work, for `msItem`s which correspond to an identifiable work or can be identified as a work. The id of the work in the authority list file will be given in a `@corresp`
+     
+      <title type="uniform" xml:lang="la" corresp="LIT1468GadlaK">Gädlä Kiros</title>
+
 
 ### Colophon
 ```
