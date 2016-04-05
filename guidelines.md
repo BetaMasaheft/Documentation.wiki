@@ -95,73 +95,69 @@ Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (res
 
 ```
 <msDesc>
-               <msIdentifier>
-                  <repository corresp="INS00000030Addaqaharsi"/>
-                  <idno>MR-023</idno>
-               </msIdentifier>
-
-               <msPart xml:id="p1">
-                  <msIdentifier><idno></idno></msIdentifier>
-                  <msContents></msContents>
-                  <msPart xml:id="p1.1">
-                     <msIdentifier><idno></idno></msIdentifier>
-                     <msContents></msContents>
-                  </msPart>
-                  <msPart xml:id="p1.2">
-                     <msIdentifier><idno></idno></msIdentifier>
-                     <msContents></msContents>
-                  </msPart>
-                  <msPart xml:id="p1.3">
-                     <msIdentifier><idno></idno></msIdentifier>
-                     <msContents></msContents>
-                  </msPart>
-               </msPart>
-               <msPart xml:id="p2">
-                  <msIdentifier>
-                     <idno></idno>
-                  </msIdentifier>
-
-               </msPart>
-
-        </msDesc>
+  <msIdentifier>
+     <repository corresp="INS00000030Addaqaharsi"/>
+     <idno>MR-023</idno>
+  </msIdentifier>
+  <msPart xml:id="p1">
+    <msIdentifier><idno></idno></msIdentifier>
+    <msContents></msContents>
+    <msPart xml:id="p1.1">
+       <msIdentifier><idno></idno></msIdentifier>
+       <msContents></msContents>
+    </msPart>
+    <msPart xml:id="p1.2">
+       <msIdentifier><idno></idno></msIdentifier>
+       <msContents></msContents>
+    </msPart>
+    <msPart xml:id="p1.3">
+       <msIdentifier><idno></idno></msIdentifier>
+       <msContents></msContents>
+    </msPart>
+  </msPart>
+  <msPart xml:id="p2">
+    <msIdentifier>
+       <idno></idno>
+    </msIdentifier>
+  </msPart>
+</msDesc>
 ```
 
 `msItem`s will have an id formed of the msPart, underscore and the item id, like `p.1.1_i1` 
 
 ```
 <msPart xml:id="p1.1">
-                     <msIdentifier>
-                        <idno>
-                        </idno>
-                     </msIdentifier>
-                     <msContents>
-                        <msItem xml:id="p.1.1_i1">
-                           <locus></locus>
-                           <title></title>
-                           <msItem xml:id="p.1.1_i1.1">
-                              <locus></locus>
-                              <title></title>
-                           </msItem>
-                           <msItem xml:id="p.1.1_i1.2">
-                              <locus></locus>
-                              <title></title>
-                           </msItem>
-                        </msItem>
-                        <msItem xml:id="p.1.1_i2">
-                           <locus></locus>
-                           <title></title>
-                        </msItem>
-                     </msContents>
-                  </msPart>
+  <msIdentifier>
+    <idno>  </idno>
+  </msIdentifier>
+  <msContents>
+    <msItem xml:id="p.1.1_i1">
+       <locus></locus>
+       <title></title>
+       <msItem xml:id="p.1.1_i1.1">
+          <locus></locus>
+          <title></title>
+       </msItem>
+       <msItem xml:id="p.1.1_i1.2">
+           <locus></locus>
+           <title></title>
+       </msItem>
+    </msItem>
+    <msItem xml:id="p.1.1_i2">
+       <locus></locus>
+       <title></title>
+    </msItem>
+  </msContents>
+</msPart>
 ``` 
 #### More than one identifier for a manuscript or a part of manuscript
 If there are other possible identifiers, add them with the following elements Inside msIdentifier
                   
 ```   
-                  <altIdentifier>
-                     <repository></repository> 
-                     <idno>XX0000</idno>
-                  </altIdentifier>
+  <altIdentifier>
+     <repository corresp="INS00000030Addaqaharsi"></repository> 
+     <idno>XX0000</idno>
+  </altIdentifier>
 ```
 
 ### Into msPart 
@@ -179,21 +175,21 @@ The contents of each manuscript part should be given into the smallest possible 
 
 ```
 <msContents>
-                  <summary>
-                I) Gädlä Kiros (fols. 5ra-43rb)
-               II) Mälkəˀa Kiros (II) (fols. 43va-50va)
-              III) Mälkəˀa Kiros (III) (fols. 50vb-51va)
- 				</summary>
-                  <msItem xml:id=“p1.1_i1">
-                     <locus from=“5ra" to=“43vb"/>
-                     <title type="uniform" xml:lang="la" corresp="">Gädlä Kiros</title>
-                     <textLang mainLang="gez">Ge'ez</textLang>
-                  </msItem>
-                  <msItem xml:id=“p1.1_i2">
-                     <locus from=“43va” to=“50va”/>
-                     <title type="uniform" xml:lang="la" corresp="">Mälkəˀa Kiros (II)</title>
-                     <textLang mainLang="gez">Ge'ez</textLang>
-                  </msItem>
+    <summary>
+       I) Gädlä Kiros (fols. 5ra-43rb)
+      II) Mälkəˀa Kiros (II) (fols. 43va-50va)
+     III) Mälkəˀa Kiros (III) (fols. 50vb-51va)
+ 	</summary>
+    <msItem xml:id=“p1.1_i1">
+       <locus from=“5ra" to=“43vb"/>
+       <title type="uniform" xml:lang="la" corresp="">Gädlä Kiros</title>
+       <textLang mainLang="gez">Ge'ez</textLang>
+    </msItem>
+    <msItem xml:id=“p1.1_i2">
+       <locus from=“43va” to=“50va”/>
+       <title type="uniform" xml:lang="la" corresp="">Mälkəˀa Kiros (II)</title>
+       <textLang mainLang="gez">Ge'ez</textLang>
+    </msItem>
 …
 </msContents>
 ```
@@ -208,14 +204,16 @@ The contents of each manuscript part should be given into the smallest possible 
      <textLang mainLang="gez">Ge'ez</textLang>
      <locus from="1ra" to="182vb">1ra-182vb</locus>
      <title type="Complete">I. Sinodos</title>
-     <rubric>Numbers and incipit of canons;
-                incipit of prayers; incipit of texts; elements of the punctuation
-                signs.</rubric>
+     <rubric>
+       Numbers and incipit of canons;
+       incipit of prayers; incipit of texts; elements of the punctuation
+       signs.
+     </rubric>
      <incipit>
-                        <locus from="1ra" n="1"/>
-                        በስመ፡ አብ፡ ወልድ፡ ወመልድ[sic]፡ ወመንፈስ፡ ቅዱስ፡ አሐዱ፡ አምላክ። ንቅድም፡ በረድኤተ፡ እግዚአብሔር፡ በሠናይ፡ ኅብረት፡ ወበጽሕፈተ፡ ሲኖዶስ፡ ዘአብው፡ ሐዋርያት፡ ቅዱሳን፡ ዘሠርዑ፡ ለአርትዖ፡ ቤተ፡ ክርስዲያን፡ ቅድስት። አሕብሮተ፡ ሲኖዶስ፡ ዘአበው፡ ሐዋርያት፡ ኅሩያን።
-                        <foreign xml:lang="en">Index of the Statutes or Commandments of the Apostles): In the name of the Father, and the Son, and the Holy Spirit, one God. With the help of God, we begin with the good collection, with the writing of of Sinodos of fathers, the Apostles, which they established for the guidance of the holy Church. The gathering of the Sinodos of the fathers, the chosen Apostles.</foreign>
-                     </incipit>
+        <locus from="1ra" n="1"/>
+     በስመ፡ አብ፡ ወልድ፡ ወመልድ[sic]፡ ወመንፈስ፡ ቅዱስ፡ አሐዱ፡ አምላክ። ንቅድም፡ በረድኤተ፡ እግዚአብሔር፡ በሠናይ፡ ኅብረት፡ ወበጽሕፈተ፡ ሲኖዶስ፡ ዘአብው፡ ሐዋርያት፡ ቅዱሳን፡ ዘሠርዑ፡ ለአርትዖ፡ ቤተ፡ ክርስዲያን፡ ቅድስት። አሕብሮተ፡ ሲኖዶስ፡ ዘአበው፡ ሐዋርያት፡ ኅሩያን።
+     <foreign xml:lang="en">Index of the Statutes or Commandments of the Apostles): In the name of the Father, and the Son, and the Holy Spirit, one God. With the help of God, we begin with the good collection, with the writing of of Sinodos of fathers, the Apostles, which they established for the guidance of the holy Church. The gathering of the Sinodos of the fathers, the chosen Apostles.</foreign>
+       </incipit>
        <explicit>
        …
        </explicit>
@@ -255,15 +253,15 @@ Within the text all TEI markup can be used to indicate mistakes, lacunas, editor
 <msItem xml:id=“p1_i5”>
 …
  <msItem xml:id=“p1_i5.1”  class="content">
-                     <locus from="1ra" to="2vb">fols. 1ra-2vb</locus>
-                     <title type="uniform" xml:lang="la">Index of the Statutes or Commandments (təˀəzazat) of the Apostles </title>
-                     <textLang mainLang="gez">Ge'ez</textLang>
-                  </msItem>
+       <locus from="1ra" to="2vb">fols. 1ra-2vb</locus>
+       <title type="uniform" xml:lang="la">Index of the Statutes or Commandments (təˀəzazat) of the Apostles </title>
+       <textLang mainLang="gez">Ge'ez</textLang>
+</msItem>
 <msItem xml:id="p1_i5.2”  class="content">
-                     <locus from="3ra" to="40vb">fols. 3ra-40vb</locus>
-                     <title type="uniform" xml:lang="la">Statutes or Commandments (təˀəzazat) of the Apostles </title>
-                     <textLang mainLang="gez">Ge'ez</textLang>
-                  </msItem>
+       <locus from="3ra" to="40vb">fols. 3ra-40vb</locus>
+       <title type="uniform" xml:lang="la">Statutes or Commandments (təˀəzazat) of the Apostles </title>
+       <textLang mainLang="gez">Ge'ez</textLang>
+</msItem>
 …
 </msItem>
 
