@@ -67,6 +67,7 @@ Reading of [TEI guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/de/html/
 
 This means that for manuscripts made of only one part we will use only `msDesc` only, but in any case where a structure in units occurs we will use `msPart`. msPart can contain other msPart. msFrag can be used when there are at least two parts of one manuscript kept in different repositories. 
 
+### Identifiers
 Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (respectively p, i or f) and a progressive number. for nested msParts numeration should restart.
 
 ```
@@ -112,12 +113,15 @@ If there are other possible identifiers, add them with the following elements In
                   </altIdentifier>
 ```
 
+### into msPart 
+Each msPart can also contain a `summary` of the contents and a more precise description in the element [msContent](manuscript-contents).
 
 There should be a `msIdentifier` for the manuscript as a whole, with a `repository[@corresp]`. If this contains `msPart`s than each of these only needs to contain `msIdentifier` with an `idno`
 
 A `@class` can also be used in `msItem` with the abbreviated name of the unit type as in [Andrist et. al. 2013.](https://www.zotero.org/groups/comst/items/itemKey/55FG9BDS) [TBD]
 
-Each msPart can also contain a `summary` of the contents and a more precise description in the element [msContent](manuscript_contents)
+The description of the manuscript part is contained in [`physDesc`](Description), the events which affected the history of the manuscript can be added in [`history`](History) while additional informations about the manuscript (e.g. surrogates, further bibliography, etc.) have a specific element for them: [`additional`](additional)
+
 
 ## Manuscript Contents
 
