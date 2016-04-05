@@ -68,7 +68,7 @@ Reading of [TEI guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/de/html/
 This means that for manuscripts made of only one part we will use only `msDesc` only, but in any case where a structure in units occurs we will use `msPart`. msPart can contain other msPart. msFrag can be used when there are at least two parts of one manuscript kept in different repositories. 
 
 ### Identifiers
-Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (respectively p, i or f) and a progressive number. for nested msParts numeration should restart.
+Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (respectively p, i or f) and a progressive number. For nested msParts numeration should restart and use a full stop for the second level.
 
 ```
 <msDesc>
@@ -103,6 +103,34 @@ Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (res
         </msDesc>
 ```
 
+`msItem`s will have an id formed of the msPart, underscore and the item id, like `p.1.1_i1` 
+
+```
+<msPart xml:id="p1.1">
+                     <msIdentifier>
+                        <idno>
+                        </idno>
+                     </msIdentifier>
+                     <msContents>
+                        <msItem xml:id="p.1.1_i1">
+                           <locus></locus>
+                           <title></title>
+                           <msItem xml:id="p.1.1_i1.1">
+                              <locus></locus>
+                              <title></title>
+                           </msItem>
+                           <msItem xml:id="p.1.1_i1.2">
+                              <locus></locus>
+                              <title></title>
+                           </msItem>
+                        </msItem>
+                        <msItem xml:id="p.1.1_i2">
+                           <locus></locus>
+                           <title></title>
+                        </msItem>
+                     </msContents>
+                  </msPart>
+``` 
 ### More than one identifier for a manuscript or a part of manuscript
 If there are other possible identifiers, add them with the following elements Inside msIdentifier
                   
@@ -113,19 +141,18 @@ If there are other possible identifiers, add them with the following elements In
                   </altIdentifier>
 ```
 
-### into msPart 
+### Into msPart 
 Each msPart can also contain a `summary` of the contents and a more precise description in the element [msContent](manuscript-contents).
 
 There should be a `msIdentifier` for the manuscript as a whole, with a `repository[@corresp]`. If this contains `msPart`s than each of these only needs to contain `msIdentifier` with an `idno`
 
 A `@class` can also be used in `msItem` with the abbreviated name of the unit type as in [Andrist et. al. 2013.](https://www.zotero.org/groups/comst/items/itemKey/55FG9BDS) [TBD]
 
-The description of the manuscript part is contained in [`physDesc`](Description), the events which affected the history of the manuscript can be added in [`history`](History) while additional informations about the manuscript (e.g. surrogates, further bibliography, etc.) have a specific element for them: [`additional`](additional)
-
+The description of the manuscript part is contained in [`physDesc`](Description), the events which affected the history of the manuscript can be added in [`history`](History) while additional informations about the manuscript (e.g. surrogates, further bibliography, etc.) have a specific element for them: [`additional`](additional).
 
 ## Manuscript Contents
 
-The contents of the manuscript should be given into the smallest possible unit (msPart) to which they refer to, into an `msContent`. 
+The contents of each manuscript part should be given into the smallest possible unit (`msPart`) to which they refer to, into an `msContent`, but they can be added at any level in a hierarchy of parts. 
 
 ```
 <msContents>
