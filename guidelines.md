@@ -5,6 +5,16 @@ TEI should always be referred to for definitions and use of elements and attribu
 However TEI is not a prescriptive system or a schema, and the present guidelines describe the declension of the TEI for this project and its purposes. Whenever possible the reason for a particular encoding decision is given. This shall help also to track bugs related to data entry.
 
 ## Title
+
+```
+<titleStmt>
+    <title>Senodos</title>
+    <author xml:id="DN"/>
+    <editor role="generalEditor" xml:id="AB"/>
+    <funder>Akademie der Wissenschaften in Hamburg</funder>
+</titleStmt>
+```
+
 Authors and editors are referred to only by `@xml:id`
 
     <author xml:id="DN"/>
@@ -335,17 +345,20 @@ The physical description of a Manuscript or manuscript part is contained in an e
 ##### Origin
 
 
+***
+## Additional 
 
-#### Additional 
+***
+## People
 
-#### People
+***
+## Keywords
 
-#### Keywords
+***
+## Languages
 
-#### Languages
-
-
-#### Revisions
+***
+## Revisions
 It is very important, at the end of each section of work of improvement of a record to record a `change`in the `revisionDesc` element of the `teiHeader`.
 In the attribute `@who` enter your id, in the `@when` enter the date of the change, in the format YYYY-MM-DD. Inside the element, briefly describe the changes you have made.
 
