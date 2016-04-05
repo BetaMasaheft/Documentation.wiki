@@ -376,7 +376,45 @@ Measurements in `dimensions` should always be given in millimiters.
 Give a `@xml:id` to each item in the list to be able to refer to this unit, 
 using “q” and a consecutive number. You can also nest lists, following the same id pattern used for [`msPart`](guidelines#identifiers) for example.
 
+You can also add a `condition` element containing a full markedup description of the condition of the manuscript. Do indicate any way a general value from the State of Preservation Taxonomy for indexing purposes.
+
+    <condition xml:id="St02">deficient</condition> 
+
 ###### Layout Description
+`layoutDesc` contains the description of how the text is laid out on the page.
+
+Each layout information is given in a `layout` element therein. 
+
+For example for measurement a series of specific purpose attributes and elements can be used
+
+```
+<layout columns="1" writtenLines="18">
+   <dimensions unit="mm">
+      <height>245</height>
+      <width>210</width>
+      <dim type="intercolumn">15</dim>
+   </dimensions>
+   <dimensions type="margin">
+      <dim type="top">35</dim>
+      <dim type="bottom">65</dim>
+      <dim type="right">40</dim>
+      <dim type="left">15</dim>
+    </dimensions>
+</layout>
+```
+If the layout measurement refer to a specific part of the manuscript a `locus` element can be used within `layout` to provide the range or a @corresp with the id of the msPart, msItem or quire in the collation, whichever might be relevant.
+
+      <layout corresp="#p.1.1_i1" columns="1" writtenLines="18">
+         …
+      </layout>
+or
+
+      <layout columns="1" writtenLines="18">
+         <locus from=“1r” to=“20v”>
+         …
+      </layout>
+
+`@columns` contains the number of columns on a page, 
 
 ##### Hands Description
 
