@@ -493,6 +493,19 @@ You can always also add a `locus` within `handNote` to determine where the hand 
 
 
 ##### Decoration Description
+`decoDesc` contains a description of any decorative element. Each is listed in a `decoNote` as follows
+
+```
+  <decoNote type="miniature" xml:id="min_1">
+        <locus target="#1r"/>
+        <desc>drawing of a cross; black ink.</desc>
+  </decoNote>
+  <decoNote type="frames" xml:id="frm_5">
+       <locus target="#41r"/>
+       <desc>wide, coloured (red and black), horizontal ornamental band over col. a-b, at the incipit of text I.-3), with three lateral pendants reaching l.6 whose the central one decorated with a cross; the horizontal band extends to the top of the page(interlaces, crosses).</desc>
+  </decoNote>
+```
+Include always a `locus[@target]` to identify the position of the drawing.
 
 ##### Additions
 
