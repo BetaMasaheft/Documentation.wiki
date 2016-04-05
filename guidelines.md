@@ -178,8 +178,10 @@ The contents of each manuscript part should be given into the smallest possible 
 </msContents>
 ```
 
+##### Summary
 `msContents` can contain a `summary` of the contents, but these can be structurally described with nested `msItem`s. 
 
+##### msItem
 `msItem` will hold information about contents of the manuscript.
 ```
  <msItem xml:id=“p1_i5”>
@@ -204,9 +206,10 @@ The contents of each manuscript part should be given into the smallest possible 
 </msItem>
 
 ```
-
+###### Locus
 `locus` element can be used almost everywhere to indicate the physical location of an item. It contains always the two attributes `@from` and `to`. Please do not use other numbering systems or spaces within these attributes. When a line number is given, use also `@n`.
 
+###### Title
 `title` will point to a univocally identified work, for `msItem`s which correspond to an identifiable work or can be identified as a work. The id of the work in the authority list file will be given in a `@corresp`
      
       <title type=“complete” xml:lang="la" corresp="LIT1468GadlaK">Gädlä Kiros</title>
@@ -216,13 +219,15 @@ you can use `@type` to give information about the completeness of the text. Allo
 * Incomplete
 * 
 
+###### Rubric
 `rubric` contains the text of any rubric or heading attached to a particular manuscript item.
 
+###### Incipit and Explicit
 `incipit` and `explicit` will contain a `locus` and the original text directly within the element. their language will be assumed to be the one given in `textLang` if not otherway specified. Translations of the text will have to be into a `foreign` specifying the language of the translation. More than one translation can be added. 
 
 Within the text all TEI markup can be used to indicate mistakes, lacunas, editorial interventions, etc.
 
-
+##### msItem for contents of a work
 > N.B.: You can nest into a `msItem` also other `msItems` which describe part of a work. In this case, please use `@class` with value “content”. 
 
 
@@ -243,6 +248,8 @@ Within the text all TEI markup can be used to indicate mistakes, lacunas, editor
 </msItem>
 
 ```
+
+##### listBibl[@type=‘mss’]
 A `listBibl` containing `bibl` elements as in the bibliographical references can be given in each `msItem`.
 A special `listBibl` with `@type=‘mss’` will contain references to similar manuscripts. Note that informations about these manuscripts should be stored with the manuscripts for coherence, thus a pointer to the manuscript file will be given and that will contain the bibliographical references, date, etc.
 
