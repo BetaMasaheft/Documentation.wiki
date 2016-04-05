@@ -170,7 +170,7 @@ There should be a `msIdentifier` for the manuscript as a whole, with a `reposito
 
 A `@class` can also be used in `msItem` with the abbreviated name of the unit type as in [Andrist et. al. 2013.](https://www.zotero.org/groups/comst/items/itemKey/55FG9BDS) [TBD]
 
-The description of the manuscript part is contained in [`physDesc`](Description), the events which affected the history of the manuscript can be added in [`history`](History) while additional informations about the manuscript (e.g. surrogates, further bibliography, etc.) have a specific element for them: [`additional`](additional).
+The description of the manuscript part is contained in [`physDesc`](guidelines#Description), the events which affected the history of the manuscript can be added in [`history`](guidelines#History) while additional informations about the manuscript (e.g. surrogates, further bibliography, etc.) have a specific element for them: [`additional`](guidelines#additional).
 
 
 #### Manuscript Contents
@@ -343,6 +343,40 @@ In `material` enter the id of the value from the Forms taxonomy.
 In `objectType` if different from Codex, enter one of the following values
 * Scroll
 * Leporello
+
+`extent` contains information about the global dimensions of the object
+```
+<extent>
+  <measure unit="leaf">183</measure>
+  <measure unit="leaf" type="blank">3</measure>
+  <measure unit="quire">25</measure>
+  <dimensions type="outer" unit="mm">
+      <height>370</height>
+      <width>270</width>
+      <depth>115</depth>
+  </dimensions>
+</extent>
+```
+Measurements in `dimensions` should always be given in millimiters.
+
+`collation` can be used to give textual information about how the leaves are arranged.
+
+```
+<collation>
+    <list>
+       <item xml:id="q1">
+           <dim unit="leaf">10</dim>
+           <locus from="1r" to="10v"/>
+       </item>
+       <item xml:id="q2">
+           <dim unit="leaf">10</dim>
+           <locus from="11r" to="20v"/>
+       </item>
+      …
+</collation>
+```
+Give a `@xml:id` to each item in the list to be able to refer to this unit, 
+using “q” and a consecutive number. You can also nest lists, following the same id pattern used for [`msPart`](guidelines#identifiers) for example.
 
 ###### Layout Description
 
