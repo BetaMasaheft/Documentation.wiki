@@ -69,6 +69,13 @@ All information related to places or people should be stored in the authority fi
 
    > The manuscript was perhaps found in `<placeName corresp="LOC2969Ensala"> Ǝnsälale </placeName>` but there is no agreement about this.
 
+
+#### PersName types
+There are some standard typologies of persons identified in the record description
+* scribe
+* donor
+*
+
 ***
 
 ## ID structure
@@ -227,7 +234,7 @@ The contents of each manuscript part should be given into the smallest possible 
 ###### Locus
 `locus` element can be used almost everywhere to indicate the physical location of an item. It contains always the two attributes `@from` and `to`. Please do not use other numbering systems or spaces within these attributes. When a line number is given, use also `@n`. A list of individual references at page level (without line indication) can be given in a single `layout` with a `@target`
 
-    <locus target="#28v #33r #49r #50v #55v #82r #82v #83r #83v #84v #85r/>
+    <locus target="#28v #33r #49r #50v #55v #82r #82v #83r #83v #84v #85r”/>
 
 ###### Title
 `title` will point to a univocally identified work, for `msItem`s which correspond to an identifiable work or can be identified as a work. The id of the work in the authority list file will be given in a `@corresp`
@@ -435,13 +442,16 @@ Allowed values of `@type` here are
 * pricking
 * punctuation
 * cruces
-* 
+* CruxAnsata
+* ChiRho
+*
 
 Allowed values of `@subtype` here are 
 * pattern
 * usage
 * executed
 * dividers
+*
 
 `ab` can contain `locus` if you need to state precisely where an event occours.
 
@@ -462,6 +472,23 @@ Allowed values of `@subtype` here are
  
 
 ##### Hands Description
+
+Into `handDesc` you can have as many `handNote` as you wish.
+
+```
+<handNote script="Ethiopic" xml:id="h1" corresp="#p1.2 #p1.3">
+    15th Century square script?
+  <rs type="ink">Black, red</rs>
+  <persName role=“scribe” corresp="PRS1691Alib"/>
+  <date>Mid 15th - mid 15th-cent.</date>
+  <desc>Regular, by a well-trained hand</desc>
+  <ab type="rubrication">Nomina Sacra</ab>
+</handNote>
+
+```
+Give an `@xml:id` to each handNote to able to refer to it in other parts of the record. You can also use `@corresp` to point to `msPart`s or `msItem`s in which this hand is used.
+You can always also add a `locus` within handNote to determine where the hand is used. This can overlap with the corresponding parts without any problem.
+
 
 ##### Decoration Description
 
