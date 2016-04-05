@@ -315,6 +315,12 @@ The physical description of a Manuscript or manuscript part is contained in an e
 
 ##### Object Description
 
+
+
+###### Support Description
+
+###### Layout Description
+
 ##### Hands Description
 
 ##### Decoration Description
@@ -341,15 +347,16 @@ The physical description of a Manuscript or manuscript part is contained in an e
 
 #### Revisions
 It is very important, at the end of each section of work of improvement of a record to record a `change`in the `revisionDesc` element of the `teiHeader`.
+In the attribute `@who` enter your id, in the `@when` enter the date of the change, in the format YYYY-MM-DD. Inside the element, briefly describe the changes you have made.
 
 ```
 <revisionDesc>
          <change when="2010-12-04">registered</change>
-         <change who="ethioleader" when="2010-06-10T13:13:52.299Z">created</change>
-         <change who="DNosnitsin" when="2015-09-11T19:18:15.444Z">last edited</change>
-         <change who="PietroLiuzzo" when="2016-03-10T17:51:23.806Z">transformed from mycore to TEI P5</change>
+         <change who="DN" when="2015-09-11T19:18:15.444Z">last edited</change>
+         <change who="PL” when="2016-03-10T17:51:23.806Z">transformed from mycore to TEI P5</change>
       </revisionDesc>
 ```
+
 
 
 
