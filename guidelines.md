@@ -225,7 +225,9 @@ The contents of each manuscript part should be given into the smallest possible 
 
 ```
 ###### Locus
-`locus` element can be used almost everywhere to indicate the physical location of an item. It contains always the two attributes `@from` and `to`. Please do not use other numbering systems or spaces within these attributes. When a line number is given, use also `@n`.
+`locus` element can be used almost everywhere to indicate the physical location of an item. It contains always the two attributes `@from` and `to`. Please do not use other numbering systems or spaces within these attributes. When a line number is given, use also `@n`. A list of individual references at page level (without line indication) can be given in a single `layout` with a `@target`
+
+    <locus target="#28v #33r #49r #50v #55v #82r #82v #83r #83v #84v #85r/>
 
 ###### Title
 `title` will point to a univocally identified work, for `msItem`s which correspond to an identifiable work or can be identified as a work. The id of the work in the authority list file will be given in a `@corresp`
@@ -432,6 +434,8 @@ Allowed values of `@type` here are
 * ruling
 * pricking
 * punctuation
+* cruces
+* 
 
 Allowed values of `@subtype` here are 
 * pattern
