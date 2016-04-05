@@ -180,13 +180,44 @@ The contents of each manuscript part should be given into the smallest possible 
 
 `msContents` can contain a `summary` of the contents, but these can be structurally described with nested `msItem`s. 
 
+`msItem` will hold information about contents of the manuscript.
+```
+ <msItem xml:id=“p1_i5”>
+                     <locus from="1ra" to="182vb">1ra-182vb</locus>
+                     <title type="Complete">I. Sinodos</title>
+                     <rubric>Numbers and incipit of canons;
+                incipit of prayers; incipit of texts; elements of the punctuation
+                signs.</rubric>
+                     <incipit>Fol. 1ra, l.1: በስመ፡ አብ፡ ወልድ፡ ወመልድ[sic]፡ ወመንፈስ፡ ቅዱስ፡ አሐዱ፡ አምላክ። ንቅድም፡ በረድኤተ፡ እግዚአብሔር፡ በሠናይ፡ ኅብረት፡ ወበጽሕፈተ፡ ሲኖዶስ፡ ዘአብው፡ ሐዋርያት፡ ቅዱሳን፡ ዘሠርዑ፡ ለአርትዖ፡ ቤተ፡ ክርስዲያን፡ ቅድስት። አሕብሮተ፡ ሲኖዶስ፡ ዘአበው፡ ሐዋርያት፡ ኅሩያን።<foreign xml:lang="en">Fol. 1ra, l.1 ( Index of the Statutes or Commandments of the Apostles): In the name of the Father, and the Son, and the Holy Spirit, one God. With the help of God, we begin with the good collection, with the writing of of Sinodos of fathers, the Apostles, which they established for the guidance of the holy Church. The gathering of the Sinodos of the fathers, the chosen Apostles.</foreign>
+                     </incipit>
+                     <explicit>Fol. 182vb, l.25: ኦኤጲስ፡ ቆጶሳት፡ ወከመዝ፡ ሥርዑ፡ ወሐግጉ። ሥርዓተ፡ ንስሐ፡ ከመ፡ ኢይሙት፡ ኀጥእ፡ በኀጢአቱ። ሀብዎሙ፡ ንሥሐ፡ ለእለ፡ ይፈቅዱ፡ ይነስሑ። <foreign xml:lang="en">Fol. 182vb, l. 25 (</foreign>
+                     </explicit>
+                     <listBibl>
+…
+</listBibl>
+<note/>
+</msItem>
+
+```
 
 Note that the `locus` element contains always the two attributes `@from` and `to`. Do not use other numbering systems or spaces within these attributes.
 
 `title` will point to a univocally identified work, for `msItem`s which correspond to an identifiable work or can be identified as a work. The id of the work in the authority list file will be given in a `@corresp`
      
-      <title type="uniform" xml:lang="la" corresp="LIT1468GadlaK">Gädlä Kiros</title>
+      <title type=“complete” xml:lang="la" corresp="LIT1468GadlaK">Gädlä Kiros</title>
 
+you can use `@type` to give information about the completeness of the text. Allowed values are
+* Complete
+* Incomplete
+* 
+
+
+
+You can nest into the msItem also msItems which describe part of a work. In this case, please use `@class` with value “content”. 
+
+```
+SENODOS example
+```
 
 ### Colophon
 ```
