@@ -244,8 +244,21 @@ Within the text all TEI markup can be used to indicate mistakes, lacunas, editor
 
 ```
 A `listBibl` containing `bibl` elements as in the bibliographical references can be given in each `msItem`.
-A special `listBibl` with `@type=‘mss’` will contain references to similar manuscripts. Note that informations about these manuscripts should be stored with the manuscripts for coherence. 
+A special `listBibl` with `@type=‘mss’` will contain references to similar manuscripts. Note that informations about these manuscripts should be stored with the manuscripts for coherence, thus a pointer to the manuscript file will be given and that will contain the bibliographical references, date, etc.
 
+``` 
+<listBibl type="mss">
+   <bibl corresp="EMML430">
+     <ptr target="EMML430.xml#p.1.5_i6"/>
+     <citedRange unit="fol" from="104r" to="112v"/>
+   </bibl>
+   <bibl corresp="EMML615"/>
+</listBibl>
+
+```
+If the item id is known, enter a `ptr` with a `@target` which points to the exact location.
+If the range indicated differs from the one specified for that unit in the target manuscript description, then enter a `citedRange` with a `@unit=‘fol’` and the usual `@from` and `@to`. 
+`note` can contain any other information which cannot be better structured in the description
  
 
 ### Colophon
