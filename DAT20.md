@@ -12,6 +12,10 @@ The transoform is operated by a [simple XSLT](https://github.com/SChAth/ScAthiop
 a [sample map](https://github.com/SChAth/ScAthiop/blob/master/places/map.html) layer visualized with leaflet has also been prepared for testing
 
 Some more churches/institutions with coordinates can be found in [this file](https://docs.google.com/spreadsheets/d/1cX2hfO_TkybB47L-ZwtRIWcS4n7mT8IGN4UbrW-yz9Q/edit#gid=615569177)
+these are the same which are in Institutions in mycore, but mycore should be preferred over these records.
+
+[Another gazeetter, with coordinates but with simplified toponyms](https://docs.google.com/spreadsheets/d/16sJ2PT79jtVWLQwe87JYSOQYYqlJWyqdrHCOp-4gX-s/edit#gid=435629827).
+ 
 ## Prerequisites
 Data needs to have coordinates.
 
