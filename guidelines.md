@@ -170,7 +170,7 @@ There should be a `msIdentifier` for the manuscript as a whole, with a `reposito
 
 A `@class` can also be used in `msItem` with the abbreviated name of the unit type as in [Andrist et. al. 2013.](https://www.zotero.org/groups/comst/items/itemKey/55FG9BDS) [TBD]
 
-The description of the manuscript part is contained in [`physDesc`](guidelines#Description), the events which affected the history of the manuscript can be added in [`history`](guidelines#History) while additional informations about the manuscript (e.g. surrogates, further bibliography, etc.) have a specific element for them: [`additional`](guidelines#additional).
+The description of the manuscript part is contained in [`physDesc`](guidelines#description), the events which affected the history of the manuscript can be added in [`history`](guidelines#history) while additional informations about the manuscript (e.g. surrogates, further bibliography, etc.) have a specific element for them: [`additional`](guidelines#additional).
 
 
 #### Manuscript Contents
