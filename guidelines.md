@@ -164,6 +164,10 @@ The description of the manuscript part is contained in [`physDesc`](Description)
 
 #### Description
 
+The physical description of a Manuscript or manuscript part is contained in an element called `physDesc`.
+
+
+
 #### History
 
 #### Manuscript Contents
@@ -281,14 +285,16 @@ If the range indicated differs from the one specified for that unit in the targe
 
  
 
-#### Colophon
+##### Colophon
 At any point of the description of the contents a `msItem` with `@xml:id=‘coloph’` can be used to enter the Colophon. This will be entered with a special element `colophon` within the `msItem`
 ```
 <msItem xml:id="coloph">
   <colophon>
-                        <locus from="49rb" n="28"/>በአስተሐምሞ፡ በትእዛዘ። እግዚአብሔር፡ ገበርክዎ፡ ለዝንቱ፡ ነገር ።</colophon>
-                   
-                  </msItem>
+    <locus from="49rb" n="28"/>
+    በአስተሐምሞ፡ በትእዛዘ። እግዚአብሔር፡ ገበርክዎ፡ ለዝንቱ፡ ነገር ።
+  </colophon>
+</msItem>
+
 ```
 
 #### Note
@@ -296,10 +302,16 @@ At any point of the description of the contents a `msItem` with `@xml:id=‘colo
 `note` can contain any other information which cannot be better structured in the description. It can be used within most elements of a manuscript description.
 
 ```
-<note>
-Written in hand <ref target="#Hc" />, cp. also Additiones <ref target="#a1"/>, <ref target="#a4"/>, <ref target="#a8"/>, <ref target="#a10"/>, <ref target="#a12"/>. 
-The note is written over erased punctuation sign.
-</note>
+<msItem xml:id="coloph">
+  <colophon>
+    <locus from="49rb" n="28"/>
+    በአስተሐምሞ፡ በትእዛዘ። እግዚአብሔር፡ ገበርክዎ፡ ለዝንቱ፡ ነገር ።
+  </colophon>
+  <note>
+    Written in hand <ref target="#Hc" />, cp. also Additiones <ref target="#a1"/>, <ref target="#a4"/>, <ref target="#a8"/>, <ref target="#a10"/>, <ref target="#a12"/>. 
+    The note is written over erased punctuation sign.
+  </note>
+</msItem>
 ```
 
 
