@@ -11,7 +11,7 @@ Currently the schema does not take altitude, which is recorded in the mycore dat
 The transoform is operated by a [simple XSLT](https://github.com/SChAth/ScAthiop/blob/master/places/mycore2geojson.xsl). All data in MyCore needs to be downloaded and converted. 
 a [sample map](https://github.com/SChAth/ScAthiop/blob/master/places/map.html) layer visualized with leaflet has also been prepared for testing
 
-Some more churches/institutions with coordinates can be found in [this file](https://drive.google.com/drive/blank?action=locate&id=0B7NdrqhsfCU-bXNIV0lYcFVVY19Pa0FmR2Z4bkx0Q2F2d3RB)
+Some more churches/institutions with coordinates can be found in [this file](https://docs.google.com/spreadsheets/d/1cX2hfO_TkybB47L-ZwtRIWcS4n7mT8IGN4UbrW-yz9Q/edit#gid=615569177)
 ## Prerequisites
 Data needs to have coordinates.
 
