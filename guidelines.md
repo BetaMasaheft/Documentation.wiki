@@ -184,22 +184,24 @@ The contents of each manuscript part should be given into the smallest possible 
 <msContents>
     <summary>
        I) Gädlä Kiros (fols. 5ra-43rb)
-      II) Mälkəˀa Kiros (II) (fols. 43va-50va)
-     III) Mälkəˀa Kiros (III) (fols. 50vb-51va)
+      II) Mälkəˀa Kiros (fols. 43va-50va)
+     III) Mälkəˀa Kiros (fols. 50vb-51va)
  	</summary>
     <msItem xml:id=“p1.1_i1">
-       <locus from=“5ra" to=“43vb"/>
-       <title type="uniform" xml:lang="la" corresp="">Gädlä Kiros</title>
+       <locus from=“5ra" to="43vb"/>
+       <title type="uniform" corresp="LIT1488GadlaQ"/>
        <textLang mainLang="gez">Ge'ez</textLang>
     </msItem>
-    <msItem xml:id=“p1.1_i2">
-       <locus from=“43va” to=“50va”/>
-       <title type="uniform" xml:lang="la" corresp="">Mälkəˀa Kiros (II)</title>
+    <msItem xml:id="p1.1_i2">
+       <locus from="43va" to="50va"/>
+       <title type="uniform" corresp="LIT0000MalkaK”>Mälkəˀa Kiros</title>
        <textLang mainLang="gez">Ge'ez</textLang>
     </msItem>
 …
 </msContents>
 ```
+
+`title` should point with a `@corresp` to the identifier of the Work in the Authority list. In the Text file alternative titles in different languages should be given.
 
 ##### Summary
 `msContents` can contain a `summary` of the contents, but these can be structurally described with nested `msItem`s. 
@@ -476,8 +478,8 @@ Allowed values of `@subtype` here are
 Into `handDesc` you can have as many `handNote` as you wish.
 
 ```
-<handNote script="Ethiopic" xml:id="h1" corresp="#p1.2 #p1.3">
-    15th Century square script?
+<handNote script="Ethiopic" xml:id=“h1” corresp="#p1.2 #p1.3 #a4”>
+  <ab type="script"> 15th Century square script?</ab>
   <rs type="ink">Black, red</rs>
   <persName role=“scribe” corresp="PRS1691Alib"/>
   <date>Mid 15th - mid 15th-cent.</date>
@@ -487,7 +489,7 @@ Into `handDesc` you can have as many `handNote` as you wish.
 
 ```
 Give an `@xml:id` to each handNote to able to refer to it in other parts of the record. You can also use `@corresp` to point to `msPart`s or `msItem`s in which this hand is used.
-You can always also add a `locus` within handNote to determine where the hand is used. This can overlap with the corresponding parts without any problem.
+You can always also add a `locus` within `handNote` to determine where the hand is used. This can overlap with the corresponding parts without any problem.
 
 
 ##### Decoration Description
