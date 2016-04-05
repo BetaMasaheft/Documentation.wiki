@@ -117,9 +117,11 @@ There should be a `msIdentifier` for the manuscript as a whole, with a `reposito
 
 A `@class` can also be used in `msItem` with the abbreviated name of the unit type as in [Andrist et. al. 2013.](https://www.zotero.org/groups/comst/items/itemKey/55FG9BDS) [TBD]
 
+Each msPart can also contain a `summary` of the contents and a more precise description in the element [msContent](manuscript_contents)
+
 ## Manuscript Contents
 
-The contents of the manuscript should be given into the smallest possible unit to which they refer to, into an `msContent`. 
+The contents of the manuscript should be given into the smallest possible unit (msPart) to which they refer to, into an `msContent`. 
 
 ```
 <msContents>
