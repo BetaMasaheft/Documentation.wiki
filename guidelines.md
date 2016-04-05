@@ -38,6 +38,8 @@ If need an indication of exact reference, it should be given in a `citedRange` e
 
     <bibl><ptr target="Villa"/><citedRange unit="page">5-13</citedRange></bibl>
 
+Please note that lists of references about a manuscript should be kept with the manuscript and bibliography about a text should be kept with the text, etc.
+
 ***
 
 ## Named Entities
@@ -276,14 +278,41 @@ A special `listBibl` with `@type=‘mss’` will contain references to similar m
 ```
 If the item id is known, enter a `ptr` with a `@target` which points to the exact location.
 If the range indicated differs from the one specified for that unit in the target manuscript description, then enter a `citedRange` with a `@unit=‘fol’` and the usual `@from` and `@to`. 
-`note` can contain any other information which cannot be better structured in the description
+
  
 
-### Colophon
+#### Colophon
+At any point of the description of the contents a `msItem` with `@xml:id=‘coloph’` can be used to enter the Colophon. This will be entered with a special element `colophon` within the `msItem`
 ```
-<msItem>
+<msItem xml:id="coloph">
   <colophon>
-<locus>Fol. 49rb, l.28</locus>በአስተሐምሞ፡ በትእዛዘ። እግዚአብሔር፡ ገበርክዎ፡ ለዝንቱ፡ ነገር ።Written in hand c, cp. also Additiones 1, 4, 8, 10, 12. The note is written
-                    over erased punctuation sign.</colophon>
+                        <locus from="49rb" n="28"/>በአስተሐምሞ፡ በትእዛዘ። እግዚአብሔር፡ ገበርክዎ፡ ለዝንቱ፡ ነገር ።</colophon>
+                   
                   </msItem>
 ```
+
+#### Note
+
+`note` can contain any other information which cannot be better structured in the description. It can be used within most elements of a manuscript description.
+
+```
+<note>
+Written in hand <ref target="#Hc" />, cp. also Additiones <ref target="#a1"/>, <ref target="#a4"/>, <ref target="#a8"/>, <ref target="#a10"/>, <ref target="#a12"/>. 
+The note is written over erased punctuation sign.
+</note>
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
