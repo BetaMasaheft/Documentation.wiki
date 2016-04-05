@@ -131,7 +131,7 @@ Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (res
                      </msContents>
                   </msPart>
 ``` 
-### More than one identifier for a manuscript or a part of manuscript
+#### More than one identifier for a manuscript or a part of manuscript
 If there are other possible identifiers, add them with the following elements Inside msIdentifier
                   
 ```   
@@ -150,7 +150,11 @@ A `@class` can also be used in `msItem` with the abbreviated name of the unit ty
 
 The description of the manuscript part is contained in [`physDesc`](Description), the events which affected the history of the manuscript can be added in [`history`](History) while additional informations about the manuscript (e.g. surrogates, further bibliography, etc.) have a specific element for them: [`additional`](additional).
 
-## Manuscript Contents
+#### Description
+
+#### History
+
+#### Manuscript Contents
 
 The contents of each manuscript part should be given into the smallest possible unit (`msPart`) to which they refer to, into an `msContent`, but they can be added at any level in a hierarchy of parts. 
 
