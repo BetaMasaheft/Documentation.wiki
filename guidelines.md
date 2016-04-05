@@ -508,6 +508,25 @@ You can always also add a `locus` within `handNote` to determine where the hand 
 Include always a `locus[@target]` to identify the position of the drawing.
 
 ##### Additions
+Always in physDesc, you can add a `additions` element, which will contain a `list` of additions. Each `item` will have a structure as follows. 
+
+```
+<list>
+<item xml:id="a1">Acquisition note.
+    <locus target="#40vb" n="30"/>
+    <q xml:lang="gez">አጥረይክዋ፡ አነ፡ ገበረ፡ መድኅን፡ በመን{ፈ}ሰ፡ ጥበብ፡</q>
+    <q xml:lang="en">I acquired it (this book), Gäbrä Mädḫən, through the spirit of wisdom.</q>
+</item>
+ <item xml:id="e1">
+Crude recent notes in pen and in
+                pencil throughout the manuscript, above and below the text (e.g. <locus target="#1rv #2r #4r"/> Crude drawings in
+                pencil, mixed with crude notes, on <locus target="#45r"/>.</item>
+</list>
+```
+
+`@xml:id` will use “a” and a consecutive number. In case of other contents (varia) this will have an id with “e”.
+
+
 
 ##### Binding Description
 
