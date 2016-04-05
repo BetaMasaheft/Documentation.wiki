@@ -118,6 +118,7 @@
 | [GUI11](GUI11)| Map Viewer | Generic | 1||
 | [GUI12](GUI12)| Add Ludulfus for use in exist-db css | Team | 3||
 | [GUI13](GUI13)| Use numeric values only for Display of ids and urls | Team | 3||
+| [GUI14](GUI14)| Manuscript Viewer | Generic | 1||
 
 ## Data Management 
 
