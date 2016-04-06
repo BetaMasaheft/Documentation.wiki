@@ -507,7 +507,7 @@ Into `handDesc` you can have as many `handNote` as you wish.
 ```
 <handNote script="Ethiopic" xml:id=“h1” corresp="#p1.2 #p1.3 #a4”>
   <ab type="script"> 15th Century square script?</ab>
-  <rs type="ink">Black, red</rs>
+  <seg type="ink">Black, red</seg>
   <persName role=“scribe” corresp="PRS1691Alib"/>
   <date>Mid 15th - mid 15th-cent.</date>
   <desc>Regular, by a well-trained hand</desc>
@@ -617,6 +617,7 @@ Please, note that within such a description all entities can be annotated, for e
  
 ***
 ## Additional 
+This is used for any other information related to the manuscript. Note `surrogates` where for example microfilms or photographs should be recorded.
 
 ```
  <adminInfo>
