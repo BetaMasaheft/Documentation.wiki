@@ -12,6 +12,9 @@ a schema should be produced and maintained with ROMA for id values, autority lis
 * a date is always needed
 * binding/@contemporary needs an extra value=partly
 * add fol in values for citedRange/@unit
+* `xml:id` compulsory everywhere
+
+
 ## Implementation
 
 ## Prerequisites
