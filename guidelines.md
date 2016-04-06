@@ -130,7 +130,7 @@ This means that for manuscripts made of only one part we will use only `msDesc` 
 Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (respectively p, i or f) and a progressive number. For nested msParts numeration should restart and use a full stop for the second level.
 
 ```
-<msDesc>
+<msDesc xml:id="ms">
   <msIdentifier>
      <repository corresp="INS00000030Addaqaharsi"/>
      <idno>MR-023</idno>
@@ -372,7 +372,7 @@ Into `supportDesc` a series of information about the material support are given.
 </support>
 
 ```
-In `material` enter the id of the value from the [Writing Material taxonomy](https://github.com/SChAth/Authority-Files/blob/master/WritingMaterial.xml).
+In `material/@corresp` enter the id of the value from the [Writing Material taxonomy](https://github.com/SChAth/Authority-Files/blob/master/WritingMaterial.xml).
 
 In `objectType` if different from Codex, enter one of the following values
 * Scroll
@@ -414,7 +414,9 @@ using “q” and a consecutive number. You can also nest lists, following the s
 
 You can also add a `condition` element containing a full markedup description of the condition of the manuscript. Do indicate any way a general value from the State of Preservation Taxonomy for indexing purposes.
 
-    <condition xml:id="St02">deficient</condition> 
+    <condition corresp="St02">deficient</condition> 
+
+value of `@corresp` is the corresponding id from the [state of preservation taxonomy](https://github.com/SChAth/Authority-Files/blob/master/StatePreservation.xml)
 
 ###### Layout Description
 `layoutDesc` contains the description of how the text is laid out on the page.
@@ -522,15 +524,20 @@ You can always also add a `locus` within `handNote` to determine where the hand 
 `decoDesc` contains a description of any decorative element. Each is listed in a `decoNote` as follows
 
 ```
-  <decoNote type="miniature" xml:id="min_1">
+  <decoNote type="miniature" xml:id=“d1">
         <locus target="#1r"/>
         <desc>drawing of a cross; black ink.</desc>
   </decoNote>
-  <decoNote type="frames" xml:id="frm_5">
+  <decoNote type="frame" xml:id=“d2”>
        <locus target="#41r"/>
        <desc>wide, coloured (red and black), horizontal ornamental band over col. a-b, at the incipit of text I.-3), with three lateral pendants reaching l.6 whose the central one decorated with a cross; the horizontal band extends to the top of the page(interlaces, crosses).</desc>
   </decoNote>
 ```
+
+Available values of `@types` for decorations are
+* frame
+* miniature
+
 Include always a `locus[@target]` to identify the position of the drawing.
 
 ##### Additions
@@ -538,7 +545,8 @@ Always in physDesc, you can add a `additions` element, which will contain a `lis
 
 ```
 <list>
-<item xml:id="a1">Acquisition note.
+<item xml:id="a1">
+    <desc>Acquisition note.</desc>
     <locus target="#40vb" n="30"/>
     <q xml:lang="gez">አጥረይክዋ፡ አነ፡ ገበረ፡ መድኅን፡ በመን{ፈ}ሰ፡ ጥበብ፡</q>
     <q xml:lang="en">I acquired it (this book), Gäbrä Mädḫən, through the spirit of wisdom.</q>
@@ -581,6 +589,8 @@ If among these also marginal additions or additions on guard leafs need to be ad
 * inapplicable
 * unknown
 * true
+* partly
+
 You can always further specify this information within one of the `decoNote` elements within `binding`.
 For `decoNote[@type=‘bindingMaterial’]` use `material` and one of the values of the [corresponding taxonomy](https://github.com/SChAth/Authority-Files/blob/master/BindingMaterial.xml). 
 
