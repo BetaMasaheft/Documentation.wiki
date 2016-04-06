@@ -9,7 +9,8 @@ a schema should be produced and maintained with ROMA for id values, autority lis
 * some info will only use manuscripts ids and produce separate files
 * some info will be with the TEXT, not with the manuscript
 * for people and places and index, update files to use full value. normalization should be performed first on the abbreviations (get distinct values out of it and compare to list in EAE see [DAT22](DAT22) and [DAT23](DAT23)
-
+* a date is always needed
+* binding/@contemporary needs an extra value=partly
 ## Implementation
 
 ## Prerequisites
