@@ -23,6 +23,10 @@ It can be expanded with much more information, following TEI guidelines for [`pl
    </text>
 ```
 `type`contains a value from the [controlled list of Qualifiers](https://docs.google.com/spreadsheets/d/1a0LtliOVuXoRcDhgj3p5V1Z2i-M5k5_MkT6YgPgh04s/edit#gid=1295787771)
+in `relation` allowed values of `@name` are
+* contains
+* nearBy
+* partOf
 
 ***
 For Institutions where manuscripts are preserved, some more information is required.
