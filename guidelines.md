@@ -11,8 +11,8 @@ A template with comments for a manuscript description is available [here](https:
 ```
 <titleStmt>
     <title>Senodos</title>
-    <editor corresp="DN"/>
-    <editor role="generalEditor" corresp="AB"/>
+    <editor key="DN"/>
+    <editor role="generalEditor" key="AB"/>
     <funder>Akademie der Wissenschaften in Hamburg</funder>
 </titleStmt>
 ```
@@ -367,12 +367,12 @@ Into `supportDesc` a series of information about the material support are given.
 ```
 <support>
   <watermark/>
-  <material corresp="WMat01">Parchment</material>
+  <material key=“Parchment”/>
   <objectType>Codex</objectType>
 </support>
 
 ```
-In `material/@corresp` enter the id of the value from the [Writing Material taxonomy](https://github.com/SChAth/Authority-Files/blob/master/WritingMaterial.xml).
+In `material/@key` enter the a value from the [Writing Material taxonomy](https://github.com/SChAth/Authority-Files/blob/master/WritingMaterial.xml). oXygen should prompt the values from the schema.
 
 In `objectType` if different from Codex, enter one of the following values
 * Scroll
@@ -414,7 +414,7 @@ using “q” and a consecutive number. You can also nest lists, following the s
 
 You can also add a `condition` element containing a full markedup description of the condition of the manuscript. Do indicate any way a general value from the State of Preservation Taxonomy for indexing purposes.
 
-    <condition corresp="St02">deficient</condition> 
+    <condition key=“deficient”/> 
 
 value of `@corresp` is the corresponding id from the [state of preservation taxonomy](https://github.com/SChAth/Authority-Files/blob/master/StatePreservation.xml)
 
@@ -569,8 +569,7 @@ If among these also marginal additions or additions on guard leafs need to be ad
      <decoNote>Wooden boards (recently) covered with
                 reddish-brown tooled leather. </decoNote>
      <decoNote>Four pairs of sewing stations.</decoNote>
-     <decoNote type="original"  corresp="OB03">partly</decoNote>
-     <decoNote type="bindingMaterial"><material corresp="BMat05">wood</material></decoNote>
+     <decoNote type="bindingMaterial"><material key=“wood”/></decoNote>
      <decoNote type="Endbands">
        <desc type="Headband"></desc>
        <desc type="Tailband"></desc>
@@ -591,8 +590,10 @@ If among these also marginal additions or additions on guard leafs need to be ad
 * true
 * partly
 
+oXygen should prompt the values from the schema.
+
 You can always further specify this information within one of the `decoNote` elements within `binding`.
-For `decoNote[@type=‘bindingMaterial’]` use `material` and one of the values of the [corresponding taxonomy](https://github.com/SChAth/Authority-Files/blob/master/BindingMaterial.xml). 
+For `decoNote[@type=‘bindingMaterial’]` use `material` with a key equal to one of the values of the [corresponding taxonomy](https://github.com/SChAth/Authority-Files/blob/master/BindingMaterial.xml). oXygen should prompt the values from the schema.
 
 #### History
 
@@ -626,7 +627,7 @@ This is used for any other information related to the manuscript. Note `surrogat
      </p>
    </recordHist>
    <custodialHist>
-     <custEvent type=“restoration” corresp=“Res03”/>
+     <custEvent type=“restoration” subtype=“modern”/>
    </custodialHist>
  </adminInfo>
  <surrogates>
@@ -637,7 +638,7 @@ This is used for any other information related to the manuscript. Note `surrogat
     <bibl>Ms. previously unknown</bibl>
  </listBibl>
 ```
-For custodial history events use ids from the [corresponding taxonomy](https://github.com/SChAth/Authority-Files/blob/master/Restoration.xml). 
+For custodial history events use @subtype with one of the suggested values from the [corresponding taxonomy](https://github.com/SChAth/Authority-Files/blob/master/Restoration.xml). oXygen should prompt them from the schema.
 
 
 ***
@@ -663,11 +664,11 @@ To specify important people related to the manuscript we will use a `particDesc`
 ```
 ***
 ### Keywords
-These keywords are used for the whole record. You can either point to the [Subject Taxonomy](https://github.com/SChAth/Authority-Files/blob/master/subject.xml) for these or enter a `term` with the desired keyword.
+These keywords are used for the whole record. You can either point use the value provided for `@key` from the [Subject Taxonomy](https://github.com/SChAth/Authority-Files/blob/master/subject.xml) for these or enter a `term` with the desired keyword.
 ```
 <textClass>
   <keywords>
-    <term corresp="Sub05”/>
+    <term key=“Liturgy”/>
   </keywords>
 </textClass>
 ```
