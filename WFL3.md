@@ -16,7 +16,9 @@ Places ids are taken from authority spreadsheet as needed. Coordinates for these
 take annotated file, rerun transformation, empty from non repeatable information, add comments to guide cataloguers
 ids lookup in oxygen for external resources?
 
-## Prerequisites
+## Progress
+
+Templates are available in the [schema repo](https://github.com/SChAth/schema/) for each entity both in an annotated version and in a empty version
 
 
 [back to list](spec)
