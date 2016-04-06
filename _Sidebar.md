@@ -8,4 +8,6 @@
     * [Data](spec#data-management)
     * [Workflow](spec#workflow)
 * [Markup guidelines](guidelines)
+    * [Place](guidelinesPlace)
+    * [Person](guidelinesPerson)
 * [Boilerplate](Ideas)
