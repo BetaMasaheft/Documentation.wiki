@@ -584,7 +584,7 @@ If among these also marginal additions or additions on guard leafs need to be ad
 
 ```
 
-`binding`takes a `@contemporary` with the following values:
+`binding` can take `@notBefore` and `@notAfter` and takes a `@contemporary` with the following values:
 * false
 * inapplicable
 * unknown
