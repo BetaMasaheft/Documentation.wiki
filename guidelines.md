@@ -102,7 +102,7 @@ Information about a person should be entered in the TEI record for that person f
 
 ***
 
-## ID structure
+## Entities ID structure
  * Manuscripts 
     * EMML2312
     * ES15 (ethiosphere)
@@ -261,7 +261,7 @@ The contents of each manuscript part should be given into the smallest possible 
 ###### Title
 `title` will point to a univocally identified work, for `msItem`s which correspond to an identifiable work or can be identified as a work. The id of the work in the authority list file will be given in a `@corresp`
      
-      <title type=“complete” xml:lang="la" corresp="LIT1468GadlaK">Gädlä Kiros</title>
+      <title type=“complete” corresp="LIT1468GadlaK">Gädlä Kiros</title>
 
 you can use `@type` to give information about the completeness of the text. Allowed values are
 * Complete
@@ -367,7 +367,7 @@ Into `supportDesc` a series of information about the material support are given.
 </support>
 
 ```
-In `material` enter the id of the value from the Forms taxonomy.
+In `material` enter the id of the value from the [Writing Material taxonomy](https://github.com/SChAth/Authority-Files/blob/master/WritingMaterial.xml).
 
 In `objectType` if different from Codex, enter one of the following values
 * Scroll
@@ -509,6 +509,7 @@ Into `handDesc` you can have as many `handNote` as you wish.
 
 ```
 Give an `@xml:id` to each handNote to able to refer to it in other parts of the record. You can also use `@corresp` to point to `msPart`s or `msItem`s in which this hand is used.
+`@script` should take one of the values in the [Writing Systems Taxonomy](https://github.com/SChAth/Authority-Files/blob/master/WritingSystem.xml)
 You can always also add a `locus` within `handNote` to determine where the hand is used. This can overlap with the corresponding parts without any problem.
 
 
@@ -576,7 +577,7 @@ If among these also marginal additions or additions on guard leafs need to be ad
 * unknown
 * true
 You can always further specify this information within one of the `decoNote` elements within `binding`.
-For `decoNote[@type=‘bindingMaterial’]` use `material` and one of the values of the corresponding taxonomy. 
+For `decoNote[@type=‘bindingMaterial’]` use `material` and one of the values of the [corresponding taxonomy](https://github.com/SChAth/Authority-Files/blob/master/BindingMaterial.xml). 
 
 #### History
 
@@ -620,7 +621,7 @@ Please, note that within such a description all entities can be annotated, for e
     <bibl>Ms. previously unknown</bibl>
  </listBibl>
 ```
-For custodial history events use ids from the authority list. 
+For custodial history events use ids from the [corresponding taxonomy](https://github.com/SChAth/Authority-Files/blob/master/Restoration.xml). 
 
 
 ***
@@ -646,7 +647,7 @@ To specify important people related to the manuscript we will use a `particDesc`
 ```
 ***
 ### Keywords
-These keywords are used for the whole record. You can either point to the controlled vocabulary for these or enter a `term` with the desired keyword.
+These keywords are used for the whole record. You can either point to the [Subject Taxonomy](https://github.com/SChAth/Authority-Files/blob/master/subject.xml) for these or enter a `term` with the desired keyword.
 ```
 <textClass>
   <keywords>
@@ -661,7 +662,7 @@ within `langUsage` all languages used in the file should be defined. It is not a
  <langUsage>
     <language ident="en">English</language>
     <language ident="it">Italian</language>
-    <language ident="gez" corresp="Lan05">Gəˁəz</language>
+    <language ident="gez">Gəˁəz</language>
  </langUsage>
 ```
 ***
