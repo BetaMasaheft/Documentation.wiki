@@ -12,7 +12,7 @@ A template with comments for a manuscript description is available [here](https:
 <titleStmt>
     <title>Senodos</title>
     <editor corresp="DN"/>
-    <editor role="generalEditor" corresp="AB"/>
+    <editor role="generalEditor" key="AB"/>
     <funder>Akademie der Wissenschaften in Hamburg</funder>
 </titleStmt>
 ```
