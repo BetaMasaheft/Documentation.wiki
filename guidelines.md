@@ -529,6 +529,24 @@ Crude recent notes in pen and in
 
 
 ##### Binding Description
+```
+<bindingDesc>
+                     <binding contemporary="false" xml:id="binding">
+                        <decoNote>Wooden boards (recently) covered with
+                reddish-brown tooled leather. </decoNote>
+                        <decoNote>Four pairs of sewing stations.</decoNote>
+                        <decoNote type="original"  xml:id="OB03">partly</decoNote>
+                        <decoNote type="bindingMaterial"><material xml:id="BMat05">wood</material></decoNote>
+                        <decoNote type="Endbands">
+                           <desc type="Headband"></desc>
+                           <desc type="Tailband"></desc>
+                        </decoNote>
+                     <decoNote type="Other">Parchment guards (possibly of the same
+                origin as <locus target="#183"/>) were used to sew together <locus from="1" to="2"/>.</decoNote>
+                     </binding>
+                  </bindingDesc>
+
+```
 
 
 #### History
