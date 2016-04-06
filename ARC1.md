@@ -35,6 +35,10 @@ a schema should be produced and maintained with ROMA for id values, autority lis
 
 ## Implementation
 
+[ODD](https://github.com/SChAth/schema/blob/master/tei-betamesaheft.xml)
+[Schema](https://github.com/SChAth/schema/blob/master/tei-betamesaheft.rng)
+beside the above points, the schema has been enriched to allow outcompletion of most attributes and can be extended and improved.
+
 ## Prerequisites
 
 
