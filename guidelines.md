@@ -9,32 +9,31 @@ However TEI is not a prescriptive system or a schema, and the present guidelines
 ```
 <titleStmt>
     <title>Senodos</title>
-    <author xml:id="DN"/>
-    <editor role="generalEditor" xml:id="AB"/>
+    <author corresp="DN"/>
+    <editor role="generalEditor" corresp="AB"/>
     <funder>Akademie der Wissenschaften in Hamburg</funder>
 </titleStmt>
 ```
 
-Authors and editors are referred to only by `@xml:id`
+Authors and editors are referred to only by `@xml:id`. A [list of ids of project members and editors is here](TEAMid)
 
-    <author xml:id="DN"/>
-
-a [list of ids of project members and editors is here](TEAMid)
+The title should be intended as a generic title for the manuscript, which might refer to contents or identifiers. 
 
 ***
 ## References
-Any `@xml:id` within the file can be pointed to with an element `ref` with a target attribute.
+Any `@xml:id` within the file can be pointed to with an element `ref` with a target attribute. oXygen will not let you enter a double id, and will pull up a list of `@xml:id` when you attempt to enter `@target` or `@corresp`
 
-    <ref target="#DN"/>
+    <ref target=“#p1”/>
 
-This example will point to the author.
+This example will point to the `msPart` with `@xml:id=‘p1’`.
 
-If no `@type` is specified, the reference will be intended as a reference to a part of the manuscript.
-`@type` can have the values
+If no `@type` is specified, the reference will be intended as a reference to a part of the manuscript and will be formatted in output accordingly. If you wish the reference to be formatted in a different way use `@type` which can have the values
    * mspart (default)
    * author 
    * place
-   * manuscript
+   * item
+   * hand
+   * quire
    * 
 
 ***
@@ -48,33 +47,58 @@ If need an indication of exact reference, it should be given in a `citedRange` e
 
     <bibl><ptr target="Villa"/><citedRange unit="page">5-13</citedRange></bibl>
 
-Please note that lists of references about a manuscript should be kept with the manuscript and bibliography about a text should be kept with the text, etc.
+`citedRange` can take several values in `@unit` and can be repeated if there is a need to specify a volume, an entry, etc.
+
+Please note that lists of references about a manuscript should be kept with the manuscript and bibliography about a text should be kept with the text, etc. No typed bibliography is entered in the record, only pointers to a common bibliographic database.
+
+The target should be a TAG in the [Zotero Group Bibliography EthioStudies](https://www.zotero.org/groups/ethiostudies/items). If the title you want to cite is not in the bibliography, please, add it. You need to be a member of the group to do this. If the title is there but does not have a univocal TAG, please add it.
+
+Univocal tags for project use should be namespaced, not to clash with further tagging. If you are adding a new tag use the following format:
+     bm:Abbadie1845Eth
 
 ***
 
-## Named Entities
+## Referencing the manuscript
+`locus` element can be used almost everywhere to indicate the physical location of an item. It contains always the two attributes `@from` and `to`. Please do not use other numbering systems or spaces within these attributes. 
+    <locus from=“5ra" to="43vb"/>
+
+When a line number is given, use also `@n`. A list of individual references at page level (without line indication) can be given in a single `layout` with a `@target`
+
+    <locus target="#28v #33r #49r #50v #55v #82r #82v #83r #83v #84v #85r”/>
+***
+
+## Named Entities and authority lists
 
 Throughout the document `placeName` and `persName` will take a `@corresp` containing the `xml:id` of the place in the authority file. 
 
     <placeName corresp="LOC2969Ensala"/>
 
+
 `repository` takes a `@corresp` as well, pointing to the institution id, which will contain further place pointers.
 
      <repository corresp="INS00000030Addaqaharsi">
 
+`title` takes a `@corresp` as well, pointing to the work id, which will contain the standard edition of the text.
+
+     <title corresp=“LIT1013ActaSa”>
+
+Variant titles, translations of the title, etc. will be contained in the file for that work.
+
 
 ### In-text placeName and persName
 
-All information related to places or people should be stored in the authority file. If a long description needs to be provided, then the name of the place should not be omitted.
+All information related to places or people should be stored in the [authority file](https://docs.google.com/spreadsheets/d/1a0LtliOVuXoRcDhgj3p5V1Z2i-M5k5_MkT6YgPgh04s/edit#gid=299181318). Please, note that this file is also used for [workflow](workflow), so read the simple instructions there. If a long description needs to be provided, then the name of the place might not be omitted.
 
    > The manuscript was perhaps found in `<placeName corresp="LOC2969Ensala"> Ǝnsälale </placeName>` but there is no agreement about this.
 
 
-#### PersName types
-There are some standard typologies of persons identified in the record description
-* scribe
-* donor
-*
+There are some standard [typologies of persons](guidelines#people) identified in the record description which can be used.
+
+Information about a place should be entered in the TEI record for that person following the [guidelines for a Place entity](guidelinesPlace).
+
+Information about a person should be entered in the TEI record for that person following the [guidelines for a Person entity](guidelinesPerson).
+
+
 
 ***
 
@@ -233,10 +257,6 @@ The contents of each manuscript part should be given into the smallest possible 
 </msItem>
 
 ```
-###### Locus
-`locus` element can be used almost everywhere to indicate the physical location of an item. It contains always the two attributes `@from` and `to`. Please do not use other numbering systems or spaces within these attributes. When a line number is given, use also `@n`. A list of individual references at page level (without line indication) can be given in a single `layout` with a `@target`
-
-    <locus target="#28v #33r #49r #50v #55v #82r #82v #83r #83v #84v #85r”/>
 
 ###### Title
 `title` will point to a univocally identified work, for `msItem`s which correspond to an identifiable work or can be identified as a work. The id of the work in the authority list file will be given in a `@corresp`
