@@ -9,7 +9,7 @@ However TEI is not a prescriptive system or a schema, and the present guidelines
 ```
 <titleStmt>
     <title>Senodos</title>
-    <author corresp="DN"/>
+    <editor corresp="DN"/>
     <editor role="generalEditor" corresp="AB"/>
     <funder>Akademie der Wissenschaften in Hamburg</funder>
 </titleStmt>
@@ -101,6 +101,9 @@ Information about a person should be entered in the TEI record for that person f
 
 
 ***
+Filenames and IDs should correspond. The main xml:id of a record is directly into the `TEI` root element.
+  
+   <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="PRS1009Abakaraz">
 
 ## Entities ID structure
  * Manuscripts 

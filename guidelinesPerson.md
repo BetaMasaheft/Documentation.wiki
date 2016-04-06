@@ -1,3 +1,9 @@
+Each Person’s record contains a simple TEI header as the [Manuscript Descriptio](guidelines) which can be filled accordingly.
+
+This record contains information about a single individual, including names, occupation, nationality, birth, death, residence, etc. 
+
+It can be expanded with much more information, following TEI guidelines for [`person`](http://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-person.html)
+
 ```
 <text>
       <body>
