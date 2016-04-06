@@ -16,12 +16,43 @@ It can be expanded with much more information, following TEI guidelines for [`pe
                <persName type="alt">Abäkǝräzun</persName>
                <nationality>Christian Ethiopia</nationality>
                <faith>EOTC</faith>
-               <occupation> abba</occupation>
+               <occupation>abba</occupation>
+               <birth></birth>
+               <death> 934 </death>
+               <floruit></floruit>
                <residence>
                   <placeName>Däbrä Qäʿat</placeName>
                </residence>
             </person>
+
+         <listRelation>
+               <relation name="fatherOf" active="#PRS1009Abakaraz" passive=“ #PRS1000Abakaraz #PRS1020Abakaraz"/>
+               <relation name="husbandOf" active="#PRS1009Abakaraz" passive=“#PRS1030Abakaraz"/>
+</listRelation>
+
          </listPerson>
+        
+
       </body>
    </text>
 ```
+
+Each relationship should be listed separately in a `relation`. 
+`@name` contains the name of the relation. Allowed values are
+ * daughterOf
+ * sonOf
+ * fatherOf
+ * motherOf
+ * grandfatherOf
+ * grandmotherOf
+ * brotherOf
+ * sisterOf 
+ * wifeOf
+ * husbandOf
+
+`@active` should contain the xml:id of the current person.
+`@passive` should contain the ids of the related persons, separated by a space
+
+As usual all elements can take a `@xml:lang`.
+
+[guidelines](guidelines)
