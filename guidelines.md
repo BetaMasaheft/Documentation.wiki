@@ -4,6 +4,8 @@ TEI should always be referred to for definitions and use of elements and attribu
 
 However TEI is not a prescriptive system or a schema, and the present guidelines describe the declension of the TEI for this project and its purposes. Whenever possible the reason for a particular encoding decision is given. This shall help also to track bugs related to data entry.
 
+A template with comments for a manuscript description is available [here](https://github.com/SChAth/schema/blob/master/modelfileManuscript.xml)
+
 ## Title
 
 ```

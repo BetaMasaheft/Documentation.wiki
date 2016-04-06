@@ -55,4 +55,7 @@ Each relationship should be listed separately in a `relation`.
 
 As usual all elements can take a `@xml:lang`.
 
+
+A template with comments for a person description is available [here](https://github.com/SChAth/schema/blob/master/modelfilePerson.xml)
+
 [guidelines](guidelines)

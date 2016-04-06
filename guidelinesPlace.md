@@ -58,3 +58,7 @@ Please, note the `@subtype=‘institution’`.
                passive="LOC1453 MRU REN"/>
          </listPlace>
 ```
+Please, markup entities referred to in the text of the fields into `note` as described in the [guidelines](guidelines)
+A template with comments for a place description is available [here](https://github.com/SChAth/schema/blob/master/modelfilePlace.xml)
+
+A template with comments for an Institution description is available [here](https://github.com/SChAth/schema/blob/master/modelfileInstitution.xml)
