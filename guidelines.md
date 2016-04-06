@@ -4,7 +4,9 @@ TEI should always be referred to for definitions and use of elements and attribu
 
 However TEI is not a prescriptive system or a schema, and the present guidelines describe the declension of the TEI for this project and its purposes. Whenever possible the reason for a particular encoding decision is given. This shall help also to track bugs related to data entry.
 
-A template with comments for a manuscript description is available [here](https://github.com/SChAth/schema/blob/master/modelfileManuscript.xml). The schema will prompt it.
+A template with comments for a manuscript description is available [here](https://github.com/SChAth/schema/blob/master/modelfileManuscript.xml). 
+
+The [ODD](https://github.com/SChAth/schema/blob/master/tei-betamesaheft.xml) and the [schema](https://github.com/SChAth/schema/blob/master/tei-betamesaheft.rng) can be found in the schema repo with the models.
 
 ## Title
 
@@ -694,7 +696,6 @@ In the attribute `@who` enter your id, in the `@when` enter the date of the chan
    <change who="PL” when="2016-03-10T17:51:23.806Z">transformed from mycore to TEI P5</change>
 </revisionDesc>
 ```
-
 
 
 
