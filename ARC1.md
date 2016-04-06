@@ -12,7 +12,9 @@ a schema should be produced and maintained with ROMA for id values, autority lis
 * a date is always needed
 * binding/@contemporary needs an extra value=partly
 * add fol in values for citedRange/@unit
-* `xml:id` compulsory everywhere
+* `xml:id` compulsory in items in `collation` (q\d+), handNote (h\d+), msPart (p\d+), msItem(i\d+), msDesc (always=ms), binding (always=binding), colophon (always=colophon), decoNote (d\d+), items in additions (a\d+) o (e\d+), items in ab[@subtype=dividers] (div\d+)
+* require `@corresp` for `placeName`, `persName`, `title`, `repository`
+ 
 
 
 ## Implementation
