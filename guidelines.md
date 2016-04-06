@@ -526,32 +526,58 @@ Crude recent notes in pen and in
 
 `@xml:id` will use “a” and a consecutive number. In case of other contents (varia) this will have an id with “e”.
 
-
+If among these also marginal additions or additions on guard leafs need to be added, add to `item` also a `@rend` with value ‘marginal’ or ‘guardLeaf’.
 
 ##### Binding Description
 ```
 <bindingDesc>
-                     <binding contemporary="false" xml:id="binding">
-                        <decoNote>Wooden boards (recently) covered with
+   <binding contemporary="false" xml:id="binding">
+     <decoNote>Wooden boards (recently) covered with
                 reddish-brown tooled leather. </decoNote>
-                        <decoNote>Four pairs of sewing stations.</decoNote>
-                        <decoNote type="original"  xml:id="OB03">partly</decoNote>
-                        <decoNote type="bindingMaterial"><material xml:id="BMat05">wood</material></decoNote>
-                        <decoNote type="Endbands">
-                           <desc type="Headband"></desc>
-                           <desc type="Tailband"></desc>
-                        </decoNote>
-                     <decoNote type="Other">Parchment guards (possibly of the same
-                origin as <locus target="#183"/>) were used to sew together <locus from="1" to="2"/>.</decoNote>
-                     </binding>
-                  </bindingDesc>
+     <decoNote>Four pairs of sewing stations.</decoNote>
+     <decoNote type="original"  xml:id="OB03">partly</decoNote>
+     <decoNote type="bindingMaterial"><material xml:id="BMat05">wood</material></decoNote>
+     <decoNote type="Endbands">
+       <desc type="Headband"></desc>
+       <desc type="Tailband"></desc>
+     </decoNote>
+      <decoNote type="Other">
+          Parchment guards (possibly of the same
+                origin as <locus target="#183"/>) were used to sew together <locus from="1" to="2"/>.
+      </decoNote>
+   </binding>
+</bindingDesc>
 
 ```
 
+`binding`takes a `@contemporary` with the following values:
+* false
+* inapplicable
+* unknown
+* true
+You can always further specify this information within one of the `decoNote` elements within `binding`.
+For `decoNote[@type=‘bindingMaterial’]` use `material` and one of the values of the corresponding taxonomy. 
 
 #### History
 
+Event in the history of a manuscript part can be described in `history`. These events are grouped in:
+ * `acquisition` 
+ * `origin` 
+ * `provenance` 
+ * `summary`
+
+
 ##### Origin
+```
+<origin>
+  <origPlace><placeName corresp="LOC4705MayRub"/></origPlace>
+     <origDate notBefore="1872" notAfter="1876">Mention of <persName corresp="PRS10378Yohanne">King Yoḥannәs IV</persName> (<date>1872-89</date>)
+     on <locus target="#43r" n="8" corresp="#coloph"/>, and of <persName corresp="PRS2223Atnatewo">Metropolitan ˀabunä ˀAtnatewos</persName> (in tenure <date>1869-76</date>) on <locus target="#43r" corresp="#coloph"/>. Besides, the colophon refers to the year of John the Evangelist.</origDate>
+</origin>
+```
+`origDate` contains as iso values in `@notBefore` and `@notAfter` the range of dates in the Gregorian calendar for the production of the manuscript.
+Please, note that within such a description all entities can be annotated, for example with a `date` for each of those mentioned. If marking up a sentence, there is no need to remove the names as they are formulated in the text, just mark them up with a corresp.
+
 
 
 ***
