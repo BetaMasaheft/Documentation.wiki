@@ -535,8 +535,8 @@ If among these also marginal additions or additions on guard leafs need to be ad
      <decoNote>Wooden boards (recently) covered with
                 reddish-brown tooled leather. </decoNote>
      <decoNote>Four pairs of sewing stations.</decoNote>
-     <decoNote type="original"  xml:id="OB03">partly</decoNote>
-     <decoNote type="bindingMaterial"><material xml:id="BMat05">wood</material></decoNote>
+     <decoNote type="original"  corresp="OB03">partly</decoNote>
+     <decoNote type="bindingMaterial"><material corresp="BMat05">wood</material></decoNote>
      <decoNote type="Endbands">
        <desc type="Headband"></desc>
        <desc type="Tailband"></desc>
@@ -578,20 +578,72 @@ Event in the history of a manuscript part can be described in `history`. These e
 `origDate` contains as iso values in `@notBefore` and `@notAfter` the range of dates in the Gregorian calendar for the production of the manuscript.
 Please, note that within such a description all entities can be annotated, for example with a `date` for each of those mentioned. If marking up a sentence, there is no need to remove the names as they are formulated in the text, just mark them up with a corresp.
 
-
-
+ 
 ***
 ## Additional 
 
-***
-## People
+```
+ <adminInfo>
+   <recordHist>
+     <p>
+     </p>
+   </recordHist>
+   <custodialHist>
+     <custEvent type=“restoration” corresp=“Res03”/>
+   </custodialHist>
+ </adminInfo>
+ <surrogates>
+   <bibl corresp="EMML1234"/>
+   <bibl corresp="ES4567"/>
+ </surrogates>
+ <listBibl>
+    <bibl>Ms. previously unknown</bibl>
+ </listBibl>
+```
+For custodial history events use ids from the authority list. 
+
 
 ***
-## Keywords
-
+Here the `msDesc` or `msPart` ends. Check that all is well nested and that all elements up to `fileDesc` are closed. 
 ***
-## Languages
+## Profile Description
 
+### People
+To specify important people related to the manuscript we will use a `particDesc` with a list of pointers to names with a specific role. Allowed value of role here are
+* donor
+* scribe
+* other
+* 
+
+```
+<particDesc>
+ <listPerson>
+   <person corresp="PRS2232AubertR" role="donor"/>
+   <person corresp="PRS2233Audon" role="scribe"/>
+   <person corresp="PRS2233Audon" role="other"/>
+ </listPerson>
+</particDesc>
+```
+***
+### Keywords
+These keywords are used for the whole record. You can either point to the controlled vocabulary for these or enter a `term` with the desired keyword.
+```
+<textClass>
+  <keywords>
+    <term corresp="Sub05”/>
+  </keywords>
+</textClass>
+```
+***
+### Languages
+within `langUsage` all languages used in the file should be defined. It is not a problem if one of these statements is not relevant to the current record, but if another language is used, it should be defined.
+```
+ <langUsage>
+    <language ident="en">English</language>
+    <language ident="it">Italian</language>
+    <language ident="gez" corresp="Lan05">Gəˁəz</language>
+ </langUsage>
+```
 ***
 ## Revisions
 It is very important, at the end of each section of work of improvement of a record to record a `change`in the `revisionDesc` element of the `teiHeader`.
