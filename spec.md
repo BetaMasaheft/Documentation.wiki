@@ -40,7 +40,7 @@
 
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [ARC1](ARC1)| TEI schema | Team | 1||
+| [ARC1](ARC1)| TEI schema | Team | 1|DONE|
 | [ARC2](ARC2)| IDs and URIs structure | Team | 1||
 | [ARC3](ARC3)| Models design | Team | 1||
 | [ARC4](ARC4)| Validating Forms | Team | 1||
@@ -155,8 +155,8 @@
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [WFL1](WFL1)| Add Ludulfus Font to Oxygen | Team | 3||
-| [WFL2](WFL2)| Guidelines for cataloguers | Team | 1|PROGRESS|
-| [WFL3](WFL3)| Oxygen Annotated Template | Team | 1|PROGRESS|
+| [WFL2](WFL2)| Guidelines for cataloguers | Team | 1|DONE|
+| [WFL3](WFL3)| Oxygen Annotated Template | Team | 1|DONE|
 | [WFL4](WFL4)| Data Entry Control | Team | 1||
 | [WFL5](WFL5)| Post processing of entered Data | Dev | 1||
-| [WFL6](WFL6)| Workflow description | Team | 1|PROGRESS|
+| [WFL6](WFL6)| Workflow description | Team | 1|DONE|
