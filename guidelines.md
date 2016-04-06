@@ -84,7 +84,7 @@ Throughout the document `placeName` and `persName` will take a `@corresp` contai
 
      <title corresp=“LIT1013ActaSa”>
 
-Variant titles, translations of the title, etc. will be contained in the file for that work.
+Variant titles, translations of the title, etc. will be contained in the [file for that work](guidelinesWork).
 
 
 ### In-text placeName and persName
