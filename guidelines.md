@@ -120,6 +120,7 @@ Filenames and IDs should correspond. The main xml:id of a record is directly int
  * People =  PRS1001AbbaTam (PRS + incremental number + first world of name) 
  * Institutions =  INS00000030Addaqaharsi (INS + 8 digit number + first world of name) 
 
+To create a minimal manuscript record for referencing [follow these simple guidance](minimss). For Places, Institutions, Works and People, look at the dedicated page in the side bar.
 ***
 ## Manuscript Structure
 
@@ -698,7 +699,6 @@ In the attribute `@who` enter your id, in the `@when` enter the date of the chan
    <change who="PL” when="2016-03-10T17:51:23.806Z">transformed from mycore to TEI P5</change>
 </revisionDesc>
 ```
-
 
 
 
