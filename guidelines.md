@@ -45,20 +45,18 @@ If no `@type` is specified, the reference will be intended as a reference to a p
 
 Bibliographic references are marked up by a `bibl` element containing at least a `ptr` element with a `@target`, as in the following example:
 
-    <bibl><ptr target="Villa"/></bibl>
+    <bibl><ptr target="K8PSRPVP"/></bibl>
 
 If need an indication of exact reference, it should be given in a `citedRange` element, as in the following example:
 
-    <bibl><ptr target="Villa"/><citedRange unit="page">5-13</citedRange></bibl>
+    <bibl><ptr target="K8PSRPVP"/><citedRange unit="page">5-13</citedRange></bibl>
 
 `citedRange` can take several values in `@unit` and can be repeated if there is a need to specify a volume, an entry, etc.
 
 Please note that lists of references about a manuscript should be kept with the manuscript and bibliography about a text should be kept with the text, etc. No typed bibliography is entered in the record, only pointers to a common bibliographic database.
 
-The target should be a TAG in the [Zotero Group Bibliography EthioStudies](https://www.zotero.org/groups/ethiostudies/items). If the title you want to cite is not in the bibliography, please, add it. You need to be a member of the group to do this. If the title is there but does not have a univocal TAG, please add it.
+The target should be the item Key in the [Zotero Group Bibliography EthioStudies](https://www.zotero.org/groups/ethiostudies/items). You can find it looking up the item in the group
 
-Univocal tags for project use should be namespaced, not to clash with further tagging. If you are adding a new tag use the following format:
-     bm:Abbadie1845Eth
 
 ***
 
@@ -702,7 +700,6 @@ In the attribute `@who` enter your id, in the `@when` enter the date of the chan
    <change who="PL” when="2016-03-10T17:51:23.806Z">transformed from mycore to TEI P5</change>
 </revisionDesc>
 ```
-
 
 
 
