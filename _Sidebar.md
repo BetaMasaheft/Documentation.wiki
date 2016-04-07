@@ -11,4 +11,5 @@
     * [Place/Institution](guidelinesPlace)
     * [Person](guidelinesPerson)
     * [Work](guidelinesWork)
+    * [miniMSS](minimss)
 * [Boilerplate](Ideas)
