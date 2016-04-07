@@ -316,15 +316,11 @@ A special `listBibl` with `@type=‘mss’` will contain references to similar m
       <citedRange unit="fol" from="104r" to="112v"/>
    </bibl>
    <bibl corresp="EMML615"/>
-   <bibl type="external" corresp="EMML564">
-       <ptr target="http://emml.org/564"></ptr></bibl>
    </listBibl>
 
 ```
 If the item id is known, enter a `ptr` with a `@target` which points to the exact location.
 If the range indicated differs from the one specified for that unit in the target manuscript description, then enter a `citedRange` with a `@unit=‘fol’` and the usual `@from` and `@to`. 
-To point to manuscript not in our catalogue, add `@type='external'` and in the `ptr/@target` enter a full url to the external resource record.
-
  
 
 ##### Colophon
