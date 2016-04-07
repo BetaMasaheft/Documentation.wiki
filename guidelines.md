@@ -55,7 +55,9 @@ If need an indication of exact reference, it should be given in a `citedRange` e
 
 Please note that lists of references about a manuscript should be kept with the manuscript and bibliography about a text should be kept with the text, etc. No typed bibliography is entered in the record, only pointers to a common bibliographic database.
 
-The target should be the item Key in the [Zotero Group Bibliography EthioStudies](https://www.zotero.org/groups/ethiostudies/items). You can find it looking up the item in the group
+The target should be the item Key in the [Zotero Group Bibliography EthioStudies](https://www.zotero.org/groups/ethiostudies/items). You can find it looking up the item in the group and checking the final part of the url
+
+![item with key K8PSRPVP in Zotero](https://github.com/SChAth/ScAthiop/blob/master/utility/img/itemkey.png)
 
 
 ***
@@ -700,7 +702,6 @@ In the attribute `@who` enter your id, in the `@when` enter the date of the chan
    <change who="PL” when="2016-03-10T17:51:23.806Z">transformed from mycore to TEI P5</change>
 </revisionDesc>
 ```
-
 
 
 
