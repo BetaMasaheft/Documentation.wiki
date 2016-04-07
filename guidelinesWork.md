@@ -1,3 +1,4 @@
+## Title
 A work file will mainly contain the edited text in the `body` element. It will not have instead a `msDesc`, although the view of the text will show manuscript which point to this work.
 
 ```
@@ -13,6 +14,26 @@ A work file will mainly contain the edited text in the `body` element. It will n
 
 the `titleStmt` element will have slightly different contents. It will contain the title(s) of the work edited and the date, as well as the author(s) mainly. If there is a digital edition, a `editor` will be added.
 
+***
+## Witnesses
+```
+<listWit>
+     <witness cert="low" corresp="EMML1234"/>
+     <witness type="external" facs="http://archivesetmanuscrits.bnf.fr/ead.html?id=FRBNFEAD000091073" corresp="BNFEAD000091073"/>
+     <witness type="external" corresp="EMML"/>
+  <listWit>
+     <witness corresp="ES123"/>
+     <witness corresp="BL8910">this manuscript was donated by<persName corresp="PRS123124trhas"/>, 
+     at <placeName corresp="LOC21321asa"/> and is a copy of <ref corresp="EMML2" type="mss"/>
+    </witness>
+ </listWit>
+</listWit>
+```
+`listWit`s can be nested if needed for example to group them in families. Each `witness` will have to take a `@corresp` pointing to the manuscript `@xml:id`. If the manuscript is in beta mesaheft catalogue that is enough.
+If the manuscript is into an external catalogue, than use @type='external' as in listBibl[type='mss'] in the manuscript entity. You can use `@cert` to specify a degree of certainty regarding the manuscript you are listing. Please, note that each witness element can take a fully marked up description in relation to the text.
+
+***
+## Bibliography
 At the moment there are no text to be entered. However there will be. The body of the Work entity will contain a series of `div`s for marked up text
 ```
  <text>
