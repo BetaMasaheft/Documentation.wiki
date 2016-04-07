@@ -14,6 +14,9 @@ Needs to add publicationStmt date taking it from the myCore original last modifi
 Institutions should be exported to a separate institution file, containing place references.
 Coordinates in MyCore refer to the institution and not to the settlement. 
 
+Extract separately from the myCore data a table with the bibliographies.
+title of the work | manuscript ref-id | literature | editions
+
 ## Prerequisites
 homogeneous data in mycore text fields
 
