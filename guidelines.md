@@ -628,8 +628,11 @@ This is used for any other information related to the manuscript. Note `surrogat
 ```
  <adminInfo>
    <recordHist>
-     <p>
-     </p>
+     <source>
+        <listBibl type="catalogue">
+         <bibl><!--HERE THE CATALOGUE RECORDS WHERE THE data was recorded--></bibl>
+        </listBibl>
+       </source>
    </recordHist>
    <custodialHist>
      <custEvent type=“restoration” subtype=“modern”/>
@@ -699,7 +702,6 @@ In the attribute `@who` enter your id, in the `@when` enter the date of the chan
    <change who="PL” when="2016-03-10T17:51:23.806Z">transformed from mycore to TEI P5</change>
 </revisionDesc>
 ```
-
 
 
 
