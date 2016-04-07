@@ -699,6 +699,16 @@ In the attribute `@who` enter your id, in the `@when` enter the date of the chan
    <change who="PL” when="2016-03-10T17:51:23.806Z">transformed from mycore to TEI P5</change>
 </revisionDesc>
 ```
+***
+## Images 
+
+To link to an external set of images, use the `@facs` attribute. In `msDesc/msIdentifier/idno` add a `@facs` containing the base url.
+
+    <idno facs="http://gallica.bnf.fr/ark:/12148/btv1b52000941g"/>
+
+than in `locus` together with the other attributes add again the `@facs` containing only the reference to the first page in the range indicated _exactly_ as it appears in the url for that page.
+
+    <locus target="#30v" n="3" facs="f62"/>
 
 
 
