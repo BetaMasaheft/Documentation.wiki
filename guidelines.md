@@ -630,7 +630,7 @@ This is used for any other information related to the manuscript. Note `surrogat
    <recordHist>
      <source>
         <listBibl type="catalogue">
-         <bibl><!--HERE THE CATALOGUE RECORDS WHERE THE data was recorded--></bibl>
+         <bibl><ptr target="EMML"/><citedRange unit="volume">V</citedRange><citedRange unit="page">354-356</citedRange></bibl>
         </listBibl>
        </source>
    </recordHist>
