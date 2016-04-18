@@ -45,11 +45,11 @@ If no `@type` is specified, the reference will be intended as a reference to a p
 
 Bibliographic references are marked up by a `bibl` element containing at least a `ptr` element with a `@target`, as in the following example:
 
-    <bibl><ptr target="K8PSRPVP"/></bibl>
+    <bibl><ptr target="Villa2013Erma"/></bibl>
 
 If need an indication of exact reference, it should be given in a `citedRange` element, as in the following example:
 
-    <bibl><ptr target="K8PSRPVP"/><citedRange unit="page">5-13</citedRange></bibl>
+    <bibl><ptr target="Villa2014Erma"/><citedRange unit="page">5-13</citedRange></bibl>
 
 `citedRange` can take several values in `@unit` and can be repeated if there is a need to specify a volume, an entry, etc.
 
