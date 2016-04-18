@@ -45,19 +45,21 @@ If no `@type` is specified, the reference will be intended as a reference to a p
 
 Bibliographic references are marked up by a `bibl` element containing at least a `ptr` element with a `@target`, as in the following example:
 
-    <bibl><ptr target="Villa2013Erma"/></bibl>
+    <bibl><ptr target="bm:Villa2013Erma"/></bibl>
 
 If need an indication of exact reference, it should be given in a `citedRange` element, as in the following example:
 
-    <bibl><ptr target="Villa2014Erma"/><citedRange unit="page">5-13</citedRange></bibl>
+    <bibl><ptr target="bm:Villa2014Erma"/><citedRange unit="page">5-13</citedRange></bibl>
 
 `citedRange` can take several values in `@unit` and can be repeated if there is a need to specify a volume, an entry, etc.
 
 Please note that lists of references about a manuscript should be kept with the manuscript and bibliography about a text should be kept with the text, etc. No typed bibliography is entered in the record, only pointers to a common bibliographic database.
 
-The target should be the item Key in the [Zotero Group Bibliography EthioStudies](https://www.zotero.org/groups/ethiostudies/items). You can find it looking up the item in the group and checking the final part of the url
+The target should be a uniquely assigned tag in the [Zotero Group Bibliography EthioStudies](https://www.zotero.org/groups/ethiostudies/items). If the item you want to cite does not yet have a unique tag, please assign one with this format
+     
+     bm:AuthorYYYYkeyword
 
-![item with key K8PSRPVP in Zotero](https://github.com/SChAth/ScAthiop/blob/master/utility/img/itemkey.png)
+To checkthat this is unique, after saving the record in Zotero, click on the tag and check that only one item has this tag. If not, change the keyword of the tag just assigned.
 
 
 ***
