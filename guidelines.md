@@ -59,7 +59,7 @@ The target should be a uniquely assigned tag in the [Zotero Group Bibliography E
      
      bm:AuthorYYYYkeyword
 
-To checkthat this is unique, after saving the record in Zotero, click on the tag and check that only one item has this tag. If not, change the keyword of the tag just assigned.
+To check that this is unique, after saving the record in Zotero, click on the tag and check that only one item has this tag. If not, change the keyword of the tag just assigned.
 
 
 ***
