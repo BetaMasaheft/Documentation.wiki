@@ -7,10 +7,14 @@ You will need:
 # GITHUB
 Git is a shared repo, public on the web, where we keep our project files and code.
 It contains several repositorires, which are just like folders. Here are the files we work on and the documentation, such as guidelines and issue tracking. You will use this to
+
  1. Keep your files in sync with others
  2. Read the guidelines 
  3. point out issues, problems requests
+
+
 You will thus want to be always up to date. Here is how to:
+
 * After you created and verified your account, you will need to be added to the group. email Pietro to get this done. 
 * Install [Github desktop](https://desktop.github.com/). 
 * prepare in your computer in a location of your choice a folder called `BetMes`
@@ -22,3 +26,48 @@ You will thus want to be always up to date. Here is how to:
 * click CLONE below
 * select the folder BetMes and say ok.
 * this will create a folder called schema into your BetMes folder which is identical to that in Git and can be synced with it if you are online.
+* repeat the same operation for the repositories Manuscript, Authority-Files, Works.
+
+The Schema repository contains model files, templates and most importantly the schema. These templates will be for you to use daily. You will only need to copy the file to your system from the folder. Please, leave those files there.
+
+Let's say you have a new manuscript file to add to the Manuscript folder, where these are kept. 
+* Simply put it in the manuscript folder which you have in BetMes.
+* open Gihub Desktop and select Manuscript
+* click the CHANGE tab and you will see that it has recorded the fact that you have added such file to the folder (or modified it)
+* below the list of changes there is a Commit field enter a name such as "new manuscript ready for review" and a description about what you have done e.g. "entered catalogue entry 1234 from Catalogue X" 
+* click commit
+* once it has committed the changes on the top right corner click SYNC. This will look for anything that has changed online and update your files locally, then will upload your file or update the online version from yours.
+* N.B. THERE IS NO RISK of data to be overwritten or lost.
+
+If you have not updated in the last two or three days, it is advisable to Sync all your repo before you begin a work session.
+
+The SchAth repo contains instead two important parts, beside some code used locally for the project.
+ * the Wiki
+ * the Issues
+
+## Wiki
+The Wiki, which you are reading now, contains both the specification for the project development and the guidelines for cataloguers. If you don't remember how we tag something, look there. You can also edit it if you want, but let other team members know as it might require other changes to templates.
+
+## Issues
+Let's say something goes wrong. e.g. I cannot see anymore the values from the schema! or the text displayed is the wrong one!. [Open an issue for that here](https://github.com/SChAth/ScAthiop/issues/new) and give as much detail as possible.
+
+# oXygen
+oXygen is a text editor which is very smart with XML. But is just a text editor! You could work with XML using notepad or textedit, but these software do not recognize the structure of the information. oXygen is designed to help you write XML and it does it in a wonderful way, with all possible tools to help you in your workflow.
+Very often you will only use a few of the options provided. Some things you might find useful to know:
+* you can create a project and add to it your folders, so you can open files from oXygen directly.
+    * click on PROJECT, then on NEW project. call the file BetMes and save it into your BetMes folder, where you cloned the repositories from GIT.
+    * once created the project will open in oXygen in a side bar on the left.
+    * click with the secondary button on the icon of the project and select "add Folder"
+    * select the folders in the BetMes folder and add them all.
+    * They will appear under the Project icon. try to open manuscripts and click on a file to open it.
+
+While editing your file you might start from one of the models.
+* once you start typing a name of an element, oxygen will suggest you which elements can be used there.
+* you can also use the elements and attributes view to select from a sidebar the element to add
+* once you have an element and you want to add an attribute, type the space separating the element name from the future attribute and oXygen will pull up a list of attributes from which you can select. If an attribute is compulsary, is bold.
+* also values for attributes are suggested by oXygen based on the schema.
+* to enter a element you can either start typing it, or you can select a portion of text to tag and click CTRL+E which will open a small window where you can type the first letters of an element's name and select.
+* you might need to repeatedly enter the same element. you can do the repeat with CTRL+/ 
+
+
+
