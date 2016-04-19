@@ -54,7 +54,8 @@ Let's say something goes wrong. e.g. I cannot see anymore the values from the sc
 # oXygen
 oXygen is a text editor which is very smart with XML. But is just a text editor! You could work with XML using notepad or textedit, but these software do not recognize the structure of the information. oXygen is designed to help you write XML and it does it in a wonderful way, with all possible tools to help you in your workflow.
 Very often you will only use a few of the options provided. Some things you might find useful to know:
-* you can create a project and add to it your folders, so you can open files from oXygen directly.
+
+You can create a project and add to it your folders, so you can open files from oXygen directly.
     * click on PROJECT, then on NEW project. call the file BetMes and save it into your BetMes folder, where you cloned the repositories from GIT.
     * once created the project will open in oXygen in a side bar on the left.
     * click with the secondary button on the icon of the project and select "add Folder"
@@ -69,5 +70,5 @@ While editing your file you might start from one of the models.
 * to enter a element you can either start typing it, or you can select a portion of text to tag and click CTRL+E which will open a small window where you can type the first letters of an element's name and select.
 * you might need to repeatedly enter the same element. you can do the repeat with CTRL+/ 
 
-
+There is a green light on top right corner of your document. If it is red, it means something is not valid. click on the small red bar along the side of the document to go to that point and read the message. Often this is enough, if you don't understand where is the problem, ask Pietro.
 
