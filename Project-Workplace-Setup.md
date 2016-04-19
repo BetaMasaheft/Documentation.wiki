@@ -26,7 +26,7 @@ You will thus want to be always up to date. Here is how to:
 * click CLONE below
 * select the folder BetMes and say ok.
 * this will create a folder called schema into your BetMes folder which is identical to that in Git and can be synced with it if you are online.
-* repeat the same operation for the repositories Manuscript, Authority-Files, Works.
+* repeat the same operation for the repositories Manuscript, Persons, Places, Institutions and Works.
 
 The Schema repository contains model files, templates and most importantly the schema. These templates will be for you to use daily. You will only need to copy the file to your system from the folder. Please, leave those files there.
 
