@@ -9,10 +9,7 @@ It can be expanded with much more information, following TEI guidelines for [`pe
       <body>
          <listPerson>
             <person sex="1">
-               <persName>
-                  <forename/>
-                  <surname>Abäkäräzun</surname>
-               </persName>
+               <persName>Abäkäräzun</persName>
                <persName type="alt">Abäkǝräzun</persName>
                <nationality>Christian Ethiopia</nationality>
                <faith>EOTC</faith>
@@ -37,6 +34,28 @@ It can be expanded with much more information, following TEI guidelines for [`pe
    </text>
 ```
 
+Use surname and forename only for european names.
+
+If the name contains a role, please tag it as `roleName` and add a @type from the following list
+
+* function
+* title
+* office
+* rank
+* other
+
+`occupation` can take  type attribute with one of the following values.
+add @type to occupation with values
+
+* ruler
+* military
+* academic
+* political
+* literary
+* ecclesiastic
+* medical
+* art
+* other
 Each relationship should be listed separately in a `relation`. 
 `@name` contains the name of the relation. Allowed values are
  * daughterOf
