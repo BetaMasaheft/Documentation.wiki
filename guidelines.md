@@ -21,7 +21,7 @@ The [ODD](https://github.com/SChAth/schema/blob/master/tei-betamesaheft.xml) and
 
 Authors and editors are referred to only by `@xml:id`. A [list of ids of project members and editors is here](TEAMid)
 
-The title should be intended as a generic title for the manuscript, which might refer to contents or identifiers. 
+The title should be intended as a generic title for this manuscript record, which might refer to contents or identifiers. 
 
 ***
 ## References
@@ -663,9 +663,9 @@ To specify important people related to the manuscript we will use a `particDesc`
 ```
 <particDesc>
  <listPerson>
-   <person corresp="PRS2232AubertR" role="donor"/>
-   <person corresp="PRS2233Audon" role="scribe"/>
-   <person corresp="PRS2233Audon" role="other"/>
+   <person><persName corresp="PRS2232AubertR" role="donor"/></person>
+   <person><persName corresp="PRS2233Audon" role="scribe"/></person>
+   <person><persName corresp="PRS2233Audon" role="other"/></person>
  </listPerson>
 </particDesc>
 ```
