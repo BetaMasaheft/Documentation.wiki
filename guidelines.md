@@ -735,7 +735,14 @@ than in `locus` together with the other attributes add again the `@facs` contain
 
     <locus target="#30v" n="3" facs="f62"/>
 
+## symbols
+use symbols like in the following example
 
+    Gəˁəz
+
+not
+
+    Gəˁəz
 
 
 
