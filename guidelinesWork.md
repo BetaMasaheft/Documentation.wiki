@@ -59,3 +59,13 @@ At the moment there are no text to be entered. However there will be. The body o
     </text>
 ```
 different `listBibl` will be used for separate types of entries.
+within `listBibl[@type='editions']` each bibl will be an edition of this work. each of this editions will have used different manuscripts. please liste them within the edition bibl as described [here](guidelines#listbibltypemss)
+ 
+````
+<bibl><ptr target="bm:Huntingford1965cat"/>
+<citedRange unit="item">821</citedRange>
+<bibl corresp="BL821"/>
+</bibl>
+
+````
+make sure there is at least a minimanuscript entry for the referred manuscript.
