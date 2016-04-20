@@ -3,11 +3,14 @@ A work file will mainly contain the edited text in the `body` element. It will n
 
 ```
 <titleStmt>
-  <title xml:lang="gez">
+  <title xml:lang="gez" xml:id="t1">
    <date></date>
   </title>
-  <title xml:lang="en"></title>
-  <title xml:lang="gez" type="alt"></title>
+  <title xml:lang="gez" xml:id="t2">
+   <date></date>
+  </title>
+  <title xml:lang="en" corresp="#t1"></title>
+  <title xml:lang="gez" type="normalized" corresp="#t1"></title>
   <author><persName/></author>
 </titleStmt>
 ```
