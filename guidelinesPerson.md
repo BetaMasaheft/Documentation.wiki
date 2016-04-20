@@ -56,6 +56,7 @@ add @type to occupation with values
 * medical
 * art
 * other
+
 Each relationship should be listed separately in a `relation`. 
 `@name` contains the name of the relation. Allowed values are
  * daughterOf
