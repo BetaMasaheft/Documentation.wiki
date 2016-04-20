@@ -325,7 +325,30 @@ A special `listBibl` with `@type=‘mss’` will contain references to similar m
 If the item id is known, enter a `ptr` with a `@target` which points to the exact location.
 If the range indicated differs from the one specified for that unit in the target manuscript description, then enter a `citedRange` with a `@unit=‘fol’` and the usual `@from` and `@to`. 
  
+````
+If you want to specify the relation between a bibliographic entry in the catalogue list and one of the similar manuscripts, assign an `@id` to the manuscript and give a `@corresp`
+ to the bibl of the catalogue
 
+<listBibl type="mss">
+    <bibl corresp="BLorient481"><citedRange unit="part">III</citedRange></bibl>
+    <bibl corresp="BLorient793"><citedRange unit="part">II</citedRange></bibl>
+    <bibl corresp="BLorient794"/>
+    <bibl corresp="BLorient795"><citedRange unit="part">II</citedRange></bibl>
+    <bibl corresp="BLorient796"/>
+    <bibl corresp="TuebingenAeth7" xml:id="TuebingenAeth7"/>
+    <bibl corresp="BNabb65" xml:id="BNabb65"/>
+</listBibl> 
+                        
+<listBibl type="catalogue">
+    <bibl corresp="#BNabb65">
+        <ptr target="bm:Abbadie1859Cat"/><citedRange unit="page">75-79</citedRange>
+    </bibl>
+    <bibl corresp="#TuebingenAeth7">
+        <ptr target="bm:Ewald1843Tuebingen"/>
+        <citedRange unit="page">179-180</citedRange>
+    </bibl>
+</listBibl>
+````
 ##### Colophon
 At any point of the description of the contents a `msItem` with `@xml:id=‘coloph’` can be used to enter the Colophon. This will be entered with a special element `colophon` within the `msItem`
 ```
@@ -711,7 +734,6 @@ To link to an external set of images, use the `@facs` attribute. In `msDesc/msId
 than in `locus` together with the other attributes add again the `@facs` containing only the reference to the first page in the range indicated _exactly_ as it appears in the url for that page.
 
     <locus target="#30v" n="3" facs="f62"/>
-
 
 
 
