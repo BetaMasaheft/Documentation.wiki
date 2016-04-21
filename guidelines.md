@@ -738,7 +738,9 @@ than in `locus` together with the other attributes add again the `@facs` contain
 ## symbols
 
 for Schwa - please always use ǝ (01DD, Latin Small Letter Turned E) and not ə (0259, Latin Small Letter Schwa)
+
 for Alif - please always use ʾ (02BE), not ˀ
+
 for Ayn – please always use ʿ (02BF), not ˁ
 
 
