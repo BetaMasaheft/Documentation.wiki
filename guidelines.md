@@ -736,13 +736,10 @@ than in `locus` together with the other attributes add again the `@facs` contain
     <locus target="#30v" n="3" facs="f62"/>
 
 ## symbols
-use symbols like in the following example
 
-    Gəˁəz
-
-not
-
-    Gəˁəz
+for Schwa - please always use ǝ (01DD, Latin Small Letter Turned E) and not ə (0259, Latin Small Letter Schwa)
+for Alif - please always use ʾ (02BE), not ˀ
+for Ayn – please always use ʿ (02BF), not ˁ
 
 
 
