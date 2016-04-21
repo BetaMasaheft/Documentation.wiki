@@ -9,16 +9,18 @@ It can be expanded with much more information, following TEI guidelines for [`pe
       <body>
          <listPerson>
             <person sex="1">
-               <persName>Abäkäräzun</persName>
+               <persName xml:lang="gez">አበከራዙንAbäkäräzun</persName>
+               <persName xml:lang="en">Abäkäräzun</persName>
                <persName type="alt">Abäkǝräzun</persName>
                <nationality>Christian Ethiopia</nationality>
                <faith>EOTC</faith>
-               <occupation>abba</occupation>
+               <roleName type="title">abba</roleName>
+               <occupation type="ecclesiastic">monk</occupation>
                <birth></birth>
-               <death> 934 </death>
-               <floruit></floruit>
+               <death>1471</death>
+               <floruit>1390-1471</floruit>
                <residence>
-                  <placeName>Däbrä Qäʿat</placeName>
+                  <placeName corresp="LOC2331DabraQ">Däbrä Qäʿat</placeName>
                </residence>
             </person>
 
