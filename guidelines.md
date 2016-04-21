@@ -743,6 +743,8 @@ for Alif - please always use ʾ (02BE), not ˀ
 
 for Ayn – please always use ʿ (02BF), not ˁ
 
+for  č̣ - please combine out of č (010D) and ̣ (0323)
+
 
 
 
