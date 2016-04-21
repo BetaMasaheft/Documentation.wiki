@@ -9,8 +9,8 @@ It can be expanded with much more information, following TEI guidelines for [`pe
       <body>
          <listPerson>
             <person sex="1">
-               <persName xml:lang="gez">አበከራዙንAbäkäräzun</persName>
-               <persName xml:lang="en">Abäkäräzun</persName>
+               <persName xml:lang="gez" xml:id="n1">አበከራዙን</persName>
+               <persName xml:lang="gez" type="normalized" corresp="#n1">Abäkäräzun</persName>
                <persName type="alt">Abäkǝräzun</persName>
                <nationality>Christian Ethiopia</nationality>
                <faith>EOTC</faith>
