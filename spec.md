@@ -154,7 +154,6 @@
 
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [WFL1](WFL1)| Add Ludulfus Font to Oxygen | Team | 3||
 | [WFL2](WFL2)| Guidelines for cataloguers | Team | 1|DONE|
 | [WFL3](WFL3)| Oxygen Annotated Template | Team | 1|DONE|
 | [WFL4](WFL4)| Data Entry Control | Team | 1||
