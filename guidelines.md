@@ -338,10 +338,10 @@ If you want to specify the relation between a bibliographic entry in the catalog
 
 ````
 <listBibl type="mss">
-    <bibl corresp="BLorient481"><citedRange unit="part">III</citedRange></bibl>
-    <bibl corresp="BLorient793"><citedRange unit="part">II</citedRange></bibl>
+    <bibl corresp="BLorient481#p3"/>
+    <bibl corresp="BLorient793#p2"/>
     <bibl corresp="BLorient794"/>
-    <bibl corresp="BLorient795"><citedRange unit="part">II</citedRange></bibl>
+    <bibl corresp="BLorient795#p1.3"/>
     <bibl corresp="BLorient796"/>
     <bibl corresp="TuebingenAeth7" xml:id="TuebingenAeth7"/>
     <bibl corresp="BNabb65" xml:id="BNabb65"/>
