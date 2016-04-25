@@ -83,4 +83,7 @@ Each relationship should be listed separately in a `relation`.
 `@passive` should contain the ids of the related works, people, places, separated by a space
 `@mutual` can be used for any participant into a relation
 
-    <relation name="syriaca:share-a-title" mutual="#LIT1001Homili #LIT1002title"/>
+    <listBibl type="relations">
+      <bibl></bibl>
+      <relation name="syriaca:share-a-title" mutual="#LIT1001Homili #LIT1002title"/>
+    </listBibl>
