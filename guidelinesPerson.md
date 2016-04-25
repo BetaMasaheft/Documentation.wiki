@@ -60,20 +60,11 @@ add @type to occupation with values
 * other
 
 Each relationship should be listed separately in a `relation`. 
-`@name` contains the name of the relation. Allowed values are
- * daughterOf
- * sonOf
- * fatherOf
- * motherOf
- * grandfatherOf
- * grandmotherOf
- * brotherOf
- * sisterOf 
- * wifeOf
- * husbandOf
+`@name` contains the name of the relation. Allowed values are those in the [SNAP Ontology](http://snap.dighum.kcl.ac.uk/ontology/). you can filter them out in oXygen typing snap: in the value list.
 
 `@active` should contain the xml:id of the current person.
 `@passive` should contain the ids of the related persons, separated by a space
+`@mutual` can be used for participant into a relation
 
 As usual all elements can take a `@xml:lang`.
 
