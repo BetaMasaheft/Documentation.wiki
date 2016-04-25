@@ -180,19 +180,19 @@ Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (res
     <idno>  </idno>
   </msIdentifier>
   <msContents>
-    <msItem xml:id="p.1.1_i1">
+    <msItem xml:id="p1.1_i1">
        <locus></locus>
        <title></title>
-       <msItem xml:id="p.1.1_i1.1">
+       <msItem xml:id="p1.1_i1.1">
           <locus></locus>
           <title></title>
        </msItem>
-       <msItem xml:id="p.1.1_i1.2">
+       <msItem xml:id="p1.1_i1.2">
            <locus></locus>
            <title></title>
        </msItem>
     </msItem>
-    <msItem xml:id="p.1.1_i2">
+    <msItem xml:id="p1.1_i2">
        <locus></locus>
        <title></title>
     </msItem>
