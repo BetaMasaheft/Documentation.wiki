@@ -8,6 +8,14 @@ A template with comments for a manuscript description is available [here](https:
 
 The [ODD](https://github.com/SChAth/schema/blob/master/tei-betamesaheft.xml) and the [schema](https://github.com/SChAth/schema/blob/master/tei-betamesaheft.rng) can be found in the schema repo with the models.
 
+## TEI
+The root element `TEI` should contain always an `@xml:id` and `@xml:lang` as well as a `@type` to quickly identify entities with one of the following values:
+* `mss` for manuscript
+* `ins` for institutions
+* `pers` for person
+* `place` for places
+* `work` for works
+
 ## Title
 
 ```
