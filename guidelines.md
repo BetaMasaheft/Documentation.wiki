@@ -15,6 +15,7 @@ The root element `TEI` should contain always an `@xml:id` and `@xml:lang` as wel
 * `pers` for person
 * `place` for places
 * `work` for works
+* `narr` for narrative units
 
 ## Title
 
@@ -46,7 +47,7 @@ If no `@type` is specified, the reference will be intended as a reference to a p
    * item
    * hand
    * quire
-   * 
+   * ...
 
 ***
 ## Bibliographic References
@@ -284,7 +285,7 @@ The contents of each manuscript part should be given into the smallest possible 
 you can use `@type` to give information about the completeness of the text. Allowed values are
 * Complete
 * Incomplete
-* 
+* ...
 
 ###### Rubric
 `rubric` contains the text of any rubric or heading attached to a particular manuscript item.
@@ -507,14 +508,14 @@ Allowed values of `@type` here are
 * cruces
 * CruxAnsata
 * ChiRho
-*
+* ...
 
 Allowed values of `@subtype` here are 
 * pattern
 * usage
 * executed
 * dividers
-*
+* ...
 
 `ab` can contain `locus` if you need to state precisely where an event occours.
 
@@ -688,7 +689,7 @@ To specify important people related to the manuscript we will use a `particDesc`
 * donor
 * scribe
 * other
-* 
+* ...
 
 ```
 <particDesc>
