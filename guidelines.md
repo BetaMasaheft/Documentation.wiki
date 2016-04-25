@@ -128,7 +128,7 @@ Filenames and IDs should correspond. The main xml:id of a record is directly int
  * Works = LIT1001Homili (LIT + incremental number + first world of title)
  * Places =  LOC2969Ensala (LOC + incremental number + first world of place name)
  * People =  PRS1001AbbaTam (PRS + incremental number + first world of name) 
- * Institutions =  INS00000030Addaqaharsi (INS + 8 digit number + first world of name) 
+ * Institutions =  INS0030Addaqaharsi (INS + 8 digit number + first world of name) 
 
 To create a minimal manuscript record for referencing [follow these simple guidance](minimss). For Places, Institutions, Works and People, look at the dedicated page in the side bar.
 ***
