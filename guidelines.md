@@ -599,6 +599,13 @@ If among these also marginal additions or additions on guard leafs need to be ad
 
 If the type of document is known then there should be a narrative entity to which a `@corresp` can be given. 
 
+````
+<item xml:id="a2" xml:lang="am" correps="NAR0001gwǝlt">
+   <locus target="#3v"/>
+   <p>Land donation (gwǝlt) of <persName corresp="PRS8344sahlaDe">Śāhlā Dǝngǝl</persName> (A.D. 1832-40, and again 1841-55) to the priests of <placeName corresp="LOC2550Darasg">Darasge</placeName>, in Amharic. </p>
+</item>
+````
+
 ##### Binding Description
 ```
 <bindingDesc>
@@ -754,7 +761,6 @@ for Alif - please always use ʾ (02BE), not ˀ
 for Ayn – please always use ʿ (02BF), not ˁ
 
 for  č̣ - please combine out of č (010D) and ̣ (0323)
-
 
 
 
