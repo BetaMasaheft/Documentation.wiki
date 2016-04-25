@@ -332,11 +332,10 @@ A special `listBibl` with `@type=‘mss’` will contain references to similar m
 ```
 If the item id is known, enter a `ptr` with a `@target` which points to the exact location.
 If the range indicated differs from the one specified for that unit in the target manuscript description, then enter a `citedRange` with a `@unit=‘fol’` and the usual `@from` and `@to`. 
- 
-````
-If you want to specify the relation between a bibliographic entry in the catalogue list and one of the similar manuscripts, assign an `@id` to the manuscript and give a `@corresp`
- to the bibl of the catalogue
 
+If you want to specify the relation between a bibliographic entry in the catalogue list and one of the similar manuscripts, assign an `@id` to the manuscript and give a `@corresp` to the bibl of the catalogue
+
+````
 <listBibl type="mss">
     <bibl corresp="BLorient481"><citedRange unit="part">III</citedRange></bibl>
     <bibl corresp="BLorient793"><citedRange unit="part">II</citedRange></bibl>
