@@ -70,5 +70,7 @@ While editing your file you might start from one of the models.
 * to enter a element you can either start typing it, or you can select a portion of text to tag and click CTRL+E which will open a small window where you can type the first letters of an element's name and select.
 * you might need to repeatedly enter the same element. you can do the repeat with CTRL+/ 
 
+You will often have to enter the the current date, for example when you describe your work in `change/@when`. To facilitate this you can use the Code Templates function in oXygen. Set a Code Template for the XML Editor and assign it the current date value. Then, while editing to enter today's date open Document/Content Completion, start the assistant and enter the date.
+
 There is a green light on top right corner of your document. If it is red, it means something is not valid. click on the small red bar along the side of the document to go to that point and read the message. Often this is enough, if you don't understand where is the problem, ask Pietro.
 
