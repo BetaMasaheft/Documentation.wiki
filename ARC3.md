@@ -12,6 +12,7 @@
 * [Person](personmodel)
 * [Image](imagemodel)
 * [Institution](institutionmodel)
+* [Narrative Unit](narrativemodel)
 
 +
 Controlled Vocabularies and Biblio Auth files
