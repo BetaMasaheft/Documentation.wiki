@@ -27,6 +27,6 @@ homogeneous data in mycore text fields
 
 * in listBibl type mss the information is split but identifiers are given from the text, substituting spaces with underscore. this will need to be fixed by hand, while creating mini records for the mss to which these records point.
 
-* listBibl type edition carries over editions, which should go to Work entities rather than in the manuscript. This are thus left behind.
+* listBibl type edition and type text carry over editions and bibliographic information about contents, which should go to Work entities rather than in the manuscript. This are thus left behind.
 
 [back to list](spec)
