@@ -73,3 +73,15 @@ within `listBibl[@type='editions']` each bibl will be an edition of this work. e
 
 ````
 make sure there is at least a minimanuscript entry for the referred manuscript.
+
+***
+## Relations
+Each relationship should be listed separately in a `relation`. 
+`@name` contains the name of the relation. Allowed values for relations among works and authors are those in the [SAWS Ontology](http://www.ancientwisdoms.ac.uk/media/ontology/doc/) and those used by syriaca.org you can filter them out in oXygen typing syriaca: or saws: in the value list.
+
+`@active` should contain the xml:id of the current item.
+`@passive` should contain the ids of the related works, people, places, separated by a space
+`@mutual` can be used for any participant into a relation
+
+    
+                `<relation name="syriaca:share-a-title" mutual="#LIT1001Homili #LIT1002title"/>`
