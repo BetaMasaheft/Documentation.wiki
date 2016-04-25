@@ -597,6 +597,8 @@ Crude recent notes in pen and in
 
 If among these also marginal additions or additions on guard leafs need to be added, add to `item` also a `@rend` with value ‘marginal’ or ‘guardLeaf’.
 
+If the type of document is known then there should be a narrative entity to which a `@corresp` can be given. 
+
 ##### Binding Description
 ```
 <bindingDesc>
