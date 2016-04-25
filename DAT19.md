@@ -23,6 +23,10 @@ homogeneous data in mycore text fields
 ## Progress
 * an [XSLT](https://github.com/SChAth/ScAthiop/blob/master/catalogue/mycore2TEI.xsl) has been prepared to take myCore and transform it in valid TEI-all XML catalogue records. this requires two steps because of html/richtext escaped in the XML view of the mycore data. The second step simply cleans from spurious [elements](https://github.com/SChAth/ScAthiop/blob/master/catalogue/removeSpan.xsl) the [result documents](https://github.com/SChAth/ScAthiop/tree/master/catalogue/valid).
 
-text in fields is hard coded in html. this means that the parsing is harsh and cannot get to let's say the second part of a field in Amharic rather than in English
+* text in fields is hard coded in html. this means that the parsing is harsh and cannot get to let's say the second part of a field in Amharic rather than in English.
+
+* in listBibl type mss the information is split but identifiers are given from the text, substituting spaces with underscore. this will need to be fixed by hand, while creating mini records for the mss to which these records point.
+
+* listBibl type edition carries over editions, which should go to Work entities rather than in the manuscript. This are thus left behind.
 
 [back to list](spec)
