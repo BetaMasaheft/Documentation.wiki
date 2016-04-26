@@ -29,4 +29,9 @@ homogeneous data in mycore text fields
 
 * listBibl type edition and type text carry over editions and bibliographic information about contents, which should go to Work entities rather than in the manuscript. This are thus left behind.
 
+
+* for institutions 
+@when to settlment/ab[@type='history'] in institutions from EthioSpare
+
+
 [back to list](spec)
