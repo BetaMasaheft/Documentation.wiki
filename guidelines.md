@@ -123,7 +123,7 @@ Filenames and IDs should correspond. The main xml:id of a record is directly int
 ## Entities ID structure
  * Manuscripts 
     * EMML2312
-    * AM002 (Ethio-Spare)
+    * ESam002 (Ethio-Spare)
     * BLadd100 (British Library, fondo, numero)
     * BNFabb3 (Bibliotheque nationale de France, fondo, numero)
  * Works = LIT1001Homili (LIT + incremental number + first word of title)
