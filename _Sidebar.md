@@ -11,7 +11,7 @@
 ***
 
 * [Getting Started for team members](Project-Workplace-Setup)
-* [How To](workflow)
+* [Workflow](workflow)
 
 ***
 
