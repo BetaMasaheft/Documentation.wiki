@@ -93,6 +93,6 @@ You might need to type one of the following
 * Č č    affricated /c/
 * Č̣ č̣    affricated ejective /c/
 
-You can use oXygen Content Completion. To do this make sure you checked out this repo. in the folder codetemplates there is all you need. Open oxygen, go to Preferences and search "Code Templates". click on it on the menu list on the left. Once the list on the right appears, click IMPORT in the lower right corner. select the codetemplates.xml file from the codetemplates folder. Apply and close.
+You can use oXygen Content Completion. To do this make sure you sync this repo. in the folder codetemplates there is all you need. Open oxygen, go to Preferences and search "Code Templates". click on it on the menu list on the left. Once the list on the right appears, click IMPORT in the lower right corner. select the codetemplates.xml file from the codetemplates folder. Apply and close.
 
 To use this code templates while editing click Document/ Content Completion, then "show content completion" and then select from the list what you need to type.
