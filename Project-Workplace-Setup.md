@@ -78,7 +78,7 @@ There is a green light on top right corner of your document. If it is red, it me
 
 You might need to type one of the following
 
-* Ā ā   long a
+* Ā ā      long a
 * Ē ē   long e
 * Ī ī   long i
 * Ō ō   long o
