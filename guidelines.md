@@ -91,7 +91,7 @@ Throughout the document `placeName` and `persName` will take a `@corresp` contai
 
 `repository` takes a `@corresp` as well, pointing to the institution id, which will contain further place pointers.
 
-     <repository corresp="INS00000030Addaqaharsi">
+     <repository corresp="INS0030Addaqaharsi">
 
 `title` takes a `@corresp` as well, pointing to the work id, which will contain the standard edition of the text.
 
@@ -123,7 +123,7 @@ Filenames and IDs should correspond. The main xml:id of a record is directly int
 ## Entities ID structure
  * Manuscripts 
     * EMML2312
-    * ES15 (ethiosphere)
+    * AM002 (Ethio-Spare)
     * BLadd100 (British Library, fondo, numero)
     * BNFabb3 (Bibliotheque nationale de France, fondo, numero)
  * Works = LIT1001Homili (LIT + incremental number + first world of title)
@@ -146,7 +146,7 @@ Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (res
 ```
 <msDesc xml:id="ms">
   <msIdentifier>
-     <repository corresp="INS00000030Addaqaharsi"/>
+     <repository corresp="INS0030Addaqaharsi"/>
      <idno>MR-023</idno>
   </msIdentifier>
   <msPart xml:id="p1">
