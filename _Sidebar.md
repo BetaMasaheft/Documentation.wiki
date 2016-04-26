@@ -11,10 +11,13 @@
 ***
 
 * [Getting Started for team members](Project-Workplace-Setup)
+* [How To](workflow)
+
+***
+
 * [Markup guidelines](guidelines)
     * [Place/Institution](guidelinesPlace)
     * [Person](guidelinesPerson)
     * [Work](guidelinesWork)
     * [miniMSS](minimss)
 * [Boilerplate](Ideas)
-* [How To](workflow)
