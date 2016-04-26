@@ -74,3 +74,25 @@ You will often have to enter the the current date, for example when you describe
 
 There is a green light on top right corner of your document. If it is red, it means something is not valid. click on the small red bar along the side of the document to go to that point and read the message. Often this is enough, if you don't understand where is the problem, ask Pietro.
 
+## Special Characters and letters with diacritics
+
+You might need to type one of the following
+
+* ä      first order vowel
+* ǝ Ǝ    six order vowel (schwa) 
+* ʿ     alf (two alternative symbols)
+* ʾ    ‘ayn (two alternative symbols)
+* Ḍ ḍ   tsappa
+* Ḥ ḥ   hawt
+* Ḫ ḫ   harm
+* Ṗ ṗ   payt
+* Ṣ ṣ   tsaday
+* Ṣ́ ṣ́   sawt
+* Ṭ ṭ   tayt
+* Ǧ ǧ  affricated g
+* Č č  affricated /c/
+* Č̣ č̣  emphatic affricated /c/
+
+You can use oXygen Content Completion. To do this make sure you checked out this repo. in the folder codetemplates there is all you need. Open oxygen, go to Preferences and search "Code Templates". click on it on the menu list on the left. Once the list on the right appears, click IMPORT in the lower right corner. select the codetemplates.xml file from the codetemplates folder. Apply and close.
+
+To use this code templates while editing click Document/ Content Completion, then "show content completion" and then select from the list what you need to type.
