@@ -7,6 +7,9 @@
     * [Design](spec#design-gui)
     * [Data](spec#data-management)
     * [Workflow](spec#workflow)
+
+***
+
 * [Getting Started for team members](Project-Workplace-Setup)
 * [Markup guidelines](guidelines)
     * [Place/Institution](guidelinesPlace)
