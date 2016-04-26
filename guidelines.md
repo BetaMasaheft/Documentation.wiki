@@ -508,6 +508,7 @@ Allowed values of `@type` here are
 * cruces
 * CruxAnsata
 * ChiRho
+* coronis
 * ...
 
 Allowed values of `@subtype` here are 
