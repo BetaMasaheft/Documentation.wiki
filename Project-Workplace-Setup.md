@@ -78,20 +78,35 @@ There is a green light on top right corner of your document. If it is red, it me
 
 You might need to type one of the following
 
-* ä      first order vowel (for non-German keyboards)
-* Ǝ  ǝ   sixth order vowel (schwa) 
-* ʿ      ʿayn
-* ʾ      alf
-* Ḍ ḍ    tsappa
-* Ḥ ḥ    ḥawt
-* Ḫ ḫ    ḫarm
-* Ṗ ṗ    ṗayt
-* Ṣ ṣ    ṣaday
-* Ś ś    śawt
-* Ṭ ṭ    ṭayt
-* Ǧ ǧ    affricated g
-* Č č    affricated /c/
-* Č̣ č̣    affricated ejective /c/
+Ā ā   long a
+Ē ē   long e
+Ī ī   long i
+Ō ō   long o
+Ū ū   long u
+Ǝ ǝ   schwa
+ʾ     glottal stop
+ʿ     ʿayn
+Š š   sh
+Ś ś   lateral s
+Ṣ ṣ   emphatic s
+Ḍ ḍ   emphatic d
+Ḏ ḏ   dh (Arabic)
+Ṭ ṭ   emphatic t
+Ṯ ṯ   th (Arabic)
+Ṗ ṗ   emphatic p
+Ḥ ḥ   pharyngeal h
+Ḫ ḫ   kh
+Ž ž   zh (Amharic)
+Ẓ ẓ   emphatic z (Arabic)
+Ǧ ǧ   dj
+Ġ ġ   gh (Arabic)
+Č č   ch
+Č̣ č̣   emphatic ch
+Ḵ ḵ   kh (Tigrinya)
+Q̲ q̲   qh (Tigrinya)
+Ḳ ḳ   emphatic k
+Ñ ñ   gn (Amharic)
+
 
 You can use oXygen Content Completion. To do this make sure you sync this repo. in the folder codetemplates there is all you need. Open oxygen, go to Preferences and search "Code Templates". click on it on the menu list on the left. Once the list on the right appears, click IMPORT in the lower right corner. select the codetemplates.xml file from the codetemplates folder. Apply and close.
 
