@@ -33,5 +33,7 @@ homogeneous data in mycore text fields
 * for institutions 
 @when to settlment/ab[@type='history'] in institutions from EthioSpare
 
+ATTT!!! SETTLEMENT HA WRONG CONTENT, should go into an element which describes the localization into a different system from the region and nation one
+
 
 [back to list](spec)
