@@ -27,12 +27,16 @@ homogeneous data in mycore text fields
 
 * listBibl type edition and type text carry over editions and bibliographic information about contents, which should go to Work entities rather than in the manuscript. This are thus left behind.
 
+***
 
 * for institutions 
 @when to settlment/ab[@type='history'] in institutions from EthioSpare
 
 ATTT!!! SETTLEMENT HAS WRONG CONTENT, should go into an element which describes the localization into a different system from the region and nation one
 
+`@type` values should be mapped as described [here](https://github.com/SChAth/ScAthiop/issues/48#issuecomment-215015370)
+
+***
 
 ## results for manuscripts
 results are not valid in most cases for minor problems, which need hand fixing. a first stage of revision shall decide if there is more that can be done in the automated conversion or handfixing can start from these files.
