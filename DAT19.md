@@ -14,8 +14,6 @@ Needs to add publicationStmt date taking it from the myCore original last modifi
 Institutions should be exported to a separate institution file, containing place references.
 Coordinates in MyCore refer to the institution and not to the settlement. 
 
-Extract separately from the myCore data a table with the bibliographies.
-title of the work | manuscript ref-id | literature | editions
 
 ## Prerequisites
 homogeneous data in mycore text fields
@@ -33,7 +31,10 @@ homogeneous data in mycore text fields
 * for institutions 
 @when to settlment/ab[@type='history'] in institutions from EthioSpare
 
-ATTT!!! SETTLEMENT HA WRONG CONTENT, should go into an element which describes the localization into a different system from the region and nation one
+ATTT!!! SETTLEMENT HAS WRONG CONTENT, should go into an element which describes the localization into a different system from the region and nation one
 
+
+## results for manuscripts
+results are not valid in most cases for minor problems, which need hand fixing. a first stage of revision shall decide if there is more that can be done in the automated conversion or handfixing can start from these files.
 
 [back to list](spec)
