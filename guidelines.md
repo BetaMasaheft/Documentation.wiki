@@ -359,6 +359,12 @@ If you want to specify the relation between a bibliographic entry in the catalog
 ````
 
 Relations can be listed as well for manuscript in a specific `listBibl[@type='relations']`. This will contain relation element with `@name` taken from a subset of SAWS ontology.
+````
+<listBibl type="relations">
+    <bibl></bibl>
+    <relation name="saws:isRelatedTo" active="#ESam002" passive="#ESam003"/>
+</listBibl>
+````
 ##### Colophon
 At any point of the description of the contents a `msItem` with `@xml:id=‘coloph’` can be used to enter the Colophon. This will be entered with a special element `colophon` within the `msItem`
 ```
