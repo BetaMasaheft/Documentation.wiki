@@ -36,7 +36,13 @@ It can be expanded with much more information, following TEI guidelines for [`pe
    </text>
 ```
 
-Use surname and forename only for european names.
+Use surname and forename only for european names. for other names you can use `addName` `genName` (e.g. for the ordinal in the name of a king) or simply `name`. To `name` you can give a `@type` with one of the following values:
+
+* given
+* baptismal
+* regnal
+* monastic
+* horse 
 
 If the name contains a role, please tag it as `roleName` and add a @type from the following list
 
