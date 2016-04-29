@@ -582,7 +582,7 @@ Always in physDesc, you can add a `additions` element, which will contain a `lis
 ```
 <list>
 <item xml:id="a1">
-    <desc>Acquisition note.</desc>
+    <desc type="acquisition">Acquisition note.</desc>
     <locus target="#40vb" n="30"/>
     <q xml:lang="gez">አጥረይክዋ፡ አነ፡ ገበረ፡ መድኅን፡ በመን{ፈ}ሰ፡ ጥበብ፡</q>
     <q xml:lang="en">I acquired it (this book), Gäbrä Mädḫən, through the spirit of wisdom.</q>
@@ -595,6 +595,47 @@ Crude recent notes in pen and in
 ```
 
 `@xml:id` will use “a” and a consecutive number. In case of other contents (varia) this will have an id with “e”.
+
+You can specify the type of addition in the desc element, using one of the value provided for the `@type`:
+
+* Donation
+* Ownership
+* Purchase
+* Acquisition
+* Admonition
+* LandGrant
+* FoundationCharter
+* Genealogy
+* scribeSignature
+* shortSupplication
+* subscription
+* Doxology
+* Exhortation
+* Inventory
+* Transaction
+* commencing
+* Order
+* Commission
+* completion
+* assigning
+* bequeathing
+* reconciliation
+* litigation
+* transaction
+* distribution
+* record
+* entreat
+* unclear
+* guarantors
+* commemorative
+* condemnation
+* prayer
+* Qǝne-poem
+* Sälam-poem
+* ˁArke-poem
+* stamp
+* calendaric
+
 
 If among these also marginal additions or additions on guard leafs need to be added, add to `item` also a `@rend` with value ‘marginal’ or ‘guardLeaf’.
 
