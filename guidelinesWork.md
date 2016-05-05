@@ -87,3 +87,17 @@ Each relationship should be listed separately in a `relation`.
       <bibl></bibl>
       <relation name="syriaca:share-a-title" mutual="#LIT1001Homili #LIT1002title"/>
     </listBibl>
+
+***
+## Short Summary of Contents
+To provide a short summary of contents use the element `abstract` in  as in this example from [Confessio Claudii](https://github.com/SChAth/Works/blob/master/LIT1252Confes.xml)
+
+````
+<abstract>
+   <p>A theological treatise believed to be a responce of king <persName 
+       corresp="PRS4428Galawdew">Galāwdewos</persName> to the Jesuit missionaries headed by <persName     
+       corresp="PRS7691Oviedo">Oviedo</persName>.
+   </p>
+</abstract>
+
+```` 
