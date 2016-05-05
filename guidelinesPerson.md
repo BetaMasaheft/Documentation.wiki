@@ -71,6 +71,28 @@ add @type to occupation with values
 * other
 
 also for `faith`you will find a list of values for `@type`
+* EOTC
+* Christianity
+* Catholicism
+* Protestantism
+* Anglican
+* Coptic
+* Orthodox
+* Syriac
+* Greek
+* Russian
+* Armenian
+* Islam
+* Sunni
+* Shia
+* Judaism
+* Ethiopian
+* Traditional
+* Aksumite
+* Oromo
+* Gurage
+* Church
+* notSpecified
 
 ## VIAF
 please, always add the VIAF id, when known, using a ref in the canonical `persName` element
