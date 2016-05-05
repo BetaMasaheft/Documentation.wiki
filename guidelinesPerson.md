@@ -56,6 +56,15 @@ If the name contains a role, please tag it as `roleName` and add a @type from th
 ## Epithet
 Epithet should be recorded as `addName[@type='epithet']` and should have their `@xml:id` with a chosen value. Please, if there is a likelihood that such epithet, e.g. "Saviour of the World" is used as such, do copy the id also in the google spreadsheet for quick reference. The assuming the xml:id is in this case "SaviourOfTheWorld" id to be copied there will be the like PRS5684JesusCh#SaviourOfTheWorld 
 
+````
+<persName ref="http://viaf.org/viaf/38323081/" xml:lang="gez" xml:id="n1">ኢየሱስ፡ ክርስቶስ፡</persName>
+<persName xml:lang="gez" type="normalized" corresp="#n1">Iyasus Krǝstos</persName>
+<persName xml:lang="gez" type="alt" xml:id="n2">ክርስቶስ፡</persName>
+<persName xml:lang="gez" corresp="#n2">Krǝstos</persName> 
+<persName xml:lang="gez" xml:id="MadhaneAlam"><addName type="epithet">መድኃኔ፡ ዓለም</addName> </persName>
+<persName xml:lang="gez" corresp="#MadhaneAlam">Madḫane ʿĀlam</persName>
+````
+
 ## Information about this person
 `occupation` can take  type attribute with one of the following values.
 add @type to occupation with values
@@ -96,6 +105,10 @@ also for `faith`you will find a list of values for `@type`
 
 ## VIAF
 please, always add the VIAF id, when known, using a ref in the canonical `persName` element
+
+````
+<persName ref="http://viaf.org/viaf/38323081/" xml:lang="gez" xml:id="n1">ኢየሱስ፡ ክርስቶስ፡</persName>
+````
 
 ## Dates
 If you want to give extremes of the date also in `@when` `@notBefore` `@notAfter` please follow [TEI guidelines for date](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/CO.html#CONADA). Do, please always give also the dating in the content of the element. 
