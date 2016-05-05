@@ -17,6 +17,26 @@ The root element `TEI` should contain always an `@xml:id` and `@xml:lang` as wel
 * `work` for works
 * `narr` for narrative units
 
+## spaces
+
+Remember, in contents put spaces only where you really want them. As much as you want.
+
+this  
+
+    <roleName type="title">aṣe</roleName>Galāwdewos 
+
+will always return this result
+
+    aṣeGalāwdewos
+
+if you want the space between aṣe and Galāwdewos or any other two words, please, remember to have it. On the other side, the following two are equal in XML
+
+    <roleName type="title">aṣe</roleName>                   Galāwdewos
+
+    <roleName type="title">aṣe</roleName>
+    
+    Galāwdewos
+
 ## Title
 
 ```
