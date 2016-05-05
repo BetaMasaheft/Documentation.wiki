@@ -33,26 +33,31 @@ For Institutions where manuscripts are preserved, some more information is requi
 Please, note the `@subtype=‘institution’`.
 ```
 <listPlace>
-            <place type="church" subtype="institution">
-               <placeName>
-                  ˀAgärhǝse ˀAbunä Mamas </placeName>
-               <placeName type="alt">Däbrä Qǝddusan ˀAbunä Mamas ˀAgärhǝse</placeName>
-               <country>Ethiopia</country>
-               <region>Tǝgray</region>
-               <settlement>wäräda Gulo Mäkäda, ṭabiya Šäwit Lämläm, qušät ˀAgärhǝse</settlement>
+            <place type="church dabr" subtype="institution">
+               <placeName xml:id="n1" xml:lang="gez">ዓደቃሐርሲ፡ ጰራቅሊጦስ፡</placeName>
+               <placeName corresp="#n1" xml:lang="gez" type="normalized">ʿĀddaqāḥarsi Ṗarāqliṭos</placeName>
+               <placeName type="alt"  xml:id="n2">ዓደቃሐርሲ፡ መካነ፡ ህይወት፡ ጰራቅሊጦስ፡</placeName>
+               <placeName type="alt" corresp="#n2">ʿAddaqāḥarsi Makāna Həywat Ṗarāqliṭos</placeName>
+               <country corresp="LOC3010Ethiop"/>
+               <region corresp="LOC5932Tegray"/>
+               <settlement > <placeName corresp="LOC3640GuloMa" type="waradā"/></settlement>
+               <settlement when="2010-05-03"> <placeName corresp="LOC6517Kesad" type="ṭabiya"/></settlement>
+               <settlement when="2010-05-03"> <placeName corresp="LOC6518BetaP" type="qušat"/></settlement>
                <location>
-                  <geo>39.342167 14.44875</geo>
-                  <height>2312.0</height>
+                  <geo>14.308833 39.378683</geo>
+                  <height unit="m">2437.0</height>
                </location>
                <note>
-                  <date type="foundation" notAfter="1400" notBefore="1300">The date provided by the local tradition is 1295 year of mercy.</date>
-                  <desc type="foundation">According to local tradition, the founder was <persName corresp="PRS99999mamas">ˀabunä Mamas</persName> 
-                     (from the time of <persName corresp="PRS12831AdmaS">King ˁAmdä Ṣəyon</persName> I, r. 1314-44).</desc>
-                  <ab type="history">Gätär. According to the <ref type="work" target="LIT1231Vita">Vita of saint Bä-ṣälotä Mikaˀel of Däbrä Gol</ref> (ˀAmhara), 
-                     he was exiled to <placeName corresp="#LOC9999Gulo">Gulo Mäkäda</placeName> and died at Gwədgwəde, which seems to have been a name of the area around ˀAgärhǝse. 
-                     Local tradition remembers him and confirms that his burial place is in the vicinity. 
-                     Tabots (4): Mary, Michael, Mamas, Raphael.</ab>
-                  <ab type="description">25 Mss.; 10 Mss. photographed: <ref target="ES888">AQM-001</ref> "Vita of Mamas";<ref target="ES888"> AQM-002</ref> "Vita of Mamas" ...</ab>
+                  <date type="foundation" notBefore="1400" notAfter="1500">1400-1500</date>
+                  <desc type="foundation">Existed aready in the pre-Christian time as the religious site of South Arabian migrants; the church was founded in a later period.</desc>
+                  <ab type="history">Däbr. A new large church is under construction outside of the compound of the old church, both standing on the rock outcrop (below is the river of <placeName corresp="LOC6519Wafadabbo">Wäfädäbbo</placeName>).
+                     </ab>
+                  <ab type="tabot">
+                     <measure quantity="8"/>
+                     Tabots (8): <persName corresp="PRS5684JesusCh" type="tabot">Jesus</persName>, <persName corresp="PRS10775Trinity">Trinity</persName>, <persName corresp="PRS6819Mary">Mary</persName>, unidentified marble, 
+                     <persName corresp="PRS4377Gabriel">Gabriel</persName>, <persName corresp="PRS10776Kidan">Kidāna Mǝḥrat</persName>, <persName corresp="PRS7049Michael">Michael</persName>, 
+                     <persName corresp="PRS10774Paraq">Ṗarāqliṭos</persName>. The tabot of the local <persName corresp="PRS10773SadeqP">Ṣādǝqān</persName> (Righteous Ones) was not mentioned, probably by mistake.</ab>
+                  <ab type="description">52 Mss. photographed: <ref target="ESap001">AP-001</ref> "Missal"; <ref target="ESap002">AP-002</ref> "Hymnary"; <ref target="ESap003">AP-003</ref> "Four Gospels"; ...</ab>
                </note>
                <listBibl>
                   <bibl></bibl>
