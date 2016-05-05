@@ -35,7 +35,7 @@ It can be expanded with much more information, following TEI guidelines for [`pe
       </body>
    </text>
 ```
-
+## surname forename
 Use surname and forename only for european names. for other names you can use `addName` `genName` (e.g. for the ordinal in the name of a king) or simply `name`. To `name` you can give a `@type` with one of the following values:
 
 * given
@@ -44,6 +44,7 @@ Use surname and forename only for european names. for other names you can use `a
 * monastic
 * horse 
 
+## Role
 If the name contains a role, please tag it as `roleName` and add a @type from the following list
 
 * function
@@ -52,6 +53,7 @@ If the name contains a role, please tag it as `roleName` and add a @type from th
 * rank
 * other
 
+## Epithet
 Epithet should be recorded as `addName[@type='epithet']` and should have their `@xml:id` with a chosen value. Please, if there is a likelihood that such epithet, e.g. "Saviour of the World" is used as such, do copy the id also in the google spreadsheet for quick reference. The assuming the xml:id is in this case "SaviourOfTheWorld" id to be copied there will be the like PRS5684JesusCh#SaviourOfTheWorld 
 
 ## Information about this person
