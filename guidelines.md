@@ -17,7 +17,7 @@ The root element `TEI` should contain always an `@xml:id` and `@xml:lang` as wel
 * `work` for works
 * `narr` for narrative units
 
-## spaces
+## Spaces
 
 Remember, in contents put spaces only where you really want them. As much as you want.
 
