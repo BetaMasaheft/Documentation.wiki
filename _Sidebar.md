@@ -18,7 +18,7 @@
 ## Guidelines
 * [Markup guidelines](guidelines)
     * [Place/Institution](guidelinesPlace)
-    * [Person](guidelinesPerson)
-    * [Work](guidelinesWork)
+    * [Person/groups](guidelinesPerson)
+    * [Work/Narrative](guidelinesWork)
     * [miniMSS](minimss)
 * [Boilerplate](Ideas)
