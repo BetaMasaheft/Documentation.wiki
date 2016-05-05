@@ -73,7 +73,7 @@ please, always add the VIAF id, when known, using a ref in the canonical `persNa
 ## Dates
 If you want to give extremes of the date also in `@when` `@notBefore` `@notAfter` please follow [TEI guidelines for date](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/CO.html#CONADA). Do, please always give also the dating in the content of the element. 
 
-## relationships
+## Relationships
 Each relationship should be listed separately in a `relation`. 
 `@name` contains the name of the relation. Allowed values are those in the [SNAP Ontology](http://snap.dighum.kcl.ac.uk/ontology/). you can filter them out in oXygen typing snap: in the value list.
 
@@ -85,5 +85,30 @@ As usual all elements can take a `@xml:lang`.
 
 
 A template with comments for a person description is available [here](https://github.com/SChAth/schema/blob/master/modelfilePerson.xml)
+
+## Groups
+For distinct groups of people as an abstract notion (so a "specific group of monks", but not "friary" or "family") we use a record in TEI which is the same as that for a person, but contains a `persongrp` in the listPerson, with the persNames of the group. Relations should than be used to provide evidence for members of this group, which can be fixed or flexible.
+
+````
+<listPerson>
+   <personGrp>
+      <persName xml:lang="gez" xml:id="n1">ሥላሴ፡</persName>
+      <persName xml:lang="gez" type="normalized" corresp="#n1">Śǝllase</persName>
+      <persName xml:lang="en">Trinity</persName>
+      <persName xml:lang="it">Trinità</persName>
+      <persName xml:lang="de">Dreieinigkeit</persName>
+   </personGrp>
+
+   <listRelation>
+     <relation 
+       name="contains" 
+                     active="#PRS10775Trinity" 
+                     passive="#PRS5684JesusCh 
+                              #PRS3697egziabe 
+                              #PRS10774Paraq">
+                </relation>
+     </listRelation>
+</listPerson>
+````
 
 [guidelines](guidelines)
