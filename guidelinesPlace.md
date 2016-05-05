@@ -63,13 +63,13 @@ Please, note the `@subtype=‘institution’`.
          </listPlace>
 ```
 
-for tabots please use an ab[@type='tabot'] including the number of the tabots and persNames for each.
+for tabots please use an ab[@type='tabot'] including the number of the tabots and persNames[@type='tabot'] for each of the dedicatory persons. Avoid using @type for other persons mentioned in the texts.
 ````
 <ab type="tabot">
    <measure quantity="4"/>
-   Tabots of <persName corresp="PRS3249Cyriacus">Qirqos</persName>, <persName 
-   corresp="PRS9684Uriel">Urael</persName>, <persName corresp="PRS6819Mary">Mary</persName>, <persName         
-   corresp="PRS10777Madhane">Madḫane ʿĀlam</persName>
+   Tabots of <persName corresp="PRS3249Cyriacus" type="tabot">Qirqos</persName>, <persName 
+   corresp="PRS9684Uriel" type="tabot">Urael</persName>, <persName corresp="PRS6819Mary" type="tabot">Mary</persName>, <persName         
+   corresp="PRS10777Madhane" type="tabot">Madḫane ʿĀlam</persName>
 </ab>
 ````
 
