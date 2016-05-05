@@ -68,7 +68,7 @@ add @type to occupation with values
 also for `faith`you will find a list of values for `@type`
 
 ## VIAF
-please, always add the VIAF id, when known, using a ref in the `person` element
+please, always add the VIAF id, when known, using a ref in the canonical `persName` element
 
 ## dates
 If you want to give extremes of the date also in `@when` `@notBefore` `@notAfter` please follow [TEI guidelines for that](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/CO.html#CONADA). Do, please always give also the dating in the content of the element. 
