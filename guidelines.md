@@ -555,7 +555,6 @@ Into `handDesc` you can have as many `handNote` as you wish.
   <persName role=“scribe” corresp="PRS1691Alib"/>
   <date>Mid 15th - mid 15th-cent.</date>
   <desc>Regular, by a well-trained hand</desc>
-  <ab type="rubrication">Nomina Sacra</ab>
 </handNote>
 
 ```
@@ -563,6 +562,18 @@ Give an `@xml:id` to each handNote to able to refer to it in other parts of the 
 `@script` should take one of the values in the [Writing Systems Taxonomy](https://github.com/SChAth/Authority-Files/blob/master/WritingSystem.xml)
 You can always also add a `locus` within `handNote` to determine where the hand is used. This can overlap with the corresponding parts without any problem.
 
+Inside `handNote` you can also list abbreviations
+````
+ <list type="abbreviations">
+     <item>
+       <abbr>ፍ፡</abbr> for <expan>ፍቱሐ፡ </expan> (e.g., <locus target="#36ra #36vb #39ra"/>)
+     </item>
+     <item>
+        <abbr>ይ፡ ሕ፡</abbr> for <expan>ይበል፡ ሕዝብ፡ </expan> (fol. <locus target="#40va"/>)
+     </item>
+               
+</list>
+```` 
 
 ##### Decoration Description
 `decoDesc` contains a description of any decorative element. Each is listed in a `decoNote` as follows
