@@ -52,6 +52,9 @@ If the name contains a role, please tag it as `roleName` and add a @type from th
 * rank
 * other
 
+Epithet should be recorded as `addName[@type='epithet']` and should have their `@xml:id` with a chosen value. Please, if there is a likelihood that such epithet, e.g. "Saviour of the World" is used as such, do copy the id also in the google spreadsheet for quick reference. The assuming the xml:id is in this case "SaviourOfTheWorld" id to be copied there will be the like PRS5684JesusCh#SaviourOfTheWorld 
+
+## Information about this person
 `occupation` can take  type attribute with one of the following values.
 add @type to occupation with values
 
