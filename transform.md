@@ -44,3 +44,6 @@ Here is what you need to do to set up the transformation
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/13Apply.png)
 
 Attention! if oXygen says the file ended prematurely, it is highly likely that something is wrong with your pointers to Zotero, as this is the only live api call being done.
+There are a series of tests embedded in this transformation, to help check your contents. For example if a person id does not exist, you will see a bold red sentence telling you about it. Fix the issue and the transform will be fine. 
+
+[guidelines](guidelines)
