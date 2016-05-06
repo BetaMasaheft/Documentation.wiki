@@ -1,5 +1,10 @@
 Once you have your XML file nice and complete and you have validated it and all is green light, you might wish to test what you have done and see without tags. We have a test html view which you can use for this. it can be useful to check for white spaces, for information missing of mis typed, etc.
 This assumes you have set up you machine to have all the project repos in one folder called BetMes as described in the [github setup](Project-Workplace-Setup#github) and that you have checked out and updated you ScAthiop repo.
+
+The Transoformation will first check the type of file and will return a slightly different view for each different entity type. Note that THE HTML IS SCHOOL BASIC! as this serves only the purpose of testing. Also, to correctly see bibliography citations and maps you need to be online when you transform.
+
+
+
 Here is what you need to do to set up the transformation
 
 1. Open in oXygen the file you want to see in html
