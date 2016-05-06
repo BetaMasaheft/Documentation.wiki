@@ -63,8 +63,12 @@ Please, note the `@subtype=‘institution’`.
                   <bibl></bibl>
                </listBibl>
             </place>
+        <listRelation>
+
             <relation name="contains" active="MASC"
                passive="LOC1453 MRU REN"/>
+        </listRelation>
+
          </listPlace>
 ```
 

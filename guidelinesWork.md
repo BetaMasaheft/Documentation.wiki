@@ -89,6 +89,13 @@ Each relationship should be listed separately in a `relation`.
     </listBibl>
 
 ***
+## Date
+
+For the date of creation of a work, use the element `creation` in `profileDesc` as in the following example
+````
+<creation when="1555-06-23">23 Sane (17 June) 1555 in <placeName corresp="LOC2488Damot">Damot</placeName></creation>
+````
+
 ## Short Summary of Contents
 To provide a short summary of contents use the element `abstract` in  as in this example from [Confessio Claudii](https://github.com/SChAth/Works/blob/master/LIT1252Confes.xml)
 

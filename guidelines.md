@@ -82,6 +82,8 @@ If need an indication of exact reference, it should be given in a `citedRange` e
 
 `citedRange` can take several values in `@unit` and can be repeated if there is a need to specify a volume, an entry, etc.
 
+Please, do not use `@from` and `@to` in `citedRange` as this is unnecessary.
+
 Please note that lists of references about a manuscript should be kept with the manuscript and bibliography about a text should be kept with the text, etc. No typed bibliography is entered in the record, only pointers to a common bibliographic database.
 
 The target should be a uniquely assigned tag in the [Zotero Group Bibliography EthioStudies](https://www.zotero.org/groups/ethiostudies/items). If the item you want to cite does not yet have a unique tag, please assign one with this format
