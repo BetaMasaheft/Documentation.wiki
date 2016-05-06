@@ -3,8 +3,10 @@ This assumes you have set up you machine to have all the project repos in one fo
 Here is what you need to do to set up the transformation
 
 1. Open in oXygen the file you want to see in html
+
 1. Click the little tool icon on the top which says Configure Transformation scenario
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/1configTrScButton.png)
+
 1. The following window will appear
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/2ConfigTrScwindow.png)
 1. Now click on NEW and select "XML Transformation with XSLT"
