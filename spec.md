@@ -159,3 +159,4 @@
 | [WFL4](WFL4)| Data Entry Control | Team | 1||
 | [WFL5](WFL5)| Post processing of entered Data | Dev | 1||
 | [WFL6](WFL6)| Workflow description | Team | 1|DONE|
+| [WFL7](WFL7)| Test Transformation for non XML content check | Team | 1|DONE|
