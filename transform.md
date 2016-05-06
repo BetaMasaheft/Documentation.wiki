@@ -9,26 +9,37 @@ Here is what you need to do to set up the transformation
 
 1. The following window will appear
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/2ConfigTrScwindow.png)
+
 1. Now click on NEW and select "XML Transformation with XSLT"
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/3newscenario.png)
+
 1. First thing, select from the Transformer menu the highest version of SAXON available
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/4setTransformer.png)
+
 1. Now name your preview transformation
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/5giveName.png)
+
 1. You need now to tell oXygen where to find the XSLT to start the transformation. Click on the browse icon and navigate into your local ScAthiop repo
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/6browseforxslt.png)
+
 1. You will find there a preview folder with several xslt files, select only `preview.xslt`
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/7selectxslt.png)
+
 1. You should be back to the previous window, then click the Output tab on top and lets set where the results of your transformation will be saved.
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/8setOutput.png)
+
 1. there is a folder prepared for your output. Please, save it there to avoid confusion in other folders. It is always in ScAthiop/preview/html
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/9selectfolderforOutput.png)
+
 1. leave a random name, we will than change it.
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/10setfilename.png)
+
 1. once you have selected the folder and given a mock name, we will substitute that name with a function which will give the same name as your original file. click on the little green arrow pointing down and select ${cfn} current file name. We want to change the extension, so, after entering that type `.html`
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/11checkfilenameextension.png)
+
 1. I would suggest also to open directly in your browser the saved file, ticking the option right there.
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/12TickOpenInBrowser.png)
+
 1. All set! Apply and enjoy!
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/13Apply.png)
 
