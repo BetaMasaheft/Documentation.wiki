@@ -1,9 +1,6 @@
 Once you have your XML file nice and complete and you have validated it and all is green light, you might wish to test what you have done and see without tags. We have a test html view which you can use for this. it can be useful to check for white spaces, for information missing of mis typed, etc.
 This assumes you have set up you machine to have all the project repos in one folder called BetMes as described in the [github setup](Project-Workplace-Setup#github) and that you have checked out and updated you ScAthiop repo.
 
-The Transoformation will first check the type of file and will return a slightly different view for each different entity type. Note that THE HTML IS SCHOOL BASIC! as this serves only the purpose of testing. Also, to correctly see bibliography citations and maps you need to be online when you transform.
-
-
 
 Here is what you need to do to set up the transformation
 
@@ -48,7 +45,12 @@ Here is what you need to do to set up the transformation
 1. All set! Apply and enjoy!
     ![Configure](https://github.com/SChAth/ScAthiop/blob/master/utility/img/13Apply.png)
 
-Attention! if oXygen says the file ended prematurely, it is highly likely that something is wrong with your pointers to Zotero, as this is the only live api call being done.
-There are a series of tests embedded in this transformation, to help check your contents. For example if a person id does not exist, you will see a bold red sentence telling you about it. Fix the issue and the transform will be fine. 
+
+Attention! 
+
+* if oXygen says the file ended prematurely, it is highly likely that something is wrong with your pointers to Zotero, as this is the only live api call being done.
+* To correctly see bibliography citations and maps you need to be online when you transform.
+* There are a series of tests embedded in this transformation, to help check your contents. For example if a person id does not exist, you will see a bold red sentence telling you about it. Fix the issue and the transform will be fine. 
+* The Transformation will first check the type of file and will return a slightly different view for each different entity type. Note that THE HTML IS SCHOOL BASIC as this serves only the purpose of testing contents. 
 
 [guidelines](guidelines)
