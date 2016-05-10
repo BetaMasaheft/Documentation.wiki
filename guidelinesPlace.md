@@ -28,6 +28,8 @@ in `relation` allowed values of `@name` are
 * nearBy
 * partOf
 
+Please, refer to Institution below for geo location and administrative location. Also place records can be enriched with this information.
+
 ***
 For Institutions where manuscripts are preserved, some more information is required.
 Please, note the `@subtype=‘institution’`.
@@ -40,9 +42,6 @@ Please, note the `@subtype=‘institution’`.
                <placeName type="alt" corresp="#n2">ʿAddaqāḥarsi Makāna Həywat Ṗarāqliṭos</placeName>
                <country corresp="LOC3010Ethiop"/>
                <region corresp="LOC5932Tegray"/>
-               <settlement > <placeName corresp="LOC3640GuloMa" type="waradā"/></settlement>
-               <settlement when="2010-05-03"> <placeName corresp="LOC6517Kesad" type="ṭabiya"/></settlement>
-               <settlement when="2010-05-03"> <placeName corresp="LOC6518BetaP" type="qušat"/></settlement>
                <location>
                   <geo>14.308833 39.378683</geo>
                   <height unit="m">2437.0</height>
@@ -54,7 +53,7 @@ Please, note the `@subtype=‘institution’`.
                      </ab>
                   <ab type="tabot">
                      <measure quantity="8"/>
-                     Tabots (8): <persName corresp="PRS5684JesusCh" type="tabot">Jesus</persName>, <persName corresp="PRS10775Trinity">Trinity</persName>, <persName corresp="PRS6819Mary">Mary</persName>, unidentified marble, 
+                     Tabots of <persName corresp="PRS5684JesusCh" type="tabot">Jesus</persName>, <persName corresp="PRS10775Trinity">Trinity</persName>, <persName corresp="PRS6819Mary">Mary</persName>, unidentified marble, 
                      <persName corresp="PRS4377Gabriel">Gabriel</persName>, <persName corresp="PRS10776Kidan">Kidāna Mǝḥrat</persName>, <persName corresp="PRS7049Michael">Michael</persName>, 
                      <persName corresp="PRS10774Paraq">Ṗarāqliṭos</persName>. The tabot of the local <persName corresp="PRS10773SadeqP">Ṣādǝqān</persName> (Righteous Ones) was not mentioned, probably by mistake.</ab>
                   <ab type="description">52 Mss. photographed: <ref target="ESap001">AP-001</ref> "Missal"; <ref target="ESap002">AP-002</ref> "Hymnary"; <ref target="ESap003">AP-003</ref> "Four Gospels"; ...</ab>
@@ -63,16 +62,23 @@ Please, note the `@subtype=‘institution’`.
                   <bibl></bibl>
                </listBibl>
             </place>
-        <listRelation>
-
-            <relation name="contains" active="MASC"
-               passive="LOC1453 MRU REN"/>
-        </listRelation>
+        
 
          </listPlace>
-```
+````
 
-for tabots please use an ab[@type='tabot'] including the number of the tabots and persNames[@type='tabot'] for each of the dedicatory persons. Avoid using @type for other persons mentioned in the texts.
+If you want to give other administrative location information, use `settlement`. One settlement for each set of information, but only one if there is only one set. Please do not remove text if it is there, simply mark it up as in the following example. If you are adding info and you want to do it more quickly you can also enter only empty `placeName`s withe corresp and type. 
+
+````
+<country corresp="LOC3010Ethiop"/>
+<region corresp="LOC5932Tegray"/>
+<settlement when="2009-11-16">wäräda <placeName corresp="LOC1564ASbiW" type="waradā">ʾAṣbi Wänbärta</placeName>, 
+                  qušät <placeName corresp="LOC6526Asir" type="qušat">ʾAsir Mätira</placeName> </settlement>
+
+
+````
+
+For tabots please use an `ab[@type='tabot’]` including the number of the tabots and persNames[@type='tabot'] for each of the dedicatory persons. Avoid using @type for other persons mentioned in the texts.
 ````
 <ab type="tabot">
    <measure quantity="4"/>
