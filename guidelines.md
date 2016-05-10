@@ -56,20 +56,49 @@ The title should be intended as a generic title for this manuscript record, whic
 
 ***
 ## References
-Any `@xml:id` within the file can be pointed to with an element `ref` with a target attribute. oXygen will not let you enter a double id, and will pull up a list of `@xml:id` when you attempt to enter `@target` or `@corresp`
+Any `@xml:id` within the file can be pointed to with an element `ref` with a `@target` attribute. oXygen will not let you enter a double id, and will pull up a list of `@xml:id` when you attempt to enter `@target` or `@corresp`
 
     <ref target=“#p1”/>
 
-This example will point to the `msPart` with `@xml:id=‘p1’`.
+This example will point to the `msPart` with `@xml:id=‘p1’`. I the preview you will see it as ’n. p1’ with a link to the point in the resource you are speaking of. You can also use this to mark up a value, e.g.
+    
+    this happens also in <ref target=“#q14”>the final quire</ref>
 
-If no `@type` is specified, the reference will be intended as a reference to a part of the manuscript and will be formatted in output accordingly. If you wish the reference to be formatted in a different way use `@type` which can have the values
-   * mspart (default)
+this will preserve your text. However, please note that multiple references will be splitted in several links, so having something like
+
+    this happens also in <ref target=“#q14 #q15”>the final quires</ref>
+
+will not return the text in the element but the values of the targets.
+
+You can also use `@target` to point to external resources. In this case, please enter the full url, including http. 
+
+If you are adding a reference, please simply mark it up using placeName, persName, etc.
+If you want to refer to another entity in the project but you don’t want to mark up the entity you can use `ref` with `@corresp` as follows. This is intended to be useful especially for pointing directly to a particular part of a manuscript description, e.g. a hand or a quire or a part.
+
+    <ref type="mss" corresp="ESap001">AP-001</ref>
+
+In `@corresp` don’t start with a `#` but use it if you are referring to a specific part of the quoted manuscript.
+
+    This manuscript is in the same hand as <ref type=“hand” corresp="ESap002#h2”/>
+
+Please specify the `@type` for each reference. The values of type are 
+
+
+   * mss
+   * title
+   * mspart
    * author 
    * place
    * item
    * hand
    * quire
-   * ...
+   * binding
+   * work
+   * ins
+   * pers
+   * group
+   * deco
+
 
 ***
 ## Bibliographic References
@@ -639,46 +668,14 @@ Crude recent notes in pen and in
 
 `@xml:id` will use “a” and a consecutive number. In case of other contents (varia) this will have an id with “e”.
 
-You can specify the type of addition in the desc element, using one of the value provided for the `@type`:
+If the language of the addition is known but no excerpt is copied, use an empty `q` as in the following example from BLadd16187.
 
-* Donation
-* Ownership
-* Purchase
-* Acquisition
-* Admonition
-* LandGrant
-* FoundationCharter
-* Genealogy
-* scribeSignature
-* shortSupplication
-* subscription
-* Doxology
-* Exhortation
-* Inventory
-* Transaction
-* commencing
-* Order
-* Commission
-* completion
-* assigning
-* bequeathing
-* reconciliation
-* litigation
-* transaction
-* distribution
-* record
-* entreat
-* unclear
-* guarantors
-* commemorative
-* condemnation
-* prayer
-* Qǝne-poem
-* Sälam-poem
-* ˁArke-poem
-* stamp
-* calendaric
+````
+<q xml:lang="am"/>
 
+````
+
+You can specify the type of addition in the desc element, using one of the value provided for the `@type`.
 
 If among these also marginal additions or additions on guard leafs need to be added, add to `item` also a `@rend` with value ‘marginal’ or ‘guardLeaf’.
 
@@ -741,7 +738,10 @@ Event in the history of a manuscript part can be described in `history`. These e
      on <locus target="#43r" n="8" corresp="#coloph"/>, and of <persName corresp="PRS2223Atnatewo">Metropolitan ˀabunä ˀAtnatewos</persName> (in tenure <date>1869-76</date>) on <locus target="#43r" corresp="#coloph"/>. Besides, the colophon refers to the year of John the Evangelist.</origDate>
 </origin>
 ```
-`origDate` contains as iso values in `@notBefore` and `@notAfter` the range of dates in the Gregorian calendar for the production of the manuscript.
+`origDate` contains as iso values in `@notBefore` and `@notAfter` (or only one of them, if that’s all we have) the range of dates in the Gregorian calendar for the production of the manuscript.
+
+If a precise date is know, please use `@when` instead of `@notBefore` and `@notAfter`.
+
 Please, note that within such a description all entities can be annotated, for example with a `date` for each of those mentioned. If marking up a sentence, there is no need to remove the names as they are formulated in the text, just mark them up with a corresp.
 
  
