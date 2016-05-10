@@ -742,6 +742,8 @@ Event in the history of a manuscript part can be described in `history`. These e
 
 If a precise date is know, please use `@when` instead of `@notBefore` and `@notAfter`.
 
+If the date is documented in the manuscript add `@evidence='internal-date'`. you can also use this attribute in a `date` element , e.g. marking up the colophon text.
+
 Please, note that within such a description all entities can be annotated, for example with a `date` for each of those mentioned. If marking up a sentence, there is no need to remove the names as they are formulated in the text, just mark them up with a corresp.
 
  
