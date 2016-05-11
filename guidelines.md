@@ -508,6 +508,20 @@ Measurements in `dimensions` should always be given in millimiters.
 Give a `@xml:id` to each item in the list to be able to refer to this unit, 
 using “q” and a consecutive number. You can also nest lists, following the same id pattern used for [`msPart`](guidelines#identifiers) for example.
 
+Inside `collation` you can use `signatures` for quire marks and decoration of quiremarks.
+
+````
+<collation>
+   <signatures> Decorated <note>Simply decorated quire marks are
+                written in the middle of the upper margin of fols. 3r, <locus target="#11r"/>, 19r, 27r.</note>
+   </signatures>
+   <list>
+...
+   </list>
+</collation>
+
+````
+
 You can also add a `condition` element containing a full markedup description of the condition of the manuscript. Do indicate any way a general value from the State of Preservation Taxonomy for indexing purposes.
 
     <condition key=“deficient”/> 
