@@ -17,7 +17,7 @@ The root element `TEI` should contain always an `@xml:id` and `@xml:lang` as wel
 * `pers` for person
 * `place` for places
 * `work` for works
-* `narr` for narrative units
+* `nar` for narrative units
 
 ## Spaces
 
