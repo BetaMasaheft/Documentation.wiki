@@ -108,3 +108,7 @@ To provide a short summary of contents use the element `abstract` in  as in this
 </abstract>
 
 ```` 
+
+# Narrative Units
+
+The model file for a Narrative Unit is much simpler. Just assign a title to your file and add in the `body` a short description. You can mark up content as in any other entity. Recommended but not compulsory are a bibliography and a `listBibl[@type='relations']`
