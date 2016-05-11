@@ -18,6 +18,7 @@ The root element `TEI` should contain always an `@xml:id` and `@xml:lang` as wel
 * `place` for places
 * `work` for works
 * `nar` for narrative units
+* `auth` for authority files
 
 ## Spaces
 
@@ -875,6 +876,5 @@ for  č̣ - please combine out of č (010D) and ̣ (0323)
 for apices use `hi`
     
     12<hi rend='apices'>th</hi>
-
 
 
