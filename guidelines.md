@@ -863,7 +863,9 @@ for Ayn – please always use ʿ (02BF), not ˁ
 
 for  č̣ - please combine out of č (010D) and ̣ (0323)
 
-
+for apices use `hi`
+    
+    12<hi rend='apices'>th</hi>
 
 
 
