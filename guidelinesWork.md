@@ -108,6 +108,7 @@ To provide a short summary of contents use the element `abstract` in  as in this
 </abstract>
 
 ```` 
+The abstract can also mention the total number of words, which might be then marked up with a `measure[@type='words']` within the `abstract`. 
 
 # Narrative Units
 
