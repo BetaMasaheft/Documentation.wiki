@@ -508,6 +508,15 @@ Measurements in `dimensions` should always be given in millimiters.
 Give a `@xml:id` to each item in the list to be able to refer to this unit, 
 using “q” and a consecutive number. You can also nest lists, following the same id pattern used for [`msPart`](guidelines#identifiers) for example.
 
+different numerations of quires are encoded as follows
+````
+<item xml:id="q26" n="25"> <num value="20">፳</num> <dim unit="leaf">8</dim> <locus from="195r" to="202v"/> </item>
+````
+* In `item/@n` we encode the progressive number of quires, assigning "a" as value for initial guard leafs and "b" for final guard leafs. This information was given in Roman Numerals in DomLib, but needs to be in arabic numerals here.
+* The numeration given by the scrive is copied and annotated with a simple `num[@value]` element. 
+* The number of leafs in the quire is given in `dim` 
+* `locus` provides as usual the extremes. 
+
 Inside `collation` you can use `signatures` for quire marks and decoration of quiremarks.
 
 ````
