@@ -10,8 +10,7 @@
 This is no development task but a project coordination/management task which can be supported by specified tools
 
 ## Implementation
-
-## Prerequisites
+preview transformation prepared with tests for contents. under review at #67
 
 
 [back to list](spec)
