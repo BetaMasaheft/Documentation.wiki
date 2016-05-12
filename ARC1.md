@@ -39,7 +39,14 @@ a schema should be produced and maintained with ROMA for id values, autority lis
 [Schema](https://github.com/SChAth/schema/blob/master/tei-betamesaheft.rng)
 beside the above points, the schema has been enriched to allow outcompletion of most attributes and can be extended and improved.
 
-## Prerequisites
+## Progress
 
+Syriaca and Ecodices Schema validation to be added
+
+* test variants on ecodices schema and file structure to cover all cases as there
+e.g. http://www.e-codices.unifr.ch/xml/tei_published/ubb-F-IX-0002_HAN.xml
+http://www.e-codices.unifr.ch/en/description/ubb/F-IX-0002/HAN
+
+see links in separate file
 
 [back to list](spec)
