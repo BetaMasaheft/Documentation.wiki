@@ -672,6 +672,9 @@ Available values of `@types` for decorations are
 
 Include always a `locus[@target]` to identify the position of the drawing.
 
+If you have notes about decorations in general, use a `p` or a `note` directly into `decoDesc`.
+Within this text simply use `ref` to refer to each `decoNote`. If there is a note about all miniatures and a note about all drawings of a certain type, then the sentence in description will point to the decoNotes involved.
+
 ##### Additions
 Always in physDesc, you can add a `additions` element, which will contain a `list` of additions. Each `item` will have a structure as follows. 
 
@@ -876,5 +879,4 @@ for  č̣ - please combine out of č (010D) and ̣ (0323)
 for apices use `hi`
     
     12<hi rend='apices'>th</hi>
-
 
