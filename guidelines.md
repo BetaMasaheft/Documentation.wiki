@@ -672,7 +672,7 @@ Available values of `@types` for decorations are
 
 Include always a `locus[@target]` to identify the position of the drawing.
 
-If you have notes about decorations in general, use a `p` or a `note` directly into `decoDesc`.
+If you have notes about decorations in general, use a `summary` directly into `decoDesc`.
 Within this text simply use `ref` to refer to each `decoNote`. If there is a note about all miniatures and a note about all drawings of a certain type, then the sentence in description will point to the decoNotes involved.
 
 ##### Additions
