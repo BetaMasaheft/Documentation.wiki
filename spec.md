@@ -40,11 +40,12 @@
 
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [ARC1](ARC1)| TEI schema | Team | 1|DONE|
+| [ARC1](ARC1)| TEI editing schema | Team | 1|DONE|
 | [ARC2](ARC2)| IDs and URIs structure | Team | 1||
 | [ARC3](ARC3)| Models design | Team | 1||
 | [ARC4](ARC4)| Validating Forms | Team | 1||
 | [ARC5](ARC5)| Alignment of Authority lists | Team | 3||
+| [ARC6](ARC6)| TEI schema | Team | 1|DONE|
 
 ## Functional requirements
 
