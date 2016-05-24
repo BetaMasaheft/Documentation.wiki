@@ -1,5 +1,5 @@
 
-## Project requirements and specifications](spec)
+## [Project requirements and specifications](spec)
 * [Application Req & Func](spec#application-requirements)
 * [Server](spec#server)
 * [Architecture](spec#architecture)
