@@ -1,5 +1,15 @@
 # [User stories](stories)
 
+# Workflow
+
+| ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
+| ------------- | ------------- |------------- |------------- |------------- |
+| [WFL2](WFL2)| Guidelines for cataloguers | Team | 1|DONE|
+| [WFL3](WFL3)| Oxygen Annotated Template | Team | 1|DONE|
+| [WFL4](WFL4)| Data Entry Control | Team | 1|DONE|
+| [WFL5](WFL5)| Post processing of entered Data | Dev | 1||
+| [WFL6](WFL6)| Workflow description | Team | 1|DONE|
+| [WFL7](WFL7)| Test Transformation for non XML content check | Team | 1|DONE|
 # Application requirements
 
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
@@ -150,14 +160,3 @@
 | [DAT24](DAT24)| Classical Text Editor TEI export | Team | 1||
 | [DAT25](DAT25)| Import Taxonomies from myCore | Team | 1|DONE|
 
-
-# Workflow
-
-| ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
-| ------------- | ------------- |------------- |------------- |------------- |
-| [WFL2](WFL2)| Guidelines for cataloguers | Team | 1|DONE|
-| [WFL3](WFL3)| Oxygen Annotated Template | Team | 1|DONE|
-| [WFL4](WFL4)| Data Entry Control | Team | 1|DONE|
-| [WFL5](WFL5)| Post processing of entered Data | Dev | 1||
-| [WFL6](WFL6)| Workflow description | Team | 1|DONE|
-| [WFL7](WFL7)| Test Transformation for non XML content check | Team | 1|DONE|
