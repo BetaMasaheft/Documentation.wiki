@@ -20,7 +20,7 @@ The Clavis will be based on Work entities and will be a view of this type
 ## Notes
 
 see also
-#72
+https://github.com/SChAth/ScAthiop/issues/72
 
 ## Implementation
 
