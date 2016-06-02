@@ -19,6 +19,9 @@ The Clavis will be based on Work entities and will be a view of this type
 
 ## Notes
 
+see also
+#72
+
 ## Implementation
 
 ## Prerequisites
