@@ -3,7 +3,7 @@
 ## Description
 The Clavis will be based on Work entities and will be a view of this type
 
-* for each numeric value of a Work (17.1)[https://github.com/SChAth/ScAthiop/wiki/NAV17.1]
+* for each numeric value of a Work [17.1](https://github.com/SChAth/ScAthiop/wiki/NAV17.1)
   * titles, attributed authors, dates
   * mss in which this Work entity is attested in BM
   * Bibliography
