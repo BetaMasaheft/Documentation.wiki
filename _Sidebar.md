@@ -22,4 +22,5 @@
     * [Person/groups](guidelinesPerson)
     * [Work/Narrative](guidelinesWork)
     * [miniMSS](minimss)
+    * [Authority files](taxonomies)
 * [Boilerplate](Ideas)
