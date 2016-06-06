@@ -13,8 +13,22 @@ Data is entered witha a template or a form in a simplified form to speed up the 
 * all references to be exapnded
 * all names in meaningful items to be expanded
 * relations need to have uris in a ref rather than @name
+* ref/@ref with url temporary base url https://www.betamasaheft.uni-hamburg.de/ POSTPROCESS
+* no intext biblStruct (from Zotero) only plain bibl POSTPROCESS
+* <material>parchment</material> not @key also in element binding POSTPROCESS
+* <condition key="good"/> —> <condition>good</condition> POSTPROCESS
+* no objectType but  @form="codex" in objectDesc. takes also scroll, leaf or other POSTPROCESS + BM-SCHEMA-DELTA for list of values
+* custEvent in element, not in type POSTPROCESS
+* element keyword require @scheme POSTPROCESS
+* no corresp in langUsage POSTPROCESS
+* bibl from Zotero
+* expand titles, placeNames, persNames and refs and locus where they don’t have text in input
+ 
 
 ## Implementation
+
+result files should validate to the enrich-betamesaheft.rng schema 
+https://github.com/SChAth/ScAthiop/wiki/ARC6
 
 ## Prerequisites
 
