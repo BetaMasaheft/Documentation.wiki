@@ -55,7 +55,7 @@
 | [ARC3](ARC3)| Models design | Team | 1||
 | [ARC4](ARC4)| Validating Forms | Team | 1||
 | [ARC5](ARC5)| Alignment of Authority lists | Team | 3||
-| [ARC6](ARC6)| TEI schema | Team | 1|DONE|
+| [ARC6](ARC6)| TEI schema | Team | 1|PROGRESS|
 
 ## Functional requirements
 
