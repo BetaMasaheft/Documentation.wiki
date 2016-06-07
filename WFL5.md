@@ -29,6 +29,8 @@ Data is entered witha a template or a form in a simplified form to speed up the 
 
 1. update files as from changes to align with syriaca.org as much as possible
 1. update editing schema to validate such files
+1. update guidelines and templates accordingly
+1. update preview accordingly
 1. finalize postprocessing stylesheet
 1. edit publication schema and validate postprocessed files to it
 
