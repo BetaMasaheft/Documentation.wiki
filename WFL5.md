@@ -27,7 +27,7 @@ Data is entered witha a template or a form in a simplified form to speed up the 
 
 ## Implementation
 
-1. update files as from changes to align with syriaca.org as much as possible
+1. update files as from [changes to align with syriaca.org](https://github.com/SChAth/ScAthiop/issues/86) as much as possible
 1. update editing schema to validate such files
 1. update guidelines and templates accordingly
 1. update preview accordingly
