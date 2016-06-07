@@ -138,18 +138,18 @@ When a line number is given, use also `@n`. A list of individual references at p
 
 ## Named Entities and authority lists
 
-Throughout the document `placeName` and `persName` will take a `@corresp` containing the `xml:id` of the place in the authority file. 
+Throughout the document `placeName` and `persName` will take a `@ref` containing the `xml:id` of the place in the authority file. 
 
-    <placeName corresp="LOC2969Ensala"/>
+    <placeName ref="LOC2969Ensala"/>
 
 
-`repository` takes a `@corresp` as well, pointing to the institution id, which will contain further place pointers.
+`repository` takes a `@ref` as well, pointing to the institution id, which will contain further place pointers.
 
-     <repository corresp="INS0030Addaqaharsi">
+     <repository ref="INS0030Addaqaharsi">
 
-`title` takes a `@corresp` as well, pointing to the work id, which will contain the standard edition of the text.
+`title` takes a `@ref` as well, pointing to the work id, which will contain the standard edition of the text.
 
-     <title corresp=“LIT1013ActaSa”>
+     <title ref=“LIT1013ActaSa”>
 
 Variant titles, translations of the title, etc. will be contained in the [file for that work](guidelinesWork).
 
@@ -158,7 +158,7 @@ Variant titles, translations of the title, etc. will be contained in the [file f
 
 All information related to places or people should be stored in the [authority file](https://docs.google.com/spreadsheets/d/1a0LtliOVuXoRcDhgj3p5V1Z2i-M5k5_MkT6YgPgh04s/edit#gid=299181318). Please, note that this file is also used for [workflow](workflow), so read the simple instructions there. If a long description needs to be provided, then the name of the place might not be omitted.
 
-   > The manuscript was perhaps found in `<placeName corresp="LOC2969Ensala"> Ǝnsälale </placeName>` but there is no agreement about this.
+   > The manuscript was perhaps found in `<placeName ref="LOC2969Ensala"> Ǝnsälale </placeName>` but there is no agreement about this.
 
 
 There are some standard [typologies of persons](guidelines#people) identified in the record description which can be used.
@@ -170,7 +170,7 @@ Information about a person should be entered in the TEI record for that person f
 
 
 ***
-Filenames and IDs should correspond. The main xml:id of a record is directly into the `TEI` root element.
+Filenames and IDs should correspond EXACTELY and as always they are case sensitive. The main xml:id of a record is directly into the `TEI` root element.
   
    <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="PRS1009Abakaraz">
 
@@ -200,7 +200,7 @@ Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (res
 ```
 <msDesc xml:id="ms">
   <msIdentifier>
-     <repository corresp="INS0030Addaqaharsi"/>
+     <repository ref="INS0030Addaqaharsi"/>
      <idno>MR-023</idno>
   </msIdentifier>
   <msPart xml:id="p1">
@@ -259,14 +259,14 @@ If there are other possible identifiers, add them with the following elements In
                   
 ```   
   <altIdentifier>
-     <repository corresp="INS00000030Addaqaharsi"></repository> 
+     <repository ref="INS00000030Addaqaharsi"></repository> 
      <idno>XX0000</idno>
   </altIdentifier>
 ```
 
 ### Into msPart 
 
-There should be a `msIdentifier` for the manuscript as a whole, with a `repository[@corresp]`. If this contains `msPart`s than each of these only needs to contain `msIdentifier` with an `idno`
+There should be a `msIdentifier` for the manuscript as a whole, with a `repository[@ref]`. If this contains `msPart`s than each of these only needs to contain `msIdentifier` with an `idno`
 
 A `@class` can also be used in `msItem` with the abbreviated name of the unit type as in [Andrist et. al. 2013.](https://www.zotero.org/groups/comst/items/itemKey/55FG9BDS) [TBD]
 
@@ -286,19 +286,19 @@ The contents of each manuscript part should be given into the smallest possible 
  	</summary>
     <msItem xml:id=“p1.1_i1">
        <locus from=“5ra" to="43vb"/>
-       <title type="uniform" corresp="LIT1488GadlaQ"/>
+       <title type="uniform" ref="LIT1488GadlaQ"/>
        <textLang mainLang="gez">Ge'ez</textLang>
     </msItem>
     <msItem xml:id="p1.1_i2">
        <locus from="43va" to="50va"/>
-       <title type="uniform" corresp="LIT0000MalkaK”>Mälkəˀa Kiros</title>
+       <title type="uniform" ref="LIT0000MalkaK”>Mälkəˀa Kiros</title>
        <textLang mainLang="gez">Ge'ez</textLang>
     </msItem>
 …
 </msContents>
 ```
 
-`title` should point with a `@corresp` to the identifier of the Work in the Authority list. In the Text file alternative titles in different languages should be given.
+`title` should point with a `@ref` to the identifier of the Work in the Authority list. In the Text file alternative titles in different languages should be given.
 
 ##### Summary
 `msContents` can contain a `summary` of the contents, but these can be structurally described with nested `msItem`s. 
@@ -332,9 +332,9 @@ The contents of each manuscript part should be given into the smallest possible 
 ```
 
 ###### Title
-`title` will point to a univocally identified work, for `msItem`s which correspond to an identifiable work or can be identified as a work. The id of the work in the authority list file will be given in a `@corresp`
+`title` will point to a univocally identified work, for `msItem`s which correspond to an identifiable work or can be identified as a work. The id of the work in the authority list file will be given in a `@ref`
      
-      <title type=“complete” corresp="LIT1468GadlaK">Gädlä Kiros</title>
+      <title type=“complete” ref="LIT1468GadlaK">Gädlä Kiros</title>
 
 you can use `@type` to give information about the completeness of the text. Allowed values are
 * Complete
@@ -350,7 +350,7 @@ you can use `@type` to give information about the completeness of the text. Allo
 Within the text all TEI markup can be used to indicate mistakes, lacunas, editorial interventions, etc.
 
 ##### msItem for contents of a work
-> N.B.: You can nest into a `msItem` also other `msItems` which describe part of a work. In this case, please use `@class` with value “content”. 
+> N.B.: You can nest into a `msItem` also other `msItems` which describe part of a work. If the content is partial, you can use `@defective` with the value true. Default is false and is not encoded.
 
 
 ```
@@ -413,6 +413,9 @@ If you want to specify the relation between a bibliographic entry in the catalog
 ````
 
 Relations can be listed as well for manuscript in a specific `listBibl[@type='relations']`. This will contain relation element with `@name` taken from a subset of SAWS ontology.
+
+Within a `msItem` such relations and a description of them should be given within the element `filiation`
+
 ````
 <listBibl type="relations">
     <bibl></bibl>
@@ -420,14 +423,12 @@ Relations can be listed as well for manuscript in a specific `listBibl[@type='re
 </listBibl>
 ````
 ##### Colophon
-At any point of the description of the contents a `msItem` with `@xml:id=‘coloph’` can be used to enter the Colophon. This will be entered with a special element `colophon` within the `msItem`
+inside any msItem in the description of the contents a `colophon` with `@xml:id=‘coloph’` can be used to enter the text of the Colophon and a description. This will be entered with a special element `colophon` within the `msItem`
 ```
-<msItem xml:id="coloph">
-  <colophon>
+  <colophon xml:lang="gez" xml:id="coloph1” >
     <locus from="49rb" n="28"/>
     በአስተሐምሞ፡ በትእዛዘ። እግዚአብሔር፡ ገበርክዎ፡ ለዝንቱ፡ ነገር ።
   </colophon>
-</msItem>
 
 ```
 
@@ -436,16 +437,14 @@ At any point of the description of the contents a `msItem` with `@xml:id=‘colo
 `note` can contain any other information which cannot be better structured in the description. It can be used within most elements of a manuscript description.
 
 ```
-<msItem xml:id="coloph">
-  <colophon>
-    <locus from="49rb" n="28"/>
-    በአስተሐምሞ፡ በትእዛዘ። እግዚአብሔር፡ ገበርክዎ፡ ለዝንቱ፡ ነገር ።
-  </colophon>
-  <note>
-    Written in hand <ref target="#Hc" />, cp. also Additiones <ref target="#a1"/>, <ref target="#a4"/>, <ref target="#a8"/>, <ref target="#a10"/>, <ref target="#a12"/>. 
-    The note is written over erased punctuation sign.
-  </note>
-</msItem>
+
+<colophon xml:lang="gez" xml:id="coloph1”>
+   <locus target="#92r"/>
+   ተፈጸመ ፡ በዝየ ፡ ኦሪት ፡ ሰመንቱ ፡ ብሔር ፡ በሰላመ ፡ እግዚአ ብሔር ።
+   <note>Written in hand <ref target="#Hc" />, cp. also Additiones <ref target="#a1"/>, <ref target="#a4"/>, <ref target="#a8"/>, <ref target="#a10"/>, <ref target="#a12"/>. 
+   The note is written over erased punctuation sign./note>
+</colophon>
+
 ```
 
 
@@ -456,7 +455,14 @@ The physical description of a Manuscript or manuscript part is contained in an e
 
 ##### Object Description
 
-`objectDesc` contains all the information about the object as such.
+`objectDesc` contains all the information about the object as such. Within the `@form` you can give one of the following values:
+
+* Codex
+* Scroll
+* Leporello
+* Leaf
+* Other
+
 
 ###### Support Description
 
@@ -465,15 +471,11 @@ Into `supportDesc` a series of information about the material support are given.
 <support>
   <watermark/>
   <material key=“Parchment”/>
-  <objectType>Codex</objectType>
 </support>
 
 ```
 In `material/@key` enter the a value from the [Writing Material taxonomy](https://github.com/SChAth/Authority-Files/blob/master/WritingMaterial.xml). oXygen should prompt the values from the schema.
 
-In `objectType` if different from Codex, enter one of the following values
-* Scroll
-* Leporello
 
 `extent` contains information about the global dimensions of the object
 ```
@@ -536,7 +538,7 @@ You can also add a `condition` element containing a full markedup description of
 
     <condition key=“deficient”/> 
 
-value of `@corresp` is the corresponding id from the [state of preservation taxonomy](https://github.com/SChAth/Authority-Files/blob/master/StatePreservation.xml)
+value of `@key` is the corresponding id from the [state of preservation taxonomy](https://github.com/SChAth/Authority-Files/blob/master/StatePreservation.xml)
 
 ###### Layout Description
 `layoutDesc` contains the description of how the text is laid out on the page.
@@ -627,9 +629,10 @@ Into `handDesc` you can have as many `handNote` as you wish.
 
 ```
 <handNote script="Ethiopic" xml:id=“h1” corresp="#p1.2 #p1.3 #a4”>
-  <ab type="script"> 15th Century square script?</ab>
+  <seg type="script"> 15th Century square script?</ab>
   <seg type="ink">Black, red</seg>
-  <persName role=“scribe” corresp="PRS1691Alib"/>
+  <seg type=“rubrication”>nomina sacra</seg>
+  <persName role=“scribe” ref="PRS1691Alib"/>
   <date>Mid 15th - mid 15th-cent.</date>
   <desc>Regular, by a well-trained hand</desc>
 </handNote>
@@ -706,12 +709,12 @@ You can specify the type of addition in the desc element, using one of the value
 
 If among these also marginal additions or additions on guard leafs need to be added, add to `item` also a `@rend` with value ‘marginal’ or ‘guardLeaf’.
 
-If the type of document is known then there should be a narrative entity to which a `@corresp` can be given. 
+If the type of document is known then there should be a narrative entity to which a `@ref` can be given. 
 
 ````
-<item xml:id="a2" xml:lang="am" corresp="NAR0001gwǝlt">
+<item xml:id="a2" xml:lang="am" ref="NAR0001gwǝlt">
    <locus target="#3v"/>
-   <p>Land donation (gwǝlt) of <persName corresp="PRS8344sahlaDe">Śāhlā Dǝngǝl</persName> (A.D. 1832-40, and again 1841-55) to the priests of <placeName corresp="LOC2550Darasg">Darasge</placeName>, in Amharic. </p>
+   <p>Land donation (gwǝlt) of <persName ref="PRS8344sahlaDe">Śāhlā Dǝngǝl</persName> (A.D. 1832-40, and again 1841-55) to the priests of <placeName ref="LOC2550Darasg">Darasge</placeName>, in Amharic. </p>
 </item>
 ````
 
@@ -760,9 +763,9 @@ Event in the history of a manuscript part can be described in `history`. These e
 ##### Origin
 ```
 <origin>
-  <origPlace><placeName corresp="LOC4705MayRub"/></origPlace>
-     <origDate notBefore="1872" notAfter="1876">Mention of <persName corresp="PRS10378Yohanne">King Yoḥannәs IV</persName> (<date>1872-89</date>)
-     on <locus target="#43r" n="8" corresp="#coloph"/>, and of <persName corresp="PRS2223Atnatewo">Metropolitan ˀabunä ˀAtnatewos</persName> (in tenure <date>1869-76</date>) on <locus target="#43r" corresp="#coloph"/>. Besides, the colophon refers to the year of John the Evangelist.</origDate>
+  <origPlace><placeName ref="LOC4705MayRub"/></origPlace>
+     <origDate notBefore="1872" notAfter="1876">Mention of <persName ref="PRS10378Yohanne">King Yoḥannәs IV</persName> (<date>1872-89</date>)
+     on <locus target="#43r" n="8" corresp="#coloph"/>, and of <persName ref="PRS2223Atnatewo">Metropolitan ˀabunä ˀAtnatewos</persName> (in tenure <date>1869-76</date>) on <locus target="#43r" corresp="#coloph"/>. Besides, the colophon refers to the year of John the Evangelist.</origDate>
 </origin>
 ```
 `origDate` contains as iso values in `@notBefore` and `@notAfter` (or only one of them, if that’s all we have) the range of dates in the Gregorian calendar for the production of the manuscript.
@@ -771,7 +774,7 @@ If a precise date is know, please use `@when` instead of `@notBefore` and `@notA
 
 If the date is documented in the manuscript add `@evidence='internal-date'`. you can also use this attribute in a `date` element , e.g. marking up the colophon text.
 
-Please, note that within such a description all entities can be annotated, for example with a `date` for each of those mentioned. If marking up a sentence, there is no need to remove the names as they are formulated in the text, just mark them up with a corresp.
+Please, note that within such a description all entities can be annotated, for example with a `date` for each of those mentioned. If marking up a sentence, there is no need to remove the names as they are formulated in the text, just mark them up with a `@ref`.
 
  
 ***
@@ -817,9 +820,9 @@ To specify important people related to the manuscript we will use a `particDesc`
 ```
 <particDesc>
  <listPerson>
-   <person><persName corresp="PRS2232AubertR" role="donor"/></person>
-   <person><persName corresp="PRS2233Audon" role="scribe"/></person>
-   <person><persName corresp="PRS2233Audon" role="other"/></person>
+   <person><persName ref="PRS2232AubertR" role="donor"/></person>
+   <person><persName ref="PRS2233Audon" role="scribe"/></person>
+   <person><persName ref="PRS2233Audon" role="other"/></person>
  </listPerson>
 </particDesc>
 ```
