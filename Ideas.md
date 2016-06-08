@@ -76,3 +76,49 @@ I think that starting with such method from the beginning would be very benefici
 
 Also for documents contained in the manuscript probably the same model could be used. For example an addition to a manuscript containing a donation of land could refer to a Narrative Unit for that type of document, but there would be no need for a further record as that specific occurrence will remain connected to the manuscript where it is found.
 
+da ANDRIST:
+msPart = stratum
+describe each fully
+
+production unit = class PU?
+
+circulation unit = class CU?
+
+EVERY STRATUM HAS ITS OWN DATE, NO DATE FOR WHOLE MS
+
+immediate precise data about the main strata, time and place of origin
+
+how many strata the book is made of, their extent, date and place of production
+
+minimal> correct information on the primary and secondary strata and a brief note explaining the situation
+
+quires
+quire types (collation)
+ancient sequence marks (foliation)
+writing support
+ruling technique
+layout
+scribes, hands and writing systems
+decoration principles and characteristics
+content esp. where content changes and where are full or partial blank leaves
+
+
+introduction of the catalogue to summarize decisions taken
+
+give dates in each msPart and as precisely as possibly linking them to the evidence and part they refer to, not to falsely expand the scope of a date
+
+searches including a date include all RELEVANT data and only those (e.g. date list organized by context)
+
+
+on model of IRCYR schematron make more tests and restrict schema as much as possible
+
+
+
+CHECK Syriaca Exist APP and sample files
+
+
+
+CHECK OUT WIKI FROM GIT
+
+Check git code from Syriaca.org and contact them for Schema and framework
+Study how to produce a TEI schema for Beta mesaheft based on guidelines and project decisions
