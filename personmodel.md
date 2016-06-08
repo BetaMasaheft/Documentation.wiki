@@ -5,4 +5,6 @@
 * related texts (mentions)
 * related manuscripts
 
+
+the current model, TEI based IGNORES the SPEAR factoids prosopagraphy structure.
 [back to requirement](ARC3)
