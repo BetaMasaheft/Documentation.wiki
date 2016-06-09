@@ -17,4 +17,6 @@ For [titles, offices](https://github.com/SChAth/ScAthiop/blob/master/auth/lists/
 [places](https://github.com/SChAth/ScAthiop/tree/master/auth/Places), [texts](https://github.com/SChAth/ScAthiop/tree/master/auth/Texts) and [persons](https://github.com/SChAth/ScAthiop/tree/master/auth/People) a list or canon pointing to each file and one
 file for each instance named after the given id.
 
+As of 6 June, see: https://github.com/SChAth/ScAthiop/wiki/taxonomies
+There is now a record for each entry, which can host a definition etc. taxonomy.xml carries instead the hierarchy information only, so that this can be expressed but doe not limit usage of categories for definitions and relations. 
 [back to list](spec)
