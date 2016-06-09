@@ -13,7 +13,8 @@ In the XML files
 * using this markup should allow grouping of different types of production units
 
 ### URIs
-??
+on the easy and clear model of syriaca.org
+
 * www.betmes.de/index
 * www.betmes.de/mss (catalogue)
 * www.betmes.de/works (clavis)
