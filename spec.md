@@ -7,7 +7,7 @@
 | [WFL2](WFL2)| Guidelines for cataloguers | Team | 1|DONE|
 | [WFL3](WFL3)| Oxygen Annotated Template | Team | 1|DONE|
 | [WFL4](WFL4)| Data Entry Control | Team | 1|DONE|
-| [WFL5](WFL5)| Post processing of entered Data | Dev | 1||
+| [WFL5](WFL5)| Post processing of entered Data | Dev | 1|PROGRESS|
 | [WFL6](WFL6)| Workflow description | Team | 1|DONE|
 | [WFL7](WFL7)| Test Transformation for non XML content check | Team | 1|DONE|
 
