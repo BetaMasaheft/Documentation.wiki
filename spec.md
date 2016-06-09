@@ -46,9 +46,9 @@
 
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [SER1](SER1)| Analyze and find best server for production | Team | 1||
-| [SER2](SER2)| Setup server for production | Team | 1||
-| [SER3](SER3)| Make server IIIF ready (LORIS) | Team | 1||
+| [SER1](SER1)| Analyze and find best server for production | Team | 1|DONE|
+| [SER2](SER2)| Setup server for production | Team | 2||
+| [SER3](SER3)| Make server IIIF ready (LORIS) | Team | 3||
 
 ## Architecture
 
@@ -98,21 +98,21 @@
 | [NAV13](NAV13)| Auth. List Browsing | Generic | 1||
 | [NAV14](NAV14)| Auth. List List View | Generic | 1||
 | [NAV15](NAV15)| Auth. List Record View | Generic | 1||
-| [NAV16](NAV16)| Texts Browsing | Generic | 1||
-| [NAV17](NAV17)| Texts List View (clavis) | Generic | 1||
+| [NAV16](NAV16)| Work/Narrative Browsing | Generic | 1||
+| [NAV17](NAV17)| Work/Narrative List View (clavis) | Generic | 1||
 | [NAV17.1](NAV17.1)| use numeric value in ids as generic value for a text in the CLAVIS view | Generic | 1||
-| [NAV18](NAV18)| Text Record View | Generic | 1||
+| [NAV18](NAV18)| Work/Narrative Record View | Generic | 1||
 | [NAV19](NAV19)| Institution Browsing | Generic | 1||
 | [NAV20](NAV20)| Institution List View | Generic | 1||
 | [NAV21](NAV21)| Institution Record View | Generic | 1||
-| [NAV22](NAV22)| Browse Catalogue by Title | Generic | 1||
-| [NAV23](NAV23)| Browse Catalogue by Author | Generic | 1||
-| [NAV24](NAV24)| Browse Catalogue by Toponym | Generic | 1||
-| [NAV25](NAV25)| Browse Catalogue by Date | Generic | 1||
-| [NAV26](NAV26)| Browse Catalogue by object characteristics | Generic | 1||
-| [NAV27](NAV27)| Visualize graph or related entities | Generic | 1||
-| [NAV28](NAV28)| Show related resources from other projects | Generic | 1||
-| [NAV29](NAV29)| View Full Bibliography | Generic | 1||
+| [NAV22](NAV22)| Browse Catalogue by Title | Generic | 2||
+| [NAV23](NAV23)| Browse Catalogue by Author | Generic | 2||
+| [NAV24](NAV24)| Browse Catalogue by Toponym | Generic | 2||
+| [NAV25](NAV25)| Browse Catalogue by Date | Generic | 2||
+| [NAV26](NAV26)| Browse Catalogue by object characteristics | Generic | 3||
+| [NAV27](NAV27)| Visualize graph or related entities | Generic | 3||
+| [NAV28](NAV28)| Show related resources from other projects | Generic | 4||
+| [NAV29](NAV29)| View Full Bibliography | Generic | 3||
 | [NAV30](NAV30)| Results list view | General | 1||
 
 
@@ -121,8 +121,8 @@
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [GUI1](GUI1)| CSS definition | Generic | 1||
-| [GUI2](GUI2)| Interaction | Generic | 1||
-| [GUI3](GUI3)| index | Generic | 1||
+| [GUI2](GUI2)| Interaction | Generic | 3||
+| [GUI3](GUI3)| Index | Generic | 1||
 | [GUI4](GUI4)| Navigation | Generic | 1||
 | [GUI5](GUI5)| Data Entry | Team | 1||
 | [GUI6](GUI6)| Project specific Map Layers | Generic | 5||
@@ -131,7 +131,7 @@
 | [GUI9](GUI9)| General Timeline | Generic | 1||
 | [GUI10](GUI10)| Images Viewer | Generic | 1||
 | [GUI11](GUI11)| Map Viewer | Generic | 1||
-| [GUI12](GUI12)| Add Ludulfus for use in exist-db css | Team | 3||
+| [GUI12](GUI12)| Add Ludulfus and TITUS for use in exist-db css | Team | 3||
 | [GUI13](GUI13)| Use numeric values only for Display of ids and urls | Team | 3||
 | [GUI14](GUI14)| Manuscript Viewer | Generic | 1||
 | [GUI15](GUI15)| Collation Viewer | Generic | 1||
@@ -154,14 +154,14 @@
 | [DAT13](DAT13)| Expose GODOT dates and periods annotations | Team | 1||
 | [DAT14](DAT14)| Expose PROV text reuse annotations | Team | 1||
 | [DAT15](DAT15)| Include data in print publications | Team | 1||
-| [DAT16](DAT16)| Canonical DTS-URN citation scheme for texts | Team | 1||
+| [DAT16](DAT16)| Canonical DTS-URN citation scheme for texts | Team | 1|PROGRESS|
 | [DAT17](DAT17)| Align transcriptions from different manuscripts of a work | Team | 1||
 | [DAT18](DAT18)| Expose Images in IIIF | Team | 1||
-| [DAT19](DAT19)| Export Mycore data to TEI | Team | 1|PROGRESS|
+| [DAT19](DAT19)| Export Mycore data to TEI | Team | 1|DONE|
 | [DAT20](DAT20)| Export Mycore geo data to geoJSON | Team | 1|PROGRESS|
 | [DAT21](DAT21)| Export geo data to geoJSON Pleiades Schema | Team | 1|PROGRESS|
-| [DAT22](DAT22)| Abbreviations from EAE | Team | 1||
-| [DAT23](DAT23)| Typologies abbreviations from EAE | Team | 1||
+| [DAT22](DAT22)| Abbreviations from EAE | Team | 1|DONE|
+| [DAT23](DAT23)| Typologies abbreviations from EAE | Team | 1|DONE|
 | [DAT24](DAT24)| Classical Text Editor TEI export | Team | 1||
 | [DAT25](DAT25)| Import Taxonomies from myCore | Team | 1|DONE|
 
