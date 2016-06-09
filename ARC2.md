@@ -21,6 +21,10 @@ on the easy and clear model of syriaca.org
 * www.betmes.de/persons  
 * www.betmes.de/places (gazetteer)
 * www.betmes.de/ms/BVat1
+* www.betmes.de/ms/BVat1#ms_i3 (points to a content item)
+* www.betmes.de/ms/BVat1#h1 (points to a specific hand)
+* www.betmes.de/ms/BVat1#q1 (points to a quire)
+* www.betmes.de/work/1234
 * www.betmes.de/work/1234
 * www.betmes.de/place/1234
 * www.betmes.de/person/1234
