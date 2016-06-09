@@ -12,6 +12,6 @@ django framework
 leaflet mapview from geojson
 tei and json exports
 
-Syriaca has a TEI schema for the gazeteer 
+Syriaca has a TEI schema for the gazetteer which is culture and language agnostic 
 
 [back to requirement](ARC3)
