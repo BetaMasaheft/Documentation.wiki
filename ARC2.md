@@ -31,6 +31,7 @@ also the following should be possible views
 * www.betmes.de/date/1567
 * www.betmes.de/catalogue/BL (a place type institution name)
 * www.betmes.de/saint/1234 (a persons id)
+* www.betmes.de/bibliography (will present a print out from the Zotero API)
 
 hypothetically ids could be
 
