@@ -85,7 +85,10 @@ Each relationship should be listed separately in a `relation`.
 
     <listBibl type="relations">
       <bibl></bibl>
-      <relation name="syriaca:share-a-title" mutual="#LIT1001Homili #LIT1002title"/>
+      <relation name="syriaca:share-a-title" mutual="#LIT1001Homili #LIT1002title">
+            <desc>It is always a nice idea to provide a description of this relations with a sentence or two.         
+            </desc>
+      </relation>
     </listBibl>
 
 ***
