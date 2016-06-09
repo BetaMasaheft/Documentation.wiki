@@ -419,7 +419,9 @@ Within a `msItem` such relations and a description of them should be given withi
 ````
 <listBibl type="relations">
     <bibl></bibl>
-    <relation name="saws:isRelatedTo" active="#ESam002" passive="#ESam003"/>
+    <relation name="saws:isRelatedTo" active="#ESam002" passive="#ESam003">
+         <desc>It is always a nice idea to provide a description of this relations with a sentence or two.</desc>
+    <relation>
 </listBibl>
 ````
 ##### Colophon
