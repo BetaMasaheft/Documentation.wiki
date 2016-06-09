@@ -140,23 +140,23 @@
 
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [DAT1](DAT1)| Bibliography | Team | 1|PROGRESS|
-| [DAT2](DAT2)| Authority lists in TEI | Team | 1|PROGRESS|
-| [DAT3](DAT3)| Collections Architecture | Team | 1||
-| [DAT4](DAT4)| Exports of files in XML, JSON | Team | 1||
-| [DAT5](DAT5)| Avoid record duplication with duplicate suggestion tools | Team | 5||
-| [DAT6](DAT6)| Anchor images to parts of transcription | Team | 1||
-| [DAT7](DAT7)| Anchor images to page numbers | Team | 1||
-| [DAT8](DAT8)| Import data from other catalogues | Team | 1||
-| [DAT9](DAT9)| Extract data from digitized printed catalogues | Team | 1||
-| [DAT11](DAT11)| Expose Pelagios places annotations | Team | 1||
-| [DAT12](DAT12)| Expose SNAP:DRNG places annotations | Team | 1||
-| [DAT13](DAT13)| Expose GODOT dates and periods annotations | Team | 1||
-| [DAT14](DAT14)| Expose PROV text reuse annotations | Team | 1||
-| [DAT15](DAT15)| Include data in print publications | Team | 1||
-| [DAT16](DAT16)| Canonical DTS-URN citation scheme for texts | Team | 1|PROGRESS|
-| [DAT17](DAT17)| Align transcriptions from different manuscripts of a work | Team | 1||
-| [DAT18](DAT18)| Expose Images in IIIF | Team | 1||
+| [DAT1](DAT1)| Bibliography | Team | 1|DONE|
+| [DAT2](DAT2)| Authority lists in TEI | Team | 1|DONE|
+| [DAT3](DAT3)| Collections Architecture | Team | 2||
+| [DAT4](DAT4)| Exports of files in XML, JSON | Team | 3||
+| [DAT5](DAT5)| Avoid record duplication with duplicate suggestion tools | Team | 4||
+| [DAT6](DAT6)| Anchor images to parts of transcription | Team | 5||
+| [DAT7](DAT7)| Anchor images to page numbers | Team | 5||
+| [DAT8](DAT8)| Import data from other catalogues | Team | 5|PROGRESS|
+| [DAT9](DAT9)| Extract data from digitized printed catalogues | Team | 1|PROGRESS|
+| [DAT11](DAT11)| Expose Pelagios places annotations | Team | 5|PROGRESS|
+| [DAT12](DAT12)| Expose SNAP:DRNG places annotations | Team | 5||
+| [DAT13](DAT13)| Expose GODOT dates and periods annotations | Team | 5||
+| [DAT14](DAT14)| Expose PROV text reuse annotations | Team | 5||
+| [DAT15](DAT15)| Include data in print publications | Team | 5||
+| [DAT16](DAT16)| Canonical DTS-URN citation scheme for texts | Team | 3|PROGRESS|
+| [DAT17](DAT17)| Align transcriptions from different manuscripts of a work | Team | 5||
+| [DAT18](DAT18)| Expose Images in IIIF | Team | 2||
 | [DAT19](DAT19)| Export Mycore data to TEI | Team | 1|DONE|
 | [DAT20](DAT20)| Export Mycore geo data to geoJSON | Team | 1|PROGRESS|
 | [DAT21](DAT21)| Export geo data to geoJSON Pleiades Schema | Team | 1|PROGRESS|
