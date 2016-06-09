@@ -14,20 +14,28 @@ In the XML files
 
 ### URIs
 ??
-* gazeteer.ScA.de 
-* canon.ScA.de 
-* manuscripts.ScA.de 
-* prosopography.ScA.de 
-* bibliography.ScA.de
+* www.betmes.de/index
+* www.betmes.de/mss (catalogue)
+* www.betmes.de/works (clavis)
+* www.betmes.de/persons  
+* www.betmes.de/places (gazetteer)
+* www.betmes.de/ms/BVat1
+* www.betmes.de/work/1234
+* www.betmes.de/place/1234
+* www.betmes.de/person/1234
+* www.betmes.de/auth/AcquisitionNote
+
+also the following should be possible views
+* www.betmes.de/catalogue/BL
+* www.betmes.de/date/1567
+* www.betmes.de/catalogue/BL (a place type institution name)
+* www.betmes.de/saint/1234 (a persons id)
 
 hypothetically ids could be
 
-* gazeteer.ScA.de/place/1 
-* canon.ScA.de/work/1 
-* canon.ScA.de/LIT1001Homili 
-* canon.ScA.de/1 namespaced cScA:0001 or something similar 
-* prosopography.ScA.de/PRS1002Aaron
+IDS as LIT1001Homili should be reduced to their numeric value for the url
 
+appending /tei will return the full source code
 
 ## Implementation
 view calls and url organization file
