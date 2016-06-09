@@ -26,7 +26,10 @@ It can be expanded with much more information, following TEI guidelines for [`pe
 
          <listRelation>
                <relation name="fatherOf" active="#PRS1009Abakaraz" passive=“ #PRS1000Abakaraz #PRS1020Abakaraz"/>
-               <relation name="husbandOf" active="#PRS1009Abakaraz" passive=“#PRS1030Abakaraz"/>
+               <relation name="husbandOf" active="#PRS1009Abakaraz" passive=“#PRS1030Abakaraz">
+                    <desc>It is always a nice idea to provide a description of this relations with a sentence or two.         
+                   </desc>
+            </relation>
 </listRelation>
 
          </listPerson>
