@@ -502,6 +502,8 @@ Measurements in `dimensions` should always be given in millimiters.
        <item xml:id="q1">
            <dim unit="leaf">10</dim>
            <locus from="1r" to="10v"/>
+3, stub after 6
+6, stub after 3
        </item>
        <item xml:id="q2">
            <dim unit="leaf">10</dim>
@@ -513,7 +515,13 @@ Measurements in `dimensions` should always be given in millimiters.
 Give a `@xml:id` to each item in the list to be able to refer to this unit, 
 using “q” and a consecutive number. You can also nest lists, following the same id pattern used for [`msPart`](guidelines#identifiers) for example.
 
-different numerations of quires are encoded as follows
+To notate singletons and stubs, please use the following pattern as in Ethio-Spare
+
+    6, stub after 3
+
+where the number before the comma is the folio number of the singleton. During preview, this will be analyzed to produce diagrams of each quire and formula notations.
+
+Different numerations of quires are encoded as follows
 ````
 <item xml:id="q26" n="25"> <num value="20">፳</num> <dim unit="leaf">8</dim> <locus from="195r" to="202v"/> </item>
 ````
