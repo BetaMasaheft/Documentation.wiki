@@ -417,6 +417,7 @@ Relations can be listed as well for manuscript in a specific `listBibl[@type='re
 Within a `msItem` such relations and a description of them should be given within the element `filiation`
 
 ````
+<filiation> This text describes in general the relations to other surviving manuscripts
 <listBibl type="relations">
     <bibl></bibl>
     <relation name="saws:isRelatedTo" active="#ESam002" passive="#ESam003">
