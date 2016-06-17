@@ -310,11 +310,7 @@ The contents of each manuscript part should be given into the smallest possible 
      <textLang mainLang="gez">Ge'ez</textLang>
      <locus from="1ra" to="182vb">1ra-182vb</locus>
      <title type="Complete">I. Sinodos</title>
-     <rubric>
-       Numbers and incipit of canons;
-       incipit of prayers; incipit of texts; elements of the punctuation
-       signs.
-     </rubric>
+     <rubric>...</rubric>
      <incipit>
         <locus from="1ra" n="1"/>
      በስመ፡ አብ፡ ወልድ፡ ወመልድ[sic]፡ ወመንፈስ፡ ቅዱስ፡ አሐዱ፡ አምላክ። ንቅድም፡ በረድኤተ፡ እግዚአብሔር፡ በሠናይ፡ ኅብረት፡ ወበጽሕፈተ፡ ሲኖዶስ፡ ዘአብው፡ ሐዋርያት፡ ቅዱሳን፡ ዘሠርዑ፡ ለአርትዖ፡ ቤተ፡ ክርስዲያን፡ ቅድስት። አሕብሮተ፡ ሲኖዶስ፡ ዘአበው፡ ሐዋርያት፡ ኅሩያን።
@@ -677,6 +673,12 @@ Inside `handNote` you can also list abbreviations
   <decoNote type="frame" xml:id=“d2”>
        <locus target="#41r"/>
        <desc>wide, coloured (red and black), horizontal ornamental band over col. a-b, at the incipit of text I.-3), with three lateral pendants reaching l.6 whose the central one decorated with a cross; the horizontal band extends to the top of the page(interlaces, crosses).</desc>
+  </decoNote>
+<decoNote type="rubrication" xml:id=“d2”>
+       <locus target="#41r"/>
+       <desc>Numbers and incipit of canons;
+       incipit of prayers; incipit of texts; elements of the punctuation
+       signs.</desc>
   </decoNote>
 ```
 
