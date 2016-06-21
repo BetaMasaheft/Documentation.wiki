@@ -10,6 +10,13 @@ for distinct msParts it would be better to structure the description in Codicolo
 
 ## Implementation
 
+
+USING XSLT in EXIST
+
+test reuse of preview did not work
+
+fall backs of filelook up do not work. probably due to externalization of process (see p. 240 of exist manual). needs rewriting in XQuery
+
 ## Prerequisites
 
 
