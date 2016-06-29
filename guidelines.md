@@ -326,6 +326,7 @@ The contents of each manuscript part should be given into the smallest possible 
 </msItem>
 
 ```
+If the text of an incipit, explicit, or addition which is quoted in the catalogue record contains text in verse, do use `lb` with a progressive number in @n for each line.
 
 ###### Title
 `title` will point to a univocally identified work, for `msItem`s which correspond to an identifiable work or can be identified as a work. The id of the work in the authority list file will be given in a `@ref`
