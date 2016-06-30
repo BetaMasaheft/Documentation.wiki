@@ -17,21 +17,21 @@ You will thus want to be always up to date. Here is how to:
 
 * After you created and verified your account, you will need to be added to the group. email Pietro to get this done. 
 * Install [Github desktop](https://desktop.github.com/). 
-* prepare in your computer in a location of your choice a folder called `BetMes`
+* prepare in your computer in a location of your choice a folder called `BetMas`
 * open Gihub desktop 
 * login 
 * click the plus on the top left corner.
 * select the group SchAth
 * select the schema repository
 * click CLONE below
-* select the folder BetMes and say ok.
-* this will create a folder called schema into your BetMes folder which is identical to that in Git and can be synced with it if you are online.
+* select the folder BetMas and say ok.
+* this will create a folder called schema into your BetMas folder which is identical to that in Git and can be synced with it if you are online.
 * repeat the same operation for the repositories Manuscript, Persons, Places, Institutions and Works.
 
 The Schema repository contains model files, templates and most importantly the schema. These templates will be for you to use daily. You will only need to copy the file to your system from the folder. Please, leave those files there.
 
 Let's say you have a new manuscript file to add to the Manuscript folder, where these are kept. 
-* Simply put it in the manuscript folder which you have in BetMes.
+* Simply put it in the manuscript folder which you have in BetMas.
 * open Gihub Desktop and select Manuscript
 * click the CHANGE tab and you will see that it has recorded the fact that you have added such file to the folder (or modified it)
 * below the list of changes there is a Commit field enter a name such as "new manuscript ready for review" and a description about what you have done e.g. "entered catalogue entry 1234 from Catalogue X" 
@@ -56,10 +56,10 @@ oXygen is a text editor which is very smart with XML. But is just a text editor!
 Very often you will only use a few of the options provided. Some things you might find useful to know:
 
 You can create a project and add to it your folders, so you can open files from oXygen directly.
-    * click on PROJECT, then on NEW project. call the file BetMes and save it into your BetMes folder, where you cloned the repositories from GIT.
+    * click on PROJECT, then on NEW project. call the file BetMas and save it into your BetMas folder, where you cloned the repositories from GIT.
     * once created the project will open in oXygen in a side bar on the left.
     * click with the secondary button on the icon of the project and select "add Folder"
-    * select the folders in the BetMes folder and add them all.
+    * select the folders in the BetMas folder and add them all.
     * They will appear under the Project icon. try to open manuscripts and click on a file to open it.
 
 While editing your file you might start from one of the models.
