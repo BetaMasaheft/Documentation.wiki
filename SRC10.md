@@ -25,7 +25,7 @@ GeoJson serialization should follow the new Pleiades standard to produce data wh
 
 
 The geojson is produced in a transformation which assignes DUMMY COORDINATES to places who don't have coordinates. this is for the mere sake of testing...
-## Prerequisites
+## Notes
 
 
 [back to list](spec)
