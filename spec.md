@@ -75,7 +75,7 @@
 | [SRC7](SRC7)| Related Results | General | 3||
 | [SRC8](SRC8)| Switch Keyboard for string search | General | 1||
 | [SRC9](SRC9)| Export Results list | General | 1||
-| [SRC10](SRC10)| Search from Map | General | 1||
+| [SRC10](SRC10)| Search from Map | General | 1|Progress|
 | [SRC11](SRC11)| Save queries | General | 1||
 
 ### Browse (views)
