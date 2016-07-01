@@ -23,6 +23,8 @@ proper layers need to be added to the map and not those of the ancient world whi
 
 GeoJson serialization should follow the new Pleiades standard to produce data which can be interchanged with them and pelagiosified in a near future
 
+
+The geojson is produced in a transformation which assignes DUMMY COORDINATES to places who don't have coordinates. this is for the mere sake of testing...
 ## Prerequisites
 
 
