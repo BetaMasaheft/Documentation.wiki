@@ -906,3 +906,26 @@ for apices use `hi`
     
     12<hi rend='apices'>th</hi>
 
+## Text Transcription
+
+TEI records are for **Text** encoding. We record in Manuscripts records the Transcription of the text on the catalogued manuscript, when available, whilst the edited text or the theoretical structure of it should be recorded into the Work Entity. 
+Text is entered in the `body` of a TEI file. Each text part should be contained into a `div`. `div`s should always be well nested one into the other. These will always take a `@subtype='textpart'` and a `@subtype` with the desired value. There should always be also a @n identifying for example chapter 3 as well as a `@corresp` pointing to the appropriate `msPart` or `msItem` 
+
+````
+
+<div type="textpart" subtype="chapter" n="7" corresp="#ms_i3" xml:id="chapter7" xml:lang="gez">
+    <ab>
+      <locus target="#103"/>
+      <l n="1">በቀዳማዊ ፡ ዐመተ ፡ መንግሥቱ ፡ ለበልጣሰር ፡ ንጉሠ ፡ ከለዴዎን ፡ ሐለመ ፡ ዳንኤል ፡ ሕልመ ፡ ወርእየ ፡
+        ርእሶ ፡ በውስተ ፡ ምስካቡ ፡ ወጸሐፈ ፡ ሕልሞ ። </l>
+      <l n="2">አነ ፡ ዳንኤል ፡ ሐለምኩ ፡ ወርእኩ ፡ አርባዕተ ፡ ነፋሳተ ፡
+        ነፍኁ ፡ ውስተ ፡ ባሕር ፡ ዐቢይ ፡ </l>
+      <l n="3">ወዐርጉ ፡ አራዊት ፡ አርባዕቱ ፡ ዐበይት ፡ እምባሕር ፡ ኅቡረ ፡ ወቀዳማዊ ፡ </l>
+      <l n="4">  ከመ ፡ አንበሳዊት ፡ ወባቲ ፡ ክንፈ ፡ ወክንፊሃኒ ፡ ከመዝ ፡ ንስር ፡ ወርኢኩዋ ፡ ውስከ ፡ ተመልኀ ፡ ክንፊሃ ፡
+        ወተንሥአት ፡ ወቆመት ፡ በእግረ ፡ ሰብእ ፡ ዲበ ፡ ምድር ፡ ወልበ ፡ ሰብእ ፡ ተውህበ ፡ ላቲ ።</l>
+    </ab>
+  </div>
+```` 
+
+`locus` can be used but will be printed as (Excerpt from... ). If the text contains biblical verses we will use `l` as in the example above. Also `lb` can be used to mark linebreaks. 
+Be carefull: `ab` should be only in the lowest level div nesting!
