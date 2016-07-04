@@ -13,13 +13,17 @@ You can also test view what you have encoded following the instruction for a [ba
 
 
 ***
-Table of contents
-* [TEI](#TEI)
-* [Bibliography](guidelinesPlace)
-* [References](guidelinesPerson)
-* [Additiones](guidelinesWork)
-* [Symbols](minimss)
-* [Text](#Transcription)
+
+##Table of contents
+
+* [TEI](#tei)
+* [References](#references)
+* [Bibliography](#bibliographic_references)
+* [Places and People](#named_entities_and_authority_lists)
+* [Manuscript Structure](#manuscript_structure)
+* [Text](#text_transcription)
+
+
 ***
 
 
