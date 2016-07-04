@@ -10,6 +10,19 @@ The [ODD](https://github.com/SChAth/schema/blob/master/tei-betamesaheft.xml) and
 
 You can also test view what you have encoded following the instruction for a [basic transformation to html](transform).
 
+
+
+***
+Table of contents
+* [TEI](#TEI)
+* [Bibliography](guidelinesPlace)
+* [References](guidelinesPerson)
+* [Additiones](guidelinesWork)
+* [Symbols](minimss)
+* [Text](#Transcription)
+***
+
+
 ## TEI
 The root element `TEI` should contain always an `@xml:id` and `@xml:lang` as well as a `@type` to quickly identify entities with one of the following values:
 * `mss` for manuscript
