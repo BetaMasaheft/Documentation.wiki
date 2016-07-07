@@ -33,6 +33,8 @@ fall backs of filelook up do not work. probably due to externalization of proces
 * + - to indicate a sign, pointing the place where the text should be added
 * _ - just as a sign – to imitate the sign made by the copyist
 * ? – when I am not sure how to interpret 
+* = ???
+* smaller line
 
 ## Prerequisites
 
