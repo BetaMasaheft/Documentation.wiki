@@ -21,7 +21,7 @@ fall backs of filelook up do not work. probably due to externalization of proces
 * Red color – to indicate red inks
 * /letter/-to indicate later correction
 * {Letter or just space} – to indicate that the  top layer of the parchment  was removed and the text was written again. This kind of correction is not visible from the photo, but clear on the parchment.
-* [ ] – to indicate, that the text is marked with marginal sign 
+* bla[bla ] bla – to indicate, that the text is marked with marginal sign 
 * Ludolfus 12 – first hand
 * Ludolfus 14 fat – second hand
 * Ludolfus 10 – fifth hand
