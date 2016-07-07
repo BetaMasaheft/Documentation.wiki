@@ -34,7 +34,6 @@ fall backs of filelook up do not work. probably due to externalization of proces
 * _ - just as a sign – to imitate the sign made by the copyist
 * ? – when I am not sure how to interpret 
 * = ???
-* smaller line
 
 ## Prerequisites
 
