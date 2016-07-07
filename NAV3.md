@@ -30,7 +30,7 @@ fall backs of filelook up do not work. probably due to externalization of proces
 * reddish color - fourth hand
 * pinkish color- sixth hand
 * greenish color- seventh hand
-* + - to indicate a sign, pointing the place where the text should be added `g`
+* + - to indicate a sign, pointing the place where the text should be added `<gap reason="illegible" unit="chars" quantity="1"/>`
 * _ - just as a sign – to imitate the sign made by the copyist `g`
 * ? – when I am not sure how to interpret  `unclear`
 * = ???
