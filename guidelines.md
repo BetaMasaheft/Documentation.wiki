@@ -946,3 +946,19 @@ Text is entered in the `body` of a TEI file. Each text part should be contained 
 
 `locus` can be used but will be printed as (Excerpt from... ). If the text contains biblical verses we will use `l` as in the example above. Also `lb` can be used to mark linebreaks. 
 Be carefull: `ab` should be only in the lowest level div nesting!
+
+### Text Transcription features
+
+You might have to encode excerpts or text. Please see BLorient719.xml for a full example. 
+
+| description   | tag | usage  | current preview |
+| ------------- | ------------- |------------- |------------- |
+| red inks| `hi[@rend='rubric']` |  | in red|
+|later correction |`add[@hand, @place]`||/text/|
+|text deleted removing material and rewritten|`subst/del[@rend'erasure'] and add[@place'overstrike']`|the  top layer of the parchment  was removed and the text was written again.|{text}|
+|marginal signs|``||[]|
+|a sign, pointing the place where the text should be added |`<gap reason="illegible" unit="chars" quantity="1"/>`||+|
+|underlined text|`hi[@rend="underline"]`||underlined|
+|unclear letters or words|`unclear`||word/letter?|
+|undeciphrable words||||
+
