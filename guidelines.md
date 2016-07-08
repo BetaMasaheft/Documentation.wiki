@@ -947,18 +947,40 @@ Text is entered in the `body` of a TEI file. Each text part should be contained 
 `locus` can be used but will be printed as (Excerpt from... ). If the text contains biblical verses we will use `l` as in the example above. Also `lb` can be used to mark linebreaks. 
 Be carefull: `ab` should be only in the lowest level div nesting!
 
-### Text Transcription features
+### Text Diplomatic Transcription features
 
+#### Text Structure
+Use an empty `pb` for each page break. this takes a @n which will have the folio number, e.g. `<pb n="41r"/>`
+If there are columns, use the element `cb` as in this example `<cb n="a"/>`
+
+
+#### Hand Shifts
+Where a new hand begins insert an element `handShift` with a `@new` pointing to the id of the hand in `handNote`
+     
+     <handShift new="#h2"/>
+ 
+
+#### Additions, notes, etc.
+For text related additions and marginal notes not reported under `additions`, use `add`:
+
+     <add place="top" hand="#h5">ገድለ፡ ላሊበላ፡ ዘቅዱስ፡ መድኃኔ፡ ዓለም፡</add>
+
+The `@place` has specific values, as the schema will tell you. Please read carefully when choosing.
+
+Always point to the `handDesc` `xml:id`s of each `handNote` in a @hand attribute if you know who added a specific text or letter.
+
+#### In text
 You might have to encode excerpts or text. Please see BLorient719.xml for a full example. 
 
 | description   | tag | usage  | current preview |
 | ------------- | ------------- |------------- |------------- |
-| red inks| `hi[@rend='rubric']` |  | in red|
+|red inks| `hi[@rend='rubric']` |  | text red|
 |later correction |`add[@hand, @place]`||/text/|
 |text deleted removing material and rewritten|`subst/del[@rend'erasure'] and add[@place'overstrike']`|the  top layer of the parchment  was removed and the text was written again.|{text}|
-|marginal signs|``||[]|
-|a sign, pointing the place where the text should be added |`<gap reason="illegible" unit="chars" quantity="1"/>`||+|
+|marginal signs|`emph`||[word]|
+|a sign, pointing to the place where the text should be added |`<gap reason="illegible" unit="chars" quantity="1"/>`| you can vary unit and quantity. for characters, you will get a plus sign for each missing character|+|
 |underlined text|`hi[@rend="underline"]`||underlined|
 |unclear letters or words|`unclear`||word/letter?|
-|undeciphrable words||||
+|undeciphrable words|`orig`||text grey|
 
+TEI is made for this and there are a number of other things which can be much better and more precisely encoded.
