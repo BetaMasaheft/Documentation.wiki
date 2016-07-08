@@ -949,6 +949,8 @@ Be carefull: `ab` should be only in the lowest level div nesting!
 
 ### Text Diplomatic Transcription features
 
+PLEASE, NOTE THAT THIS ELEMENTS CAN BE USED EVERYWHERE YOU HAVE TEXT, FOR EXAMPLE IN ADDITIONS, IN INCIPIT AND EXPLICIT.
+
 #### Text Structure
 Use an empty `pb` for each page break. this takes a @n which will have the folio number, e.g. `<pb n="41r"/>`
 If there are columns, use the element `cb` as in this example `<cb n="a"/>`
