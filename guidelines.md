@@ -500,7 +500,7 @@ Into `supportDesc` a series of information about the material support are given.
 </support>
 
 ```
-In `material/@key` enter the a value from the [Writing Material taxonomy](https://github.com/SChAth/Authority-Files/blob/master/WritingMaterial.xml). oXygen should prompt the values from the schema.
+In `material/@key` enter the a value from the Writing Material taxonomy proposed from the schema. oXygen should prompt the values from the schema.
 
 
 `extent` contains information about the global dimensions of the object
@@ -572,7 +572,7 @@ You can also add a `condition` element containing a full markedup description of
 
     <condition key=“deficient”/> 
 
-value of `@key` is the corresponding id from the [state of preservation taxonomy](https://github.com/SChAth/Authority-Files/blob/master/StatePreservation.xml)
+value of `@key` is the corresponding id from the state of preservation taxonomy proposed from the schema.
 
 ###### Layout Description
 `layoutDesc` contains the description of how the text is laid out on the page.
@@ -673,7 +673,7 @@ Into `handDesc` you can have as many `handNote` as you wish.
 
 ```
 Give an `@xml:id` to each handNote to able to refer to it in other parts of the record. You can also use `@corresp` to point to `msPart`s or `msItem`s in which this hand is used.
-`@script` should take one of the values in the [Writing Systems Taxonomy](https://github.com/SChAth/Authority-Files/blob/master/WritingSystem.xml)
+`@script` should take one of the values in the Writing Systems Taxonomy proposed from the schema.
 You can always also add a `locus` within `handNote` to determine where the hand is used. This can overlap with the corresponding parts without any problem.
 
 Inside `handNote` you can also list abbreviations
@@ -789,7 +789,7 @@ If the type of document is known then there should be a narrative entity to whic
 oXygen should prompt the values from the schema.
 
 You can always further specify this information within one of the `decoNote` elements within `binding`.
-For `decoNote[@type=‘bindingMaterial’]` use `material` with a key equal to one of the values of the [corresponding taxonomy](https://github.com/SChAth/Authority-Files/blob/master/BindingMaterial.xml). oXygen should prompt the values from the schema.
+For `decoNote[@type=‘bindingMaterial’]` use `material` with a key equal to one of the values of the corresponding taxonomy from the schema. oXygen should prompt the values from the schema.
 
 #### History
 
