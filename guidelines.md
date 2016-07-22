@@ -156,7 +156,7 @@ Please DO NOT use unknow as a value for any of this attributes. Simply do not en
 
      <locus from="20r"/>
 
-NOT <locus from="20r" to="unknown"/>
+NOT `<locus from="20r" to="unknown"/>`
 
 ***
 
