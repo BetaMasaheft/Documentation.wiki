@@ -151,6 +151,13 @@ To check that this is unique, after saving the record in Zotero, click on the ta
 When a line number is given, use also `@n`. A list of individual references at page level (without line indication) can be given in a single `layout` with a `@target`
 
     <locus target="#28v #33r #49r #50v #55v #82r #82v #83r #83v #84v #85r”/>
+
+Please DO NOT use unknow as a value for any of this attributes. Simply do not enter the attribute if its value is not known. 
+
+     <locus from="20r"/>
+
+NOT <locus from="20r" to="unknown"/>
+
 ***
 
 ## Named Entities and authority lists
