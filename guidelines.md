@@ -991,5 +991,6 @@ You might have to encode excerpts or text. Please see BLorient719.xml for a full
 |underlined text|`hi[@rend="underline"]`||underlined|
 |unclear letters or words|`unclear`||word/letter?|
 |undeciphrable words|`orig`||text grey|
+|Words or lines skipped in transcription|`gap`||.....|
 
 TEI is made for this and there are a number of other things which can be much better and more precisely encoded.
