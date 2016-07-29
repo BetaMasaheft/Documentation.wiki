@@ -11,10 +11,10 @@ It can be expanded with much more information, following TEI guidelines for [`pe
             <person sex="1">
                <persName xml:lang="gez" xml:id="n1">አበከራዙን</persName>
                <persName xml:lang="gez" type="normalized" corresp="#n1">Abäkäräzun</persName>
-               <persName type="alt">Abäkǝräzun</persName>
+               <persName type="alt"><roleName type="title">abba</roleName> Abäkǝräzun</persName>
                <nationality>Christian Ethiopia</nationality>
                <faith>EOTC</faith>
-               <roleName type="title">abba</roleName>
+               
                <occupation type="ecclesiastic">monk</occupation>
                <birth></birth>
                <death>1471</death>
