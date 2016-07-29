@@ -18,7 +18,7 @@
 
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [APP1](APP1)| Login | Team | 1||
+| [APP1](APP1)| Login | Team | 1|PROGRESS|
 | [APP2](APP2)| Create and save Data | Team | 1||
 | [APP3](APP3)| Update and save existing Data | Team | 1||
 | [APP4](APP4)| Lookup ids and Authority files of items in edit mode | Team | 3||
@@ -47,7 +47,7 @@
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [SER1](SER1)| Analyze and find best server for production | Team | 1|DONE|
-| [SER2](SER2)| Setup server for production | Team | 2||
+| [SER2](SER2)| Setup server for production | Team | 2|DONE|
 | [SER3](SER3)| Make server IIIF ready (LORIS) | Team | 3||
 
 ## Architecture
@@ -72,7 +72,7 @@
 | [SRC4](SRC4)| Advanced Search | General | 1|Progress|
 | [SRC5](SRC5)| Filter searches | General | 2||
 | [SRC6](SRC6)| Facets in results lists | General | 5||
-| [SRC7](SRC7)| Related Results | General | 3||
+| [SRC7](SRC7)| Related Results | General | 3|PROGRESS|
 | [SRC8](SRC8)| Switch Keyboard for string search | General | 1||
 | [SRC9](SRC9)| Export Results list | General | 1||
 | [SRC10](SRC10)| Search from Map | General | 1|Progress|
@@ -81,7 +81,7 @@
 ### Browse (views)
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [NAV1](NAV1)| Catalogue Browsing | Generic | 1||
+| [NAV1](NAV1)| Catalogue Browsing | Generic | 1|PROGRESS|
 | [NAV2](NAV2)| Catalogue List View | Generic | 1|Progress|
 | [NAV3](NAV3)| Catalogue Record View | Generic | 1|Progress|
 | [NAV4](NAV4)| Places Browsing | Generic | 1|Progress|
@@ -110,9 +110,10 @@
 | [NAV24](NAV24)| Browse Catalogue by Toponym | Generic | 2||
 | [NAV25](NAV25)| Browse Catalogue by Date | Generic | 2||
 | [NAV26](NAV26)| Browse Catalogue by object characteristics | Generic | 3||
-| [NAV27](NAV27)| Visualize graph or related entities | Generic | 3||
+| [NAV27](NAV27)| Visualize graph or related entities | Generic | 3|PROGRESS|
+| [NAV27](NAV27)| Visualize graph and related entities in item | Generic | 3|DONE|
 | [NAV28](NAV28)| Show related resources from other projects | Generic | 4||
-| [NAV29](NAV29)| View Full Bibliography | Generic | 3||
+| [NAV29](NAV29)| View Full Bibliography | Generic | 3|PROGRESS|
 | [NAV30](NAV30)| Results list view | General | 1|Progress|
 
 
@@ -120,7 +121,7 @@
 
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [GUI1](GUI1)| CSS definition | Generic | 1||
+| [GUI1](GUI1)| CSS definition | Generic | 1|PROGRESS|
 | [GUI2](GUI2)| Interaction | Generic | 3||
 | [GUI3](GUI3)| Index | Generic | 1||
 | [GUI4](GUI4)| Navigation | Generic | 1||
@@ -132,8 +133,8 @@
 | [GUI10](GUI10)| Images Viewer | Generic | 1||
 | [GUI11](GUI11)| Map Viewer | Generic | 1||
 | [GUI12](GUI12)| Add Ludulfus and TITUS for use in exist-db css | Team | 3||
-| [GUI13](GUI13)| Use numeric values only for Display of ids and urls | Team | 3||
-| [GUI14](GUI14)| Manuscript Viewer | Generic | 1||
+| [GUI13](GUI13)| Use numeric values only for Display of ids and urls | Team | 3|DONE|
+| [GUI14](GUI14)| Manuscript Viewer | Generic | 1|PROGRESS|
 | [GUI15](GUI15)| Collation Viewer | Generic | 1||
 
 ## Data Management 
@@ -142,8 +143,8 @@
 | ------------- | ------------- |------------- |------------- |------------- |
 | [DAT1](DAT1)| Bibliography | Team | 1|DONE|
 | [DAT2](DAT2)| Authority lists in TEI | Team | 1|DONE|
-| [DAT3](DAT3)| Collections Architecture | Team | 2||
-| [DAT4](DAT4)| Exports of files in XML, JSON | Team | 3||
+| [DAT3](DAT3)| Collections Architecture | Team | 2|PROGRESS|
+| [DAT4](DAT4)| Exports of files in XML, JSON | Team | 3|PROGRESS|
 | [DAT5](DAT5)| Avoid record duplication with duplicate suggestion tools | Team | 4||
 | [DAT6](DAT6)| Anchor images to parts of transcription | Team | 5||
 | [DAT7](DAT7)| Anchor images to page numbers | Team | 5||
@@ -164,4 +165,3 @@
 | [DAT23](DAT23)| Typologies abbreviations from EAE | Team | 1|DONE|
 | [DAT24](DAT24)| Classical Text Editor TEI export | Team | 1||
 | [DAT25](DAT25)| Import Taxonomies from myCore | Team | 1|DONE|
-
