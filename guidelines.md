@@ -135,7 +135,7 @@ Please, do not use `@from` and `@to` in `citedRange` as this is unnecessary.
 
 Please note that lists of references about a manuscript should be kept with the manuscript and bibliography about a text should be kept with the text, etc. No typed bibliography is entered in the record, only pointers to a common bibliographic database.
 
-The target should be a uniquely assigned tag in the [Zotero Group Bibliography EthioStudies](https://www.zotero.org/groups/ethiostudies/items). If the item you want to cite does not yet have a unique tag, please assign one with this format
+The target should be a uniquely assigned tag in the [Zotero Group Bibliography EthioStudies](https://www.zotero.org/groups/ethiostudies/items). If the item you want to cite does not yet have a unique tag, please assign one with this format and using only latin alphabet letters
      
      bm:AuthorYYYYkeyword
 
