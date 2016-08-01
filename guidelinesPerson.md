@@ -20,7 +20,7 @@ It can be expanded with much more information, following TEI guidelines for [`pe
                <death>1471</death>
                <floruit>1390-1471</floruit>
                <residence>
-                  <placeName corresp="LOC2331DabraQ">Däbrä Qäʿat</placeName>
+                  <placeName ref="LOC2331DabraQ">Däbrä Qäʿat</placeName>
                </residence>
             </person>
 

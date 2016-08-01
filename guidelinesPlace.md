@@ -43,8 +43,8 @@ Please, note the `@subtype=‘institution’`.
                <placeName corresp="#n1" xml:lang="gez" type="normalized">ʿĀddaqāḥarsi Ṗarāqliṭos</placeName>
                <placeName type="alt"  xml:id="n2">ዓደቃሐርሲ፡ መካነ፡ ህይወት፡ ጰራቅሊጦስ፡</placeName>
                <placeName type="alt" corresp="#n2">ʿAddaqāḥarsi Makāna Həywat Ṗarāqliṭos</placeName>
-               <country corresp="LOC3010Ethiop"/>
-               <region corresp="LOC5932Tegray"/>
+               <country ref="LOC3010Ethiop"/>
+               <region ref="LOC5932Tegray"/>
                <location>
                   <geo>14.308833 39.378683</geo>
                   <height unit="m">2437.0</height>
@@ -56,9 +56,9 @@ Please, note the `@subtype=‘institution’`.
                      </ab>
                   <ab type="tabot">
                      <measure quantity="8"/>
-                     Tabots of <persName corresp="PRS5684JesusCh" type="tabot">Jesus</persName>, <persName corresp="PRS10775Trinity">Trinity</persName>, <persName corresp="PRS6819Mary">Mary</persName>, unidentified marble, 
-                     <persName corresp="PRS4377Gabriel">Gabriel</persName>, <persName corresp="PRS10776Kidan">Kidāna Mǝḥrat</persName>, <persName corresp="PRS7049Michael">Michael</persName>, 
-                     <persName corresp="PRS10774Paraq">Ṗarāqliṭos</persName>. The tabot of the local <persName corresp="PRS10773SadeqP">Ṣādǝqān</persName> (Righteous Ones) was not mentioned, probably by mistake.</ab>
+                     Tabots of <persName ref="PRS5684JesusCh" type="tabot">Jesus</persName>, <persName ref="PRS10775Trinity">Trinity</persName>, <persName ref="PRS6819Mary">Mary</persName>, unidentified marble, 
+                     <persName ref="PRS4377Gabriel">Gabriel</persName>, <persName ref="PRS10776Kidan">Kidāna Mǝḥrat</persName>, <persName ref="PRS7049Michael">Michael</persName>, 
+                     <persName ref="PRS10774Paraq">Ṗarāqliṭos</persName>. The tabot of the local <persName ref="PRS10773SadeqP">Ṣādǝqān</persName> (Righteous Ones) was not mentioned, probably by mistake.</ab>
                   <ab type="description">52 Mss. photographed: <ref target="ESap001">AP-001</ref> "Missal"; <ref target="ESap002">AP-002</ref> "Hymnary"; <ref target="ESap003">AP-003</ref> "Four Gospels"; ...</ab>
                </note>
                <listBibl>
@@ -73,10 +73,10 @@ Please, note the `@subtype=‘institution’`.
 If you want to give other administrative location information, use `settlement`. One settlement for each set of information, but only one if there is only one set. Please do not remove text if it is there, simply mark it up as in the following example. If you are adding info and you want to do it more quickly you can also enter only empty `placeName`s withe corresp and type. 
 
 ````
-<country corresp="LOC3010Ethiop"/>
-<region corresp="LOC5932Tegray"/>
-<settlement when="2009-11-16">wäräda <placeName corresp="LOC1564ASbiW" type="waradā">ʾAṣbi Wänbärta</placeName>, 
-                  qušät <placeName corresp="LOC6526Asir" type="qušat">ʾAsir Mätira</placeName> </settlement>
+<country ref="LOC3010Ethiop"/>
+<region ref="LOC5932Tegray"/>
+<settlement when="2009-11-16">wäräda <placeName ref="LOC1564ASbiW" type="waradā">ʾAṣbi Wänbärta</placeName>, 
+                  qušät <placeName ref="LOC6526Asir" type="qušat">ʾAsir Mätira</placeName> </settlement>
 
 
 ````
@@ -85,9 +85,9 @@ For tabots please use an `ab[@type='tabot’]` including the number of the tabot
 ````
 <ab type="tabot">
    <measure quantity="4"/>
-   Tabots of <persName corresp="PRS3249Cyriacus" type="tabot">Qirqos</persName>, <persName 
-   corresp="PRS9684Uriel" type="tabot">Urael</persName>, <persName corresp="PRS6819Mary" type="tabot">Mary</persName>, <persName         
-   corresp="PRS10777Madhane" type="tabot">Madḫane ʿĀlam</persName>
+   Tabots of <persName ref="PRS3249Cyriacus" type="tabot">Qirqos</persName>, <persName 
+   ref="PRS9684Uriel" type="tabot">Urael</persName>, <persName ref="PRS6819Mary" type="tabot">Mary</persName>, <persName         
+   ref="PRS10777Madhane" type="tabot">Madḫane ʿĀlam</persName>
 </ab>
 ````
 
