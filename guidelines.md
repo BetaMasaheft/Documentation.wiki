@@ -1031,7 +1031,7 @@ for apices use `hi`
     
     12<hi rend='apices'>th</hi>
 
-the same for k<sup>w<sup>, gˆw, ḫˆwˆ and qˆwˆ 
+the same for k<sup>w</sup>, gˆw, ḫˆwˆ and qˆwˆ 
 
     k<hi rend='apices'>w</hi>
 
