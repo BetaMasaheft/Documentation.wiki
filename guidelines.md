@@ -1012,9 +1012,9 @@ ethiopic | transcription
 ደ|da
 ገ|ga
 ጠ|ṭa
-ጰ|a
+ጰ| p̣a
 ጸ|ṣa
-ፀ|a
+ፀ|ṣ́a
 ፈ|fa
 ፐ|pa
 
@@ -1031,7 +1031,6 @@ for apices use `hi`
     
     12<hi rend='apices'>th</hi>
 
-the same for k<sup>w</sup>, gˆw, ḫˆwˆ and qˆwˆ 
+the same for k<sup>w</sup>, g<sup>w</sup>, ḫ<sup>w</sup> and q<sup>w</sup> 
 
     k<hi rend='apices'>w</hi>
-
