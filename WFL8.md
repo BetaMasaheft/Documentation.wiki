@@ -13,7 +13,7 @@ SIL Ethiopic keyboard layouts | | | mac
 Qalam Arabia and DeuTrans_mac from corpus coranicum |can be installed as a keyboard layout, uses alt and shift to change layouts on four levels and has some precombined and combining characters, documented with layouts [here] (http://corpuscoranicum.de/pdf/QalamArabiya-3.5-Vorlagen.pdf)| both | tested on mac
 
 ______________
-## Fonts Support
+## Fonts for display
 The following informations have been provided by colleagues.
 
 Font | Characteristics
