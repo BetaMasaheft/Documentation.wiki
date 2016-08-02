@@ -17,7 +17,7 @@ The following informations have been provided by colleagues.
 
 Font | Characteristics
 ----|----
-Ludulfus | used for Encyclopaedia Aethiopica and other publications
+Ludulfus | used for Encyclopaedia Aethiopica and other publications, should be the font to begin from for shapes and design of ethiopic
 Ethiopic Unicode | widely used but commercially distributed
 Titus | has support almost for all languages, not sabaic, used by TRACES.
 Noto | has support for really many languages and unicode, but is a font family so each font is shipped separately 
