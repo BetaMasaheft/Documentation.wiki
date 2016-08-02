@@ -917,20 +917,6 @@ than in `locus` together with the other attributes add again the `@facs` contain
 
     <locus target="#30v" n="3" facs="f62"/>
 
-## symbols
-
-for Schwa - please always use ǝ (01DD, Latin Small Letter Turned E) and not ə (0259, Latin Small Letter Schwa)
-
-for Alif - please always use ʾ (02BE), not ˀ
-
-for Ayn – please always use ʿ (02BF), not ˁ
-
-for  č̣ - please combine out of č (010D) and ̣ (0323)
-
-for apices use `hi`
-    
-    12<hi rend='apices'>th</hi>
-
 ## Text Encoding
 
 TEI records are for **Text** encoding. We record in Manuscripts records the Transcription of the text on the catalogued manuscript, when available, whilst the edited text or the theoretical structure of it should be recorded into the Work Entity. 
@@ -1005,5 +991,47 @@ a |u |i |ā |e |ǝ |o
 
 ethiopic | transcription
 ---|---
-|ha
-|la
+ሀ|ha
+ለ|la
+ሐ|ḥa
+መ|ma
+ሠ|śa
+ረ|ra
+ሰ|sa
+ቀ|qa
+በ|ba
+ተ|ta
+ኀ|ḫa
+ነ|na
+አ|ʾa
+ከ|ka
+ወ|wa
+ዐ|ʿa
+ዘ|za
+የ|ya
+ደ|da
+ገ|ga
+ጠ|ṭa
+ጰ|a
+ጸ|ṣa
+ፀ|a
+ፈ|fa
+ፐ|pa
+
+
+for Schwa - please always use ǝ (01DD, Latin Small Letter Turned E) and not ə (0259, Latin Small Letter Schwa)
+
+for Alif - please always use ʾ (02BE), not ˀ
+
+for Ayn – please always use ʿ (02BF), not ˁ
+
+for  č̣ - please combine out of č (010D) and ̣ (0323)
+
+for apices use `hi`
+    
+    12<hi rend='apices'>th</hi>
+
+the same for kˆwˆ, gˆwˆ, ḫˆwˆ and qˆwˆ 
+
+    k<hi rend='apices'>w</hi>
+
