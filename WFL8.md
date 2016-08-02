@@ -9,7 +9,7 @@ keyman (prof. Bausi) | <ul> <li>supports both ethiopic and diacritics</li><li> w
 Amharic keyboard layouts | works well in all programs to enter ethiopic. | only text, transcription is done by users adding symbols in word or copypasting | both
 Oxygen Code Templaates | Code templates are activated and offer a list of symbols for transcription|| both
 Keyman Amaharic | | | mac
-SIL Ethiopic keyboard layouts | | tested on mac
+SIL Ethiopic keyboard layouts | | | mac
 DeuTrans_mac from corpus coranicum |can be installed as a keyboard layout, uses alt and shift to change layouts on four levels and has some precombined and combining characters| both | tested on mac
 
 ______________
