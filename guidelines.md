@@ -1045,6 +1045,7 @@ Please use hyphen and capital letters for names with prepositions
 
 
 ### Omologation of transcription from EA
-**ä** for first order should be changed into **a**
-**a** for fourth order should be changed into **ā**
+* all the above should be applied 
+* **ä** for first order should be changed into **a**
+* **a** for fourth order should be changed into **ā**
 
