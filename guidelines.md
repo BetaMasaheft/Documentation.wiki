@@ -1002,6 +1002,8 @@ TEI is made for this and there are a number of other things which can be much be
 ---|---|---|---|---|---|---
 a |u |i |ā |e |ǝ |o 
 
+
+ethiopic | transcription
 ---|---
 |ha
 |la
