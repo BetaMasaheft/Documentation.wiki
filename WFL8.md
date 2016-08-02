@@ -1,7 +1,7 @@
 The team and generally needs data entry options and a font that can display all what is entered.
 Altäthiopisch (Ge'ez), Arabisch, Griechisch, Hebräisch, Syrisch, Altsüdarabisch, Sabaic, Georgian, Armenian, Avestan, Russian and LATIN TRANSCRIPTION.
 
-## data imput options
+## Data imput options
 
 ### Windows
 #### Ethiopic 
@@ -18,8 +18,9 @@ Altäthiopisch (Ge'ez), Arabisch, Griechisch, Hebräisch, Syrisch, Altsüdarabis
 
 #### Transcription
 
-## fonts support
-Font |Characteristics
+______________
+## Fonts Support
+Font | Characteristics
 ----|----
 Ludulfus |
 Ethiopic Unicode |
