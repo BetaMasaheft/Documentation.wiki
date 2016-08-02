@@ -5,7 +5,7 @@ The team and generally needs data entry options and a font that can display all 
 ### Windows 
 Method | Characteristics | Text/Transcription |Mac/Win
 ----|---- | ----| ----
-keyman (prof. Bausi) | <ul> <li>supports both ethiopic and diacritics</li><li> well documented</li><li> full character combination for Ethiopic</li><li> needs TITUS for some symbols in diacritics</li><li> Keyman does not work in Oxygen and has problems with Word. Texts needs to be entered in plain text editor</li></ul> | both |
+keyman (prof. Bausi) | <ul> <li>supports both ethiopic and diacritics</li><li> well documented</li><li> full character combination for Ethiopic</li><li> needs TITUS for some symbols in diacritics</li><li> Keyman does not work in Oxygen and has problems with Word. Texts needs to be entered in plain text editor</li></ul> | both | both
 Amharic keyboard layouts | works well in all programs to enter ethiopic. | only text, transcription is done by users adding symbols in word or copypasting | both
 Oxygen Code Templaates | Code templates are activated and offer a list of symbols for transcription|| both
 Keyman Amaharic | | | both
