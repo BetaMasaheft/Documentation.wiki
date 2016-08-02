@@ -7,7 +7,7 @@ Method | Characteristics | Text/Transcription |Mac/Win
 ----|---- | ----| ----
 keyman (prof. Bausi) | <ul> <li>supports both ethiopic and diacritics</li><li> well documented</li><li> full character combination for Ethiopic</li><li> needs TITUS for some symbols in diacritics</li><li> Keyman does not work in Oxygen and has problems with Word. Texts needs to be entered in plain text editor</li></ul> | both | both
 Amharic keyboard layouts | works well in all programs to enter ethiopic. | only text, transcription is done by users adding symbols in word or copypasting | both
-Oxygen Code Templaates | Code templates are activated and offer a list of symbols for transcription|| both
+Oxygen Code Templates | Code templates are activated and offer a list of symbols for transcription|| both
 Keyman Amaharic | | | mac
 SIL Ethiopic keyboard layouts | | | mac
 Qalam Arabia and DeuTrans_mac from corpus coranicum |can be installed as a keyboard layout, uses alt and shift to change layouts on four levels and has some precombined and combining characters, documented with layouts [here] (http://corpuscoranicum.de/pdf/QalamArabiya-3.5-Vorlagen.pdf)| both | tested on mac
