@@ -3,19 +3,20 @@ Altäthiopisch (Ge'ez), Arabisch, Griechisch, Hebräisch, Syrisch, Altsüdarabis
 
 ## data imput options
 
-### windows
+### Windows
 #### Ethiopic 
 * keyman (prof. Bausi)
 * Amharic keyboard layouts
+
 #### Transcription
 
-### mac
+### Mac
 #### Ethiopic 
 * Keyman (prof. Bausi)
 * Keyman Amaharic 
 * SIL Ethiopic keyboard layouts
 
-#### Transcrption
+#### Transcription
 
 ## fonts support
 Font |Characteristics
