@@ -10,6 +10,8 @@
 | [WFL5](WFL5)| Post processing of entered Data | Dev | 1|PROGRESS|
 | [WFL6](WFL6)| Workflow description | Team | 1|DONE|
 | [WFL7](WFL7)| Test Transformation for non XML content check | Team | 1|DONE|
+| [WFL8](WFL8)| Unified combining OpenType Font | Team | 1|DONE|
+
 
 # Application requirements
 
@@ -137,7 +139,7 @@
 | [GUI14](GUI14)| Manuscript Viewer | Generic | 1|PROGRESS|
 | [GUI15](GUI15)| Collation Viewer | Generic | 1||
 
-## Data Management 
+## Data Management
 
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
