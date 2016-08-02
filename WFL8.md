@@ -10,7 +10,7 @@ Amharic keyboard layouts | works well in all programs to enter ethiopic. | only 
 Oxygen Code Templaates | Code templates are activated and offer a list of symbols for transcription|| both
 Keyman Amaharic | | | mac
 SIL Ethiopic keyboard layouts | | | mac
-DeuTrans_mac from corpus coranicum |can be installed as a keyboard layout, uses alt and shift to change layouts on four levels and has some precombined and combining characters, documented with layouts [here] (http://corpuscoranicum.de/pdf/QalamArabiya-3.5-Vorlagen.pdf)| both | tested on mac
+Qalam Arabia and DeuTrans_mac from corpus coranicum |can be installed as a keyboard layout, uses alt and shift to change layouts on four levels and has some precombined and combining characters, documented with layouts [here] (http://corpuscoranicum.de/pdf/QalamArabiya-3.5-Vorlagen.pdf)| both | tested on mac
 
 ______________
 ## Fonts Support
