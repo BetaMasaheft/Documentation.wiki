@@ -1,4 +1,4 @@
-The team and generally needs data entry options and a font that can display all what is entered.Gǝʿǝz (Ge'ez), Arabisch, Griechisch, Hebräisch, Syrisch, Altsüdarabisch, Sabaic, Georgian, Armenian, Avestan, Russian and LATIN TRANSCRIPTION.
+The team and generally needs data entry options and a font that can display all what is entered. Gǝʿǝz (Ge'ez), Arabisch, Griechisch, Hebräisch, Syrisch, Altsüdarabisch, Sabaic, Georgian, Armenian, Avestan, Russian and LATIN TRANSCRIPTION.
 
 ## Data imput options
 
