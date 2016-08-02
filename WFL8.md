@@ -13,10 +13,12 @@ SIL Ethiopic keyboard layouts | | |
 
 ______________
 ## Fonts Support
+The following informations have been provided by colleagues.
+
 Font | Characteristics
 ----|----
-Ludulfus |
-Ethiopic Unicode |
-Titus |
-Noto |
-Coranica |
+Ludulfus | used for Encyclopaedia Aethiopica and other publications
+Ethiopic Unicode | widely used but commercially distributed
+Titus | has support almost for all languages, not sabaic, used by TRACES.
+Noto | has support for really many languages and unicode, but is a font family so each font is shipped separately 
+Coranica | has support for some and for transcription
