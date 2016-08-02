@@ -22,4 +22,4 @@ Ludulfus | used for Encyclopaedia Aethiopica and other publications, should be t
 Ethiopic Unicode | widely used but commercially distributed
 Titus | has support almost for all languages, not sabaic, used by TRACES.
 Noto | has support for really many languages and unicode, but is a font family so each font is shipped separately 
-Coranica | has support for some and for transcription
+Coranica | has support for Griechischen, Hebräischen, Syrischen, Altsüdarabischen und Altäthiopischen (Ge'ez) and for some transcription (small p with underdot can be combined but as well as the s with acute and underdot but is not shown as precombined)
