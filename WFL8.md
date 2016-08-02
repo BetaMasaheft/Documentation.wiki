@@ -20,6 +20,7 @@ Altäthiopisch (Ge'ez), Arabisch, Griechisch, Hebräisch, Syrisch, Altsüdarabis
 
 ## fonts support
 Font |Characteristics
+----|----
 Ludulfus |
 Ethiopic Unicode |
 Titus |
