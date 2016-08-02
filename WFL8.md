@@ -5,16 +5,20 @@ Altäthiopisch (Ge'ez), Arabisch, Griechisch, Hebräisch, Syrisch, Altsüdarabis
 
 ### Windows
 #### Ethiopic 
-* keyman (prof. Bausi)
-* Amharic keyboard layouts
+Method | Characteristics
+----|----
+keyman (prof. Bausi) |
+Amharic keyboard layouts |
 
 #### Transcription
 
 ### Mac
 #### Ethiopic 
-* Keyman (prof. Bausi)
-* Keyman Amaharic 
-* SIL Ethiopic keyboard layouts
+Method | Characteristics
+----|----
+Keyman (prof. Bausi) |
+Keyman Amaharic |
+SIL Ethiopic keyboard layouts |
 
 #### Transcription
 
