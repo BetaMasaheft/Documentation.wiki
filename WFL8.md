@@ -6,7 +6,10 @@ Altäthiopisch (Ge'ez), Arabisch, Griechisch, Hebräisch, Syrisch, Altsüdarabis
 ### Windows 
 Method | Characteristics | Text/Transcription
 ----|---- | ----
-keyman (prof. Bausi) | |
+keyman (prof. Bausi) |* supports both ethiopic and diacritics
+* well documented
+* full character combination for Ethiopic
+* needs TITUS for some symbols |
 Amharic keyboard layouts | |
 
 
