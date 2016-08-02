@@ -999,5 +999,5 @@ TEI is made for this and there are a number of other things which can be much be
 ## Text Transcription
 
 |1|2|3|4|5|6|7|
-_______________
+|--|--|--|--|--|--|--|
 |a|u|i|ā|e|ǝ|o|
