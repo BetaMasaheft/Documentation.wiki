@@ -21,7 +21,8 @@ You can also test view what you have encoded following the instruction for a [ba
 * [Bibliography](#bibliographic-references)
 * [Places and People](#named-entities-and-authority-lists)
 * [Manuscript Structure](#manuscript-structure)
-* [Text](#text-transcription)
+* [Text](#text-encoding)
+* [Transcriptions](#text-transcription)
 
 
 ***
@@ -930,7 +931,7 @@ for apices use `hi`
     
     12<hi rend='apices'>th</hi>
 
-## Text Transcription
+## Text Encoding
 
 TEI records are for **Text** encoding. We record in Manuscripts records the Transcription of the text on the catalogued manuscript, when available, whilst the edited text or the theoretical structure of it should be recorded into the Work Entity. 
 Text is entered in the `body` of a TEI file. Each text part should be contained into a `div`. `div`s should always be well nested one into the other. These will always take a `@subtype='textpart'` and a `@subtype` with the desired value. There should always be also a @n identifying for example chapter 3 as well as a `@corresp` pointing to the appropriate `msPart` or `msItem` 
@@ -994,3 +995,9 @@ You might have to encode excerpts or text. Please see BLorient719.xml for a full
 |Words or lines skipped in transcription|`gap`||.....|
 
 TEI is made for this and there are a number of other things which can be much better and more precisely encoded.
+
+## Text Transcription
+
+|1|2|3|4|5|6|7|
+_______________
+|a|u|i|ā|e|ǝ|o|
