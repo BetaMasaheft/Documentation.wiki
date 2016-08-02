@@ -1043,3 +1043,8 @@ Please use hyphen and capital letters for names with prepositions
 
     Ba-Ḫayla Mikāʾel and not Baḫayla Mikāʾel
 
+
+### Omologation of transcription from EA
+**ä** for first order should be changed into **a**
+**a** for fourth order should be changed into **ā**
+
