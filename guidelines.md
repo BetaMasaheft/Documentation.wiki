@@ -1034,3 +1034,12 @@ for apices use `hi`
 the same for k<sup>w</sup>, g<sup>w</sup>, ḫ<sup>w</sup> and q<sup>w</sup> 
 
     k<hi rend='apices'>w</hi>
+
+Please transcribe name starting with aleph with aleph. 
+    
+    ʾƎsṭifānos and not Ǝsṭifānos
+
+Please use hyphen and capital letters for names with prepositions
+
+    Ba-Ḫayla Mikāʾel and not Baḫayla Mikāʾel
+
