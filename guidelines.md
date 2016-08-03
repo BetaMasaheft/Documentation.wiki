@@ -1045,7 +1045,8 @@ Please use hyphen and capital letters for names with prepositions
 
 
 ### Omologation of transcription from EA
-* all the above should be applied 
+
+* all the above should be applied to transcriptions from ETHIOPIC only.
 * **ä** for first order should be changed into **a**
 * **a** for fourth order should be changed into **ā**
 
