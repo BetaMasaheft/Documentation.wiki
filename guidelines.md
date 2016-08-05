@@ -1,4 +1,4 @@
-*[TEI]: Text Encoding Initiative
+[TEI]: Text Encoding Initiative
 
 # TEI encoding guidelines for cataloguers
 
