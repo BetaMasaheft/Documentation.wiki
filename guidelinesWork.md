@@ -1,3 +1,9 @@
+Often the first problem to face is which records and how many to make. We accept as principle to do as many record as it is sensible and to state as many relations as it is needed among them, in order to clarify their relation with each other.
+
+For example. If the Work A has four versions 1, 2, 3 and 4, 1 being a short version of 2 and 3 a later version of 4 while 2 and 4 differ from one another only in the order in which the content is organized, there will be 5 records, one for the abstract work, one for each version. While the abstract work will point to each of the 4 version with relations and might contain a general description of the work, each of the version will have clearly defined relations with the others and the abstract Work. 
+
+It might happen that different researchers have different opinions on the relation between the versions and the manuscripts and in this we will be able to host them all.  
+
 ## Title
 A work file will mainly contain the edited text in the `body` element. It will not have instead a `msDesc`, although the view of the text will show manuscript which point to this work.
 
