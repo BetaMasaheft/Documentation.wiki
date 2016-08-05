@@ -60,7 +60,7 @@ if you want the space between aṣe and Galāwdewos or any other two words, plea
 
 ## Title
 
-```
+```css
 <titleStmt>
     <title>Senodos</title>
     <editor key="DN"/>
