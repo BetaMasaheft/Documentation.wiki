@@ -192,7 +192,7 @@ Information about a place should be entered in the TEI record for that person fo
 
 Information about a person should be entered in the TEI record for that person following the [guidelines for a Person entity](guidelinesPerson).
 
-
+   > IF YOU CHANGE AN ID, YOU SHOULD ALSO MAKE SURE TO UPDATE ANY REFERENCE IN ANY FILE WHICH ALREADY CONTAINS IT    
 
 ***
 Filenames and IDs should correspond EXACTELY and as always they are case sensitive. The main xml:id of a record is directly into the `TEI` root element.
@@ -1049,4 +1049,3 @@ Please use hyphen and capital letters for names with prepositions
 * all the above should be applied to transcriptions from ETHIOPIC only.
 * **ä** for first order should be changed into **a**
 * **a** for fourth order should be changed into **ā**
-
