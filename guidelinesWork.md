@@ -1,8 +1,12 @@
-Often the first problem to face is which records and how many to make. We accept as principle to do as many record as it is sensible and to state as many relations as it is needed among them, in order to clarify their relation with each other.
+We consider a Work any text with an independent circulation. This does not mean it should be alone in a manuscript. A text which sometimes is added to another is also an independent work. So _Genesis_ is a Work as _Pentateuch_ is a Work which contains it. But _Chapter 1 of Genesis_ is not a Work, is a part of the Work _Genesis_. 
 
+Often the first problem to face is which records and how many to make. We accept as principle to do **the maximum number of record as it is sensible** and to state **the minimum number of relations needed  among them** with a view on expanding them potentially to all what is not essential, in order to clarify their relation with each other. It might happen that different researchers have different opinions on the relation between the versions and the manuscripts and in this we will be able to host them all.
+  
 For example. If the Work A has four versions 1, 2, 3 and 4, 1 being a short version of 2 and 3 a later version of 4 while 2 and 4 differ from one another only in the order in which the content is organized, there will be 5 records, one for the abstract work, one for each version. While the abstract work will point to each of the 4 version with relations and might contain a general description of the work, each of the version will have clearly defined relations with the others and the abstract Work. 
 
-It might happen that different researchers have different opinions on the relation between the versions and the manuscripts and in this we will be able to host them all.  
+A further example: a text which is made of parts which can occur in different orders within different manuscripts. This will have 1 Work record, describing the ideal or majoritarian, or standard sequence, while each witness (Manuscript) will contain the specific order of the parts in it. 
+
+
 
 ## Title
 A work file will mainly contain the edited text in the `body` element. It will not have instead a `msDesc`, although the view of the text will show manuscript which point to this work.
