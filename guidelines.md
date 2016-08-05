@@ -1,3 +1,5 @@
+*[TEI]: Text Encoding Initiative
+
 # TEI encoding guidelines for cataloguers
 
 TEI should always be referred to for definitions and use of elements and attributes.
