@@ -729,7 +729,7 @@ Within this text simply use `ref` to refer to each `decoNote`. If there is a not
 ##### Additions
 Always in physDesc, you can add a `additions` element, which will contain a `list` of additions. Each `item` will have a structure as follows. 
 
-```
+```css
 <list>
 <item xml:id="a1">
     <desc type="acquisition">Acquisition note.</desc>
@@ -748,7 +748,7 @@ Crude recent notes in pen and in
 
 If the language of the addition is known but no excerpt is copied, use an empty `q` as in the following example from BLadd16187.
 
-````
+````css
 <q xml:lang="am"/>
 
 ````
@@ -759,12 +759,40 @@ If among these also marginal additions or additions on guard leafs need to be ad
 
 If the type of document is known then there should be a narrative entity to which a `@ref` can be given. 
 
-````
+````css
 <item xml:id="a2" xml:lang="am" ref="NAR0001gwǝlt">
    <locus target="#3v"/>
    <p>Land donation (gwǝlt) of <persName ref="PRS8344sahlaDe">Śāhlā Dǝngǝl</persName> (A.D. 1832-40, and again 1841-55) to the priests of <placeName ref="LOC2550Darasg">Darasge</placeName>, in Amharic. </p>
 </item>
 ````
+
+The distinction between additions (or better _additiones_) and _Varia_ comes from Ethio-SPaRe guidelines.
+Additiones are very often later than the writing of the main text, they mark the secondary life of the manuscript as the latter is used as a repository of documentary information. They are usually written in a different hand than that of the main text. Additiones typically are: donation notes, ownership notes, purchase notes, land grants inventory lists of books and items, genealogies, foundation charters, commission notes, short poems, records of official character. 
+
+Under _Varia_, Ethio-SPaRe used to list the following phenomena, which simply concern the copying process or are more trivial:
+- the title of the work written on the front board or cover, sometimes with blue or black paint or ink;
+- the internal number of the book in the monastic library;
+- the midpoint in the "Psalms of David";
+- the presence of stamps of the owning institution;
+- the scribe reduced the size of his handwriting to accommodate the end of the line (fols. ...).
+- the scribe used compressed script, sometimes to accommodate lines written over erasure (fols. ...).
+- Part of the line is taken up or taken down (e.g., in the Psalters), fols. ....
+- Glosses written in the margins of fols. ....
+- the so-called _tämälläs_-sign, in the shape of a cross (as +), or  two perpendicular lines (as ┴ or├), indicating the place where the omissions (written in the upper or lower margin) belong: fols. __.
+- Omitted letters, words, lines or passages inserted interlineally, in the margins, at the beginning of the lines (fols. ...).
+- Erasures and corrections written over erasures (in the main hand or in a recent hand): fols. ....
+- Erasures marked with thin black and red lines (fols. ...).
+- Corrections immediately indicated by the scribe through thin series of dashes above and below the letters or the words (fols. ...).
+- Spaces for rubricated names left unfilled (fols. ...).
+- Unfilled spaces marked with thin black lines (fols. ...).
+- Cues for the rubricator written in the margin (e.g., small numbers), fols. ...
+- Erased names, names secondarily written over erased names, typically in the supplication formulas.
+- monthly or daily readings are usually indicated by writing the names of the months and weekdays in the upper margin of the fol., sometimes within frames.
+- Pen trials, notes crudely written in pencil or pen;
+- devotional images sewn between some fols.
+- scribbles and doodles.
+
+ 
 
 ##### Binding Description
 ```
