@@ -769,6 +769,13 @@ If the type of document is known then there should be a narrative entity to whic
 The distinction between additions (or better _additiones_) and _Varia_ comes from the Ethio-SPaRe guidelines.
 _Additiones _are very often written in a secondary hand, and they are later than the main text(s) of the Ms. They mark the so-called "secondary life" of the manuscript as the latter is used as a repository of documentary information, i.e. a true archive. _Additiones _ that can be tyipically found in a Ms. are the following:  "AcquisitionNote", "Admonition", "CalendaricNote", "CommemorativeNote", "Comment", "Condemnation", "Correction", "DonationNote", "Doxology", "Excerpt", "Excommunication", "Exhortation", "FoundationCharter", "Genealogy", "Gloss", "GuarantorsList", "Headband", "Inventory", "Invocation", "LandGrant", "Letter", "MagicFormula", "MagicText", "OwnershipNote", "Poem", "PoemArke", "PoemQǝne", "PoemSalam", "ProtectivePrayer", "PurchaseNote", "ReceiptNote", "Record", "RecordDistribution", "RecordGuarantors", "RecordLitigation", "RecordReconciliation", "RecordTransaction", "ScribalNoteAssigningLang", "ScribalNoteBequeathing", "ScribalNoteCommencing", "ScribalNoteCommissioning", "ScribalNoteCompleting", "ScribalNoteOrdering", "ScribalSignature", "ScribalSupplication", "StampExlibris", "Subscription", "Supplication", "Tailband", "TransactionNote", "Unclear" or "foundation".
 These value are provided for the `@type` in the desc element.
+When describing an addition, please 
+- language (if different from Ethiopic: in Amharic, in Tǝgrǝñña);
+- hand (by a recent/old hand, by the same hand as that of the main text, by the same hand as that of another addition, etc.); “in a secondary hand” should be avoided: it is obvious;
+- ink (in recent ink, hardly legible because of the faded ink, etc.).
+- readability (hardly readable, washed/scratched out etc.);
+- some additiones can be rhymed.
+
 
 Under _Varia_, Ethio-SPaRe used to list the following phenomena, which simply concern the copying process or are more trivial than _additiones_:
 - the title of the work written on the front board or cover, sometimes with blue or black paint or ink;
