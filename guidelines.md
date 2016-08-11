@@ -1086,3 +1086,11 @@ Please use hyphen and capital letters for names with prepositions
 * all the above should be applied to transcriptions from ETHIOPIC only.
 * **ä** for first order should be changed into **a**
 * **a** for fourth order should be changed into **ā**
+
+Ambiguities:
+
+* A, a (at the beginning of a word, A/a vowel occurs only here) > ʾA / ʾĀ, ʾa / ʾā: IN PRACTICE: render it with ʾA, ʾa
+* ʿA (or ʿa) > ʿA / ʿĀ (or ʿa / ʿā): IN PRACTICE: render it with ʿA, ʿa
+* Ha (or ha) > Ha / Hā(or ha / hā): IN PRACTICE: render it with Ha, ha
+* Ḥa (or ḥa) > Ḥa / Ḥā (or ḥa / ḥā): IN PRACTICE: render it with Ḥa, ḥa
+* Ḫa (or ḫa) > Ḫa / Ḫā (or ḫa / ḫā): IN PRACTICE: render it with Ḫa, ḫa
