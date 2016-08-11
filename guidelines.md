@@ -1051,7 +1051,7 @@ ethiopic | transcription
 ጠ|ṭa
 ጰ| p̣a
 ጸ|ṣa
-ፀ|ṣ́a
+ፀ|ḍa
 ፈ|fa
 ፐ|pa
 
