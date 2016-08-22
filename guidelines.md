@@ -1089,8 +1089,8 @@ Please use hyphen and capital letters for names with prepositions
 
 Ambiguities:
 
-* A, a (at the beginning of a word, A/a vowel occurs only here) > ʾA / ʾĀ, ʾa / ʾā: IN PRACTICE: render it with ʾA, ʾa
-* ʿA (or ʿa) > ʿA / ʿĀ (or ʿa / ʿā): IN PRACTICE: render it with ʿA, ʿa
-* Ha (or ha) > Ha / Hā(or ha / hā): IN PRACTICE: render it with Ha, ha
-* Ḥa (or ḥa) > Ḥa / Ḥā (or ḥa / ḥā): IN PRACTICE: render it with Ḥa, ḥa
-* Ḫa (or ḫa) > Ḫa / Ḫā (or ḫa / ḫā): IN PRACTICE: render it with Ḫa, ḫa
+* A, a (at the beginning of a word, A/a vowel occurs only here) > ʾA / ʾĀ, ʾa / ʾā depending on the order (write ʾA/ʾa when unsure)
+* ʿA (or ʿa) > ʿA / ʿĀ (or ʿa / ʿā) depending on the order
+* Ha (or ha) > Ha / Hā(or ha / hā) depending on the order
+* Ḥa (or ḥa) > Ḥa / Ḥā (or ḥa / ḥā) depending on the order
+* Ḫa (or ḫa) > Ḫa / Ḫā (or ḫa / ḫā) depending on the order
