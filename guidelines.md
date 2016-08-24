@@ -968,16 +968,17 @@ Text is entered in the `body` of a TEI file. Each text part should be contained 
 <div type="textpart" subtype="chapter" n="7" corresp="#ms_i3" xml:id="chapter7" xml:lang="gez">
     <ab>
       <locus target="#103"/>
-      <l n="1">በቀዳማዊ ፡ ዐመተ ፡ መንግሥቱ ፡ ለበልጣሰር ፡ ንጉሠ ፡ ከለዴዎን ፡ ሐለመ ፡ ዳንኤል ፡ ሕልመ ፡ ወርእየ ፡
-        ርእሶ ፡ በውስተ ፡ ምስካቡ ፡ ወጸሐፈ ፡ ሕልሞ ። </l>
-      <l n="2">አነ ፡ ዳንኤል ፡ ሐለምኩ ፡ ወርእኩ ፡ አርባዕተ ፡ ነፋሳተ ፡
-        ነፍኁ ፡ ውስተ ፡ ባሕር ፡ ዐቢይ ፡ </l>
-      <l n="3">ወዐርጉ ፡ አራዊት ፡ አርባዕቱ ፡ ዐበይት ፡ እምባሕር ፡ ኅቡረ ፡ ወቀዳማዊ ፡ </l>
-      <l n="4">  ከመ ፡ አንበሳዊት ፡ ወባቲ ፡ ክንፈ ፡ ወክንፊሃኒ ፡ ከመዝ ፡ ንስር ፡ ወርኢኩዋ ፡ ውስከ ፡ ተመልኀ ፡ ክንፊሃ ፡
-        ወተንሥአት ፡ ወቆመት ፡ በእግረ ፡ ሰብእ ፡ ዲበ ፡ ምድር ፡ ወልበ ፡ ሰብእ ፡ ተውህበ ፡ ላቲ ።</l>
+      <l n="1">በቀዳማዊ፡ ዐመተ፡ መንግሥቱ፡ ለበልጣሰር፡ ንጉሠ፡ ከለዴዎን፡ ሐለመ፡ ዳንኤል፡ ሕልመ፡ ወርእየ፡
+        ርእሶ፡ በውስተ፡ ምስካቡ፡ ወጸሐፈ፡ ሕልሞ። </l>
+      <l n="2">አነ፡ ዳንኤል፡ ሐለምኩ፡ ወርእኩ፡ አርባዕተ፡ ነፋሳተ፡
+        ነፍኁ፡ ውስተ፡ ባሕር፡ ዐቢይ፡ </l>
+      <l n="3">ወዐርጉ፡ አራዊት፡ አርባዕቱ፡ ዐበይት፡ እምባሕር፡ ኅቡረ፡ ወቀዳማዊ፡ </l>
+      <l n="4">ከመ፡ አንበሳዊት፡ ወባቲ፡ ክንፈ፡ ወክንፊሃኒ፡ ከመዝ፡ ንስር፡ ወርኢኩዋ፡ ውስከ፡ ተመልኀ፡ ክንፊሃ፡
+        ወተንሥአት፡ ወቆመት፡ በእግረ፡ ሰብእ፡ ዲበ፡ ምድር፡ ወልበ፡ ሰብእ፡ ተውህበ፡ ላቲ።</l>
     </ab>
   </div>
 ```` 
+Note that after each word there should be a separator or punctuation without space.
 
 `locus` can be used but will be printed as (Excerpt from... ). If the text contains biblical verses we will use `l` as in the example above. Also `lb` can be used to mark linebreaks. 
 Be carefull: `ab` should be only in the lowest level div nesting!
