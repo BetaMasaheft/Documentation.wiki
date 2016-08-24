@@ -404,35 +404,17 @@ Within the text all TEI markup can be used to indicate mistakes, lacunas, editor
 
 ```
 
-##### listBibl[@type=‘mss’]
-A `listBibl` containing `bibl` elements as in the bibliographical references can be given in each `msItem`.
-A special `listBibl` with `@type=‘mss’` will contain references to similar manuscripts. Note that informations about these manuscripts should be stored with the manuscripts for coherence, thus a pointer to the manuscript file will be given and that will contain the bibliographical references, date, etc.
+##### Lists of similar Manuscripts
+A `listBibl` containing `bibl` elements for bibliographical references can be given in each `msItem`.
+References to similar manuscripts can instead be given with a `ref`s as described above. Note that informations about these manuscripts should be stored with the manuscripts for coherence, thus a pointer to the manuscript file will be given and that will contain the bibliographical references, date, etc.
 
-``` 
-<listBibl type="mss">
-   <bibl corresp="EMML430">
-      <ptr target="EMML430.xml#p.1.5_i6"/>
-      <citedRange unit="fol" from="104r" to="112v"/>
-   </bibl>
-   <bibl corresp="EMML615"/>
-   </listBibl>
-
-```
-If the item id is known, enter a `ptr` with a `@target` which points to the exact location.
-If the range indicated differs from the one specified for that unit in the target manuscript description, then enter a `citedRange` with a `@unit=‘fol’` and the usual `@from` and `@to`. 
-
-If you want to specify the relation between a bibliographic entry in the catalogue list and one of the similar manuscripts, assign an `@id` to the manuscript and give a `@corresp` to the bibl of the catalogue
+If you want to specify within the file a relation between a bibliographic entry in the catalogue list and one of the similar manuscripts, assign an `@id` to the ref pointing at the manuscript and give a `@corresp` to the bibl of the catalogue bibliography.
 
 ````
-<listBibl type="mss">
-    <bibl corresp="BLorient481#p3"/>
-    <bibl corresp="BLorient793#p2"/>
-    <bibl corresp="BLorient794"/>
-    <bibl corresp="BLorient795#p1.3"/>
-    <bibl corresp="BLorient796"/>
-    <bibl corresp="TuebingenAeth7" xml:id="TuebingenAeth7"/>
-    <bibl corresp="BNabb65" xml:id="BNabb65"/>
-</listBibl> 
+
+    .... <ref type="mss"  corresp="TuebingenAeth7" xml:id="TuebingenAeth7"/>
+    <ref type="mss" corresp="BNabb65" xml:id="BNabb65"/> ...
+
                         
 <listBibl type="catalogue">
     <bibl corresp="#BNabb65">
