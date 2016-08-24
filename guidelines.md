@@ -427,6 +427,8 @@ If you want to specify within the file a relation between a bibliographic entry 
 </listBibl>
 ````
 
+
+##### Relations
 Relations can be listed as well for manuscript in a specific `listBibl[@type='relations']`. This will contain relation element with `@name` taken from a subset of SAWS ontology.
 
 Within a `msItem` such relations and a description of them should be given within the element `filiation`
@@ -435,11 +437,19 @@ Within a `msItem` such relations and a description of them should be given withi
 <filiation> This text describes in general the relations to other surviving manuscripts
 <listBibl type="relations">
     <bibl></bibl>
-    <relation name="saws:isRelatedTo" active="#ESam002" passive="#ESam003">
+    <relation name="saws:isRelatedTo" active="ESam002" passive="ESam003">
          <desc>It is always a nice idea to provide a description of this relations with a sentence or two.</desc>
     <relation>
 </listBibl>
+</filiation>
 ````
+This relations can be much more precise than a simple list of ref elements stating similarity, and this is therefore the recommended way to encode similar manuscripts. multiple relations can be stated if needed, for example if a manuscript A is a copy from two different manuscripts B and C of which one is certainly a translation from a coptic manuscript D, one might have a relation between A and B, A and C, C and D. or parts.
+
+
+in the @active, @passive and @mutual attributes, please don't use # as this hinders the possibility to use further specific ids within the record, and to point to a specific msItem, e.g.
+
+
+
 ##### Colophon
 inside any msItem in the description of the contents a `colophon` with `@xml:id=‘coloph’` can be used to enter the text of the Colophon and a description. This will be entered with a special element `colophon` within the `msItem`
 ```
