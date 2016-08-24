@@ -1049,12 +1049,24 @@ ethiopic | transcription
 ደ|da
 ገ|ga
 ጠ|ṭa
-ጰ| p̣a
+ጰ|ṗa
 ጸ|ṣa
 ፀ|ḍa
 ፈ|fa
 ፐ|pa
-
+ቈ|qʷa
+ኈ|ḫʷa
+ኰ|kʷa
+ጐ|gʷa
+ቨ|va
+ቸ|ča
+ጀ|ǧa
+ጨ|č̣a 
+ቐ|q̲a
+ኸ|ḵa
+ሸ|ša
+ኘ|ña
+ዠ|ža
 
 for Schwa - please always use ǝ (01DD, Latin Small Letter Turned E) and not ə (0259, Latin Small Letter Schwa)
 
@@ -1081,11 +1093,12 @@ Please use hyphen and capital letters for names with prepositions
     Ba-Ḫayla Mikāʾel and not Baḫayla Mikāʾel
 
 
-### Omologation of transcription from EA
+### Omologation of transcription from Encyclopaedia Aethiopica
 
 * all the above should be applied to transcriptions from ETHIOPIC only.
 * **ä** for first order should be changed into **a**
 * **a** for fourth order should be changed into **ā**
+* initial alef must be reinserted (ʾa, ʾo, ʾe, etc)
 
 Ambiguities:
 
