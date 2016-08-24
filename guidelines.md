@@ -948,6 +948,16 @@ than in `locus` together with the other attributes add again the `@facs` contain
 
     <locus target="#30v" n="3" facs="f62"/>
 
+
+
+## Further clarification
+
+### on `@corresp` and `@ref`
+
+* if you point to an internal id, use #
+* if you point to an external id don't use #. That is why `witness`does not take that, as `@active`, `@passive` and `@mutual` inside `relation` should not. In fact you want to be able to point to ids within the records you are pointing to.
+
+
 ## Text Encoding
 
 TEI records are for **Text** encoding. We record in Manuscripts records the Transcription of the text on the catalogued manuscript, when available, whilst the edited text or the theoretical structure of it should be recorded into the Work Entity. 
