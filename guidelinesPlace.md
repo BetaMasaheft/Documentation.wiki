@@ -93,6 +93,18 @@ For tabots please use an `ab[@type='tabot’]` including the number of the tabot
 </ab>
 ````
 
+## creating a new record or deciding between institution and place
+
+All Monasteries and Churches in PLACES have also a parallel in Institutions. The two lists have different origins, PLACES comes from EA indexes, while the INSTITUTIONS list is an export of the records in EthioSPaRe for institutions. 
+
+Please, proceed as follows in case of doubt: 
+
+1. if the institution record for the institution you need does not exist, create one and assign an id.
+1. leave the place record there, check the already existing references to this place. This can be done either with xpath in Oxygen or on the website looking at related entities.
+1. modify those references that actually point to an institution and not to a place, if any.
+
+with regard to automatically creating an institution record for all churches and monastries in Places: is it true that all those with no exception are also institutions holding manuscripts?
+
 Please, markup entities referred to in the text of the fields into `note` as described in the [guidelines](guidelines)
 A template with comments for a place description is available [here](https://github.com/SChAth/schema/blob/master/modelfilePlace.xml)
 
