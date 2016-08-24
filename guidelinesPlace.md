@@ -17,8 +17,8 @@ It can be expanded with much more information, following TEI guidelines for [`pl
                </location>
             </place>
             <listRelations>
-<relation name="gn:nearBy" active=“#LOC00000sssss”
-               passive="#LOC1111sssss #LOC2222ggggg”>
+<relation name="gn:nearBy" active=“LOC00000sssss”
+               passive="LOC1111sssss LOC2222ggggg”>
                <desc>It is always a nice idea to provide a description of this relations with a sentence or two.         
                </desc>
             </relation>
