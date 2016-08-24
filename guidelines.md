@@ -1084,9 +1084,7 @@ for apices use `hi`
     
     12<hi rend='apices'>th</hi>
 
-the same for k<sup>w</sup>, g<sup>w</sup>, ḫ<sup>w</sup> and q<sup>w</sup> 
-
-    k<hi rend='apices'>w</hi>
+For kʷ, gʷ, ḫʷ and qʷ using ʷ (modified w 02B7), which you find also in codetemplates.
 
 Please transcribe name starting with aleph with aleph. 
     
