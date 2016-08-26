@@ -210,7 +210,7 @@ Filenames and IDs should correspond EXACTELY and as always they are case sensiti
  * Works = LIT1001Homili (LIT + incremental number + first word of title)
  * Places =  LOC2969Ensala (LOC + incremental number + first word of place name)
  * People =  PRS1001AbbaTam (PRS + incremental number + first word of name) 
- * Institutions =  INS0030Addaqaharsi (INS + 8 digit number + first word of name) 
+ * Institutions =  INS0030Addaqaharsi (INS + 8 digit number + initials) 
 
 To create a minimal manuscript record for referencing [follow these simple guidance](minimss). For Places, Institutions, Works and People, look at the dedicated page in the side bar.
 ***
