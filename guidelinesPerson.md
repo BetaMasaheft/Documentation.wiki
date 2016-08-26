@@ -69,7 +69,7 @@ For Saints you might wish to record the commemoration dates. Please follow this 
 Epithet should be recorded as `addName[@type='epithet']` and should have their `@xml:id` with a chosen value. Please, if there is a likelihood that such epithet, e.g. "Saviour of the World" is used as such, do copy the id also in the google spreadsheet for quick reference. The assuming the xml:id is in this case "SaviourOfTheWorld" id to be copied there will be the like PRS5684JesusCh#SaviourOfTheWorld 
 
 ````
-<persName ref="http://viaf.org/viaf/38323081/" xml:lang="gez" xml:id="n1">ኢየሱስ፡ ክርስቶስ፡</persName>
+<persName xml:lang="gez" xml:id="n1">ኢየሱስ፡ ክርስቶስ፡</persName>
 <persName xml:lang="gez" type="normalized" corresp="#n1">Iyasus Krǝstos</persName>
 <persName xml:lang="gez" type="alt" xml:id="n2">ክርስቶስ፡</persName>
 <persName xml:lang="gez" corresp="#n2">Krǝstos</persName> 
@@ -116,10 +116,11 @@ also for `faith`you will find a list of values for `@type`
 * notSpecified
 
 ## VIAF
-please, always add the VIAF id, when known, using a ref in the canonical `persName` element
+please, always add the VIAF id, when known, using a @sameAs in the `person` element
 
 ````
-<persName ref="http://viaf.org/viaf/38323081/" xml:lang="gez" xml:id="n1">ኢየሱስ፡ ክርስቶስ፡</persName>
+<person sex="1" sameAs="http://viaf.org/viaf/44281777">
+<persName xml:lang="gez" xml:id="n1">ኢየሱስ፡ ክርስቶስ፡</persName>
 ````
 
 ## Dates
