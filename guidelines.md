@@ -937,6 +937,10 @@ In the attribute `@who` enter your id, in the `@when` enter the date of the chan
    <change who="PL” when="2016-03-10T17:51:23.806Z">transformed from mycore to TEI P5</change>
 </revisionDesc>
 ```
+
+When you are done with a file, please, add a change element with content **completed**. 
+If you have reviewed and corrected a file which is now ready and published, please add a change with content **reviewed**
+
 ***
 ## Images 
 
@@ -1021,6 +1025,8 @@ You might have to encode excerpts or text. Please see BLorient719.xml for a full
 |unclear letters or words|`unclear`||word/letter?|
 |undeciphrable words|`orig`||text grey|
 |Words or lines skipped in transcription|`gap`||.....|
+|text supplied by editor|`supplied[@reason='lost']`||[the supplied text]|
+|correction|`choice[sic[@resp] and corr[@resp]]`||this will print the corrected version and a tooltip which reports the original version and the author of it |
 
 TEI is made for this and there are a number of other things which can be much better and more precisely encoded.
 
