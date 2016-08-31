@@ -27,6 +27,7 @@ A work file will mainly contain the edited text in the `body` element. It will n
 
 the `titleStmt` element will have slightly different contents. It will contain the title(s) of the work edited and the date, as well as the author(s) mainly. If there is a digital edition, a `editor` will be added.
 
+Titles of the same work in another tradition will be reported following the same rule and attributing an arbitrary t+digit xml:id and the appropriate `@xml:lang`.
 ***
 ## Witnesses
 ```
