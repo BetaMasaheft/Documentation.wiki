@@ -21,11 +21,11 @@ A work file will mainly contain the edited text in the `body` element. It will n
   </title>
   <title xml:lang="en" corresp="#t1"></title>
   <title xml:lang="gez" type="normalized" corresp="#t1"></title>
-  <author><persName/></author>
+  
 </titleStmt>
 ```
 
-the `titleStmt` element will have slightly different contents. It will contain the title(s) of the work edited and the date, as well as the author(s) mainly. If there is a digital edition, a `editor` will be added.
+the `titleStmt` element will have slightly different contents. It will contain the title(s) of the work edited and the date. If there is a digital edition, a `editor` will be added.
 
 Titles of the same work in another tradition will be reported following the same rule and attributing an arbitrary t+digit xml:id and the appropriate `@xml:lang`.
 ***
@@ -101,6 +101,10 @@ Each relationship should be listed separately in a `relation`.
             </desc>
       </relation>
     </listBibl>
+
+Please Note that we will encode **AUTHORSHIP** as a relation, to be more specific and explicit about the sort of authorship.
+
+You might need to express concept which need more than one relation. For example if Person A is author of a translation B of a work C in arabic, you will need a relation of authorship between A and B (A isAuthorOf B) and the relation stating the fact that B is a translation of C (B isLooseTranslationOf C). If a digital edition of the translated work exists, please use that as a value in the relation. If no such edition exist you might point to the id of the title in the language of the original.
 
 ***
 ## Date
