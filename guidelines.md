@@ -118,6 +118,7 @@ Please specify the `@type` for each reference. The values of type are
    * group
    * deco
 
+To link to a manuscript in vHMML, please, use the provided permalink in the metadata.
 
 ***
 ## Bibliographic References
