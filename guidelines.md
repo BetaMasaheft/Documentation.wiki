@@ -71,7 +71,7 @@ if you want the space between aṣe and Galāwdewos or any other two words, plea
 
 Authors and editors are referred to only by `@xml:id`. A [list of ids of project members and editors is here](TEAMid)
 
-The title should be intended as a generic title for this manuscript record, which might refer to contents or identifiers. 
+The title should be intended as a generic title for this manuscript record, which might refer to contents or identifiers. The title should be made of all the normalized titles of the works contained in the manuscript. If there are many different works which would make the title too long, it is possible to create a more generic title where this makes sense.
 
 ***
 ## References
