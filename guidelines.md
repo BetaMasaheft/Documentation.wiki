@@ -760,6 +760,23 @@ If the type of document is known then there should be a narrative entity to whic
    <p>Land donation (gwǝlt) of <persName ref="PRS8344sahlaDe">Śāhlā Dǝngǝl</persName> (A.D. 1832-40, and again 1841-55) to the priests of <placeName ref="LOC2550Darasg">Darasge</placeName>, in Amharic. </p>
 </item>
 ````
+If a work with its own work ID is added later to a manuscript, it will be added as an addition specified with the type "GuestText" having its work ID in the description:
+
+````css
+<item xml:id="a10">
+                  <locus from="115v"/>
+                  <desc type="GuestText">
+<title type="Complete" ref="LIT3957SalotaB">ጸሎተ፡ ቡራኬ፡ ዘቅዱስ፡ ባስልዮስ።</title>
+</desc>
+                  <q xml:lang="gez">
+                    <desc>The following is the incipit:</desc>
+                 ኦሥሉስ፡ ቅዱስ፡ አብ፡ ወወልድ፡ ወመንፈስ፡ ቅዱስ፡ ባርክ፡ ዲበ፡ ሕዝብከ፡ ፍቁራን፡ ክርስቶሳውያን፡ በበረከት፡ ሰማያዊት፡
+                  </q>
+</item>
+````
+
+              
+
 
 The distinction between additions (or better _additiones_) and _Varia_ comes from the Ethio-SPaRe guidelines.
 _Additiones _are very often written in a secondary hand, and they are later than the main text(s) of the Ms. They mark the so-called "secondary life" of the manuscript as the latter is used as a repository of documentary information, i.e. a true archive. _Additiones _ that can be tyipically found in a Ms. are the following:  "AcquisitionNote", "Admonition", "CalendaricNote", "CommemorativeNote", "Comment", "Condemnation", "Correction", "DonationNote", "Doxology", "Excerpt", "Excommunication", "Exhortation", "FoundationCharter", "Genealogy", "Gloss", "GuarantorsList", "Headband", "Inventory", "Invocation", "LandGrant", "Letter", "MagicFormula", "MagicText", "OwnershipNote", "Poem", "PoemArke", "PoemQǝne", "PoemSalam", "ProtectivePrayer", "PurchaseNote", "ReceiptNote", "Record", "RecordDistribution", "RecordGuarantors", "RecordLitigation", "RecordReconciliation", "RecordTransaction", "ScribalNoteAssigningLang", "ScribalNoteBequeathing", "ScribalNoteCommencing", "ScribalNoteCommissioning", "ScribalNoteCompleting", "ScribalNoteOrdering", "ScribalSignature", "ScribalSupplication", "StampExlibris", "Subscription", "Supplication", "Tailband", "TransactionNote", "Unclear" or "foundation".
@@ -1098,12 +1115,15 @@ Please transcribe name starting with aleph with aleph.
     
     ʾƎsṭifānos and not Ǝsṭifānos
 
-Please use hyphen and capital letters for names with prepositions
+Prepositions are always separated by the following word by a hyphen. In the case of names, both the preposition and the following word are written with a capital letter:
+
+    kāhǝnāt wa-diyāqonāt 
 
     Ba-Ḫayla Mikāʾel and not Baḫayla Mikāʾel
 
 
-### Omologation of transcription from Encyclopaedia Aethiopica
+
+### Standardisation of transcription from Encyclopaedia Aethiopica
 
 * all the above should be applied to transcriptions from ETHIOPIC only.
 * **ä** for first order should be changed into **a**
