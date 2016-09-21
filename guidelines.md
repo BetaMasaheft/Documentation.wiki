@@ -945,6 +945,13 @@ within `langUsage` all languages used in the file should be defined. It is not a
     <language ident="gez">Gəˁəz</language>
  </langUsage>
 ```
+
+If you add somewhere e.g. <title xml:lang="am"/>, there should be a `language` element in `langUsage` like the following
+
+    <language ident="am">Amharic</language>
+
+the values of `@ident` here are restricted, so you should not be able to add e.g. amh as value for `@ident` and consequently use it in the file as value of `@xml:lang`.
+
 ***
 ## Revisions
 It is very important, at the end of each section of work of improvement of a record to record a `change`in the `revisionDesc` element of the `teiHeader`.
