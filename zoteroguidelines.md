@@ -37,3 +37,5 @@ When adding titles to the EthioStudies Group bibliography please make sure you f
 17. In case of 2nd/3rd etc edition: use the "Edition" field, write in English only in this field, also for the books in other languages (i.e. if the book says "Zweite Auflage" you write "2nd edition).
 
 18. Do not forget to test via the "export" function that the titles appear the way you would want to see them in a publishable bibliography. For quoting in publications of the HLCES: use the Hiob Ludolf Centre for Ethiopian Studies style provided in Zotero repository ([https://www.zotero.org/styles?q=hiob%20](url)) – when you export your bibliography with this style make sure it corresponds to the appearance foreseen by the guidelines (e.g. here: [https://www.aai.uni-hamburg.de/en/comst/publications/bulletin.html](url)) - if not, maybe something is entered wrongly. 
+
+19. NB: when creating tags note that these may be only ASCII alphanumeric combinations, do not use diacritical symbols (umlauts etc.)
