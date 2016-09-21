@@ -521,6 +521,8 @@ In `material/@key` enter the a value from the Writing Material taxonomy proposed
 ```
 Measurements in `dimensions` should always be given in millimiters.
 
+You can also specify which leaves are blank, adding a `locus` immediately after the relative measure.
+
 `collation` can be used to give textual information about how the leaves are arranged.
 
 ```
