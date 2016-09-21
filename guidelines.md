@@ -141,6 +141,7 @@ The target should be a uniquely assigned tag in the [Zotero Group Bibliography E
      
      bm:AuthorYYYYkeyword
 
+Please make sure this contains no special characters, only digits and latin characters.
 To check that this is unique, after saving the record in Zotero, click on the tag and check that only one item has this tag. If not, change the keyword of the tag just assigned. 
 
 When adding records to the Zotero Group Library, please follow the simple principles [at this page](zoteroguidelines).
