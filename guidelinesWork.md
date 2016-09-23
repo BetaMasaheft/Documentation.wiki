@@ -115,7 +115,15 @@ Each relationship should be listed separately in a `relation`.
       </relation>
     </listBibl>
 
-Please Note that we will encode **AUTHORSHIP** as a relation, to be more specific and explicit about the sort of authorship.
+Please Note that we will encode **AUTHORSHIP** as a relation in the work record, to be more specific and explicit about the sort of authorship.
+
+If a work is traditionally attributed to an author whose authorship is not currently considered to be historical, 
+this can be expressed verbally with bibliographic references in the description of the relation, for example LIT1608hoheta:
+
+`<relation name="saws:isAttributedToAuthor" active="LIT1608hoheta" passive="PRS4709Giyorgis"/>`
+
+`<relation name="saws:isAttributedToAuthor" active="LIT1608hoheta" passive="PRS3709eleni"><desc>The traditional attribution to <persName ref="PRS3709eleni"/>
+            is considered unlikely by <bibl><ptr target="bm:Habtemichael2007Hoheta"/></bibl>.</desc></relation>`
 
 You might need to express concept which need more than one relation. For example if Person A is author of a translation B of a work C in arabic, you will need a relation of authorship between A and B (A isAuthorOf B) and the relation stating the fact that B is a translation of C (B isLooseTranslationOf C). If a digital edition of the translated work exists, please use that as a value in the relation. If no such edition exist you might point to the id of the title in the language of the original.
 
