@@ -1,5 +1,11 @@
 We consider **a Work any text with an independent circulation**. This does not mean it should be alone in a manuscript. A text which sometimes is added to another is also an independent work. So _Genesis_ is a Work as _Pentateuch_ is a Work which contains it. But _Chapter 1 of Genesis_ is not a Work, is a part of the Work _Genesis_. 
 
+* only texts with independent circulation get first level IDs, all other are textparts
+* if a textpart has an individual circulation in other traditions this should be said under the textpart: multuple titles can be inserted, with bibliography linking to the IDs of these titles, relations for the authors of the titles, etc.
+* the existing records inherited from the EAE index that do not have independent circulation in Ethiopic should be deleted, but their IDs should remain in the Google Spreadsheet, struck out with a comment specifying the new derived ID added. THE NUMERIC PART OF THIS IDS SHALL NOT BE REUSED.
+* if a part of a text also has an independent circulation - it gets an independent first-level ID/record
+* texpart divs should also be created for these texts, with a corresp link, in order to show the full content of a collection in correct order
+
 Often the first problem to face is which records and how many to make. We accept as principle to do **the maximum number of record as it is sensible** and to state **the minimum number of relations needed  among them** with a view on expanding them potentially to all what is not essential, in order to clarify their relation with each other. It might happen that different researchers have different opinions on the relation between the versions and the manuscripts and in this we will be able to host them all.
   
 For example. If the Work A has four versions 1, 2, 3 and 4, 1 being a short version of 2 and 3 a later version of 4 while 2 and 4 differ from one another only in the order in which the content is organized, there will be 5 records, one for the abstract work, one for each version. While the abstract work will point to each of the 4 version with relations and might contain a general description of the work, each of the version will have clearly defined relations with the others and the abstract Work. 
