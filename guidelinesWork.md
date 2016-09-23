@@ -2,7 +2,7 @@ We consider **a Work any text with an independent circulation**. This does not m
 
 * only texts with independent circulation get first level IDs, all other are textparts
 * if a textpart has an individual circulation in other traditions this should be said under the textpart: multuple titles can be inserted, with bibliography linking to the IDs of these titles, relations for the authors of the titles, etc.
-* the existing records inherited from the EAE index that do not have independent circulation in Ethiopic should be deleted, but their IDs should remain in the Google Spreadsheet, struck out with a comment specifying the new derived ID added. THE NUMERIC PART OF THIS IDS SHALL NOT BE REUSED.
+* the existing records inherited from the EAE index that do not have independent circulation in Ethiopic should be deleted, but their IDs should remain in the Google Spreadsheet, struck out with a comment specifying the new derived ID added. THE NUMERIC PART OF THESE IDS SHALL NOT BE REUSED.
 * if a part of a text also has an independent circulation - it gets an independent first-level ID/record
 * texpart divs should also be created for these texts, with a corresp link, in order to show the full content of a collection in correct order
 
