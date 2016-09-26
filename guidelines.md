@@ -389,7 +389,7 @@ Within the text all TEI markup can be used to indicate mistakes, lacunas, editor
 > N.B.: You can nest into a `msItem` also other `msItems` which describe part of a work. If the content is partial, you can use `@defective` with the value true. Default is false and is not encoded.
 
 
-```
+```xml
 <msItem xml:id=“p1_i5”>
 …
  <msItem xml:id=“p1_i5.1”  class="content">
@@ -413,7 +413,7 @@ References to similar manuscripts can instead be given with a `ref`s as describe
 
 If you want to specify within the file a relation between a bibliographic entry in the catalogue list and one of the similar manuscripts, assign an `@id` to the ref pointing at the manuscript and give a `@corresp` to the bibl of the catalogue bibliography.
 
-````
+````xml
 
     .... <ref type="mss"  corresp="TuebingenAeth7" xml:id="TuebingenAeth7"/>
     <ref type="mss" corresp="BNabb65" xml:id="BNabb65"/> ...
@@ -436,7 +436,7 @@ Relations can be listed as well for manuscript in a specific `listBibl[@type='re
 
 Within a `msItem` such relations and a description of them should be given within the element `filiation`
 
-````
+````xml
 <filiation> This text describes in general the relations to other surviving manuscripts
 <listBibl type="relations">
     <bibl></bibl>
@@ -455,7 +455,7 @@ in the @active, @passive and @mutual attributes, please don't use # as this hind
 
 ##### Colophon
 inside any msItem in the description of the contents a `colophon` with `@xml:id=‘coloph’` can be used to enter the text of the Colophon and a description. This will be entered with a special element `colophon` within the `msItem`
-```
+```xml
   <colophon xml:lang="gez" xml:id="coloph1” >
     <locus from="49rb" n="28"/>
     በአስተሐምሞ፡ በትእዛዘ። እግዚአብሔር፡ ገበርክዎ፡ ለዝንቱ፡ ነገር ።
@@ -467,7 +467,7 @@ inside any msItem in the description of the contents a `colophon` with `@xml:id=
 
 `note` can contain any other information which cannot be better structured in the description. It can be used within most elements of a manuscript description.
 
-```
+```xml
 
 <colophon xml:lang="gez" xml:id="coloph1”>
    <locus target="#92r"/>
@@ -498,7 +498,7 @@ The physical description of a Manuscript or manuscript part is contained in an e
 ###### Support Description
 
 Into `supportDesc` a series of information about the material support are given. 
-```
+```xml
 <support>
   <watermark/>
   <material key=“Parchment”/>
@@ -509,7 +509,7 @@ In `material/@key` enter the a value from the Writing Material taxonomy proposed
 
 
 `extent` contains information about the global dimensions of the object
-```
+```xml
 <extent>
   <measure unit="leaf">183</measure>
   <measure unit="leaf" type="blank">3</measure>
@@ -527,7 +527,7 @@ You can also specify which leaves are blank, adding a `locus` immediately after 
 
 `collation` can be used to give textual information about how the leaves are arranged.
 
-```
+```xml
 <collation>
     <list>
        <item xml:id="q1">
@@ -553,7 +553,7 @@ To notate singletons and stubs, please use the following pattern as in Ethio-Spa
 where the number before the comma is the folio number of the singleton. During preview, this will be analyzed to produce diagrams of each quire and formula notations.
 
 Different numerations of quires are encoded as follows
-````
+````xml
 <item xml:id="q26" n="25"> <num value="20">፳</num> <dim unit="leaf">8</dim> <locus from="195r" to="202v"/> </item>
 ````
 * In `item/@n` we encode the progressive number of quires, assigning "a" as value for initial guard leafs and "b" for final guard leafs. This information was given in Roman Numerals in DomLib, but needs to be in arabic numerals here.
@@ -563,7 +563,7 @@ Different numerations of quires are encoded as follows
 
 Inside `collation` you can use `signatures` for quire marks and decoration of quiremarks.
 
-````
+````xml
 <collation>
    <signatures> Decorated <note>Simply decorated quire marks are
                 written in the middle of the upper margin of fols. 3r, <locus target="#11r"/>, 19r, 27r.</note>
@@ -588,7 +588,7 @@ Each layout information is given in a `layout` element therein.
 
 For example for measurement a series of specific purpose attributes and elements can be used
 
-```
+```xml
 <layout columns="1" writtenLines="18">
    <dimensions unit="mm" rend="pricked ruled">
       <height>245</height>
@@ -648,7 +648,7 @@ Allowed values of `@subtype` here are
 
 `ab` can contain `locus` if you need to state precisely where an event occours.
 
-```
+```xml
 <ab type="punctuation" subtype="dividers">
     <list>
        <item xml:id="div1" corresp="#p.1">Colon</item>
@@ -668,7 +668,7 @@ Allowed values of `@subtype` here are
 
 Into `handDesc` you can have as many `handNote` as you wish.
 
-```
+```xml
 <handNote script="Ethiopic" xml:id=“h1” corresp="#p1.2 #p1.3 #a4”>
   <seg type="script"> 15th Century square script?</ab>
   <seg type="ink">Black, red</seg>
@@ -684,7 +684,7 @@ Give an `@xml:id` to each handNote to able to refer to it in other parts of the 
 You can always also add a `locus` within `handNote` to determine where the hand is used. This can overlap with the corresponding parts without any problem.
 
 Inside `handNote` you can also list abbreviations
-````
+````xml
  <list type="abbreviations">
      <item>
        <abbr>ፍ፡</abbr> for <expan>ፍቱሐ፡ </expan> (e.g., <locus target="#36ra #36vb #39ra"/>)
@@ -699,7 +699,7 @@ Inside `handNote` you can also list abbreviations
 ##### Decoration Description
 `decoDesc` contains a description of any decorative element. Each is listed in a `decoNote` as follows
 
-```
+```xml
   <decoNote type="miniature" xml:id=“d1">
         <locus target="#1r"/>
         <desc>drawing of a cross; black ink.</desc>
@@ -728,7 +728,7 @@ Within this text simply use `ref` to refer to each `decoNote`. If there is a not
 ##### Additions
 Always in physDesc, you can add a `additions` element, which will contain a `list` of additions. Each `item` will have a structure as follows. 
 
-```css
+```xml
 <list>
 <item xml:id="a1">
     <desc type="acquisition">Acquisition note.</desc>
@@ -747,7 +747,7 @@ Crude recent notes in pen and in
 
 If the language of the addition is known but no excerpt is copied, use an empty `q` as in the following example from BLadd16187.
 
-````css
+````xml
 <q xml:lang="am"/>
 
 ````
@@ -758,7 +758,7 @@ If among these also marginal additions or additions on guard leafs need to be ad
 
 If the type of document is known then there should be a narrative entity to which a `@ref` can be given. 
 
-````css
+````xml
 <item xml:id="a2" xml:lang="am" ref="NAR0001gwǝlt">
    <locus target="#3v"/>
    <p>Land donation (gwǝlt) of <persName ref="PRS8344sahlaDe">Śāhlā Dǝngǝl</persName> (A.D. 1832-40, and again 1841-55) to the priests of <placeName ref="LOC2550Darasg">Darasge</placeName>, in Amharic. </p>
@@ -766,7 +766,7 @@ If the type of document is known then there should be a narrative entity to whic
 ````
 If a work with its own work ID is added later to a manuscript, it will be added as an addition specified with the type "GuestText" having its work ID in the description:
 
-````css
+````xml
 <item xml:id="a10">
                   <locus from="115v"/>
                   <desc type="GuestText">
@@ -820,7 +820,7 @@ Under _Varia_, Ethio-SPaRe used to list the following phenomena, which simply co
  
 
 ##### Binding Description
-```
+```xml
 <bindingDesc>
    <binding contemporary="false" xml:id="binding">
      <decoNote>Wooden boards (recently) covered with
@@ -862,7 +862,7 @@ Event in the history of a manuscript part can be described in `history`. These e
 
 
 ##### Origin
-```
+```xml
 <origin>
   <origPlace><placeName ref="LOC4705MayRub"/></origPlace>
      <origDate notBefore="1872" notAfter="1876">Mention of <persName ref="PRS10378Yohanne">King Yoḥannәs IV</persName> (<date>1872-89</date>)
@@ -882,7 +882,7 @@ Please, note that within such a description all entities can be annotated, for e
 ## Additional 
 This is used for any other information related to the manuscript. Note `surrogates` where for example microfilms or photographs should be recorded.
 
-```
+```xml
  <adminInfo>
    <recordHist>
      <source>
@@ -918,7 +918,7 @@ To specify important people related to the manuscript we will use a `particDesc`
 * other
 * ...
 
-```
+```xml
 <particDesc>
  <listPerson>
    <person><persName ref="PRS2232AubertR" role="donor"/></person>
@@ -930,7 +930,7 @@ To specify important people related to the manuscript we will use a `particDesc`
 ***
 ### Keywords
 These keywords are used for the whole record. You can either point use the value provided for `@key` from the [Subject Taxonomy](https://github.com/SChAth/Authority-Files/blob/master/subject.xml) for these or enter a `term` with the desired keyword.
-```
+```xml
 <textClass>
   <keywords>
     <term key=“Liturgy”/>
@@ -940,7 +940,7 @@ These keywords are used for the whole record. You can either point use the value
 ***
 ### Languages
 within `langUsage` all languages used in the file should be defined. It is not a problem if one of these statements is not relevant to the current record, but if another language is used, it should be defined.
-```
+```xml
  <langUsage>
     <language ident="en">English</language>
     <language ident="it">Italian</language>
@@ -959,7 +959,7 @@ the values of `@ident` here are restricted, so you should not be able to add e.g
 It is very important, at the end of each section of work of improvement of a record to record a `change`in the `revisionDesc` element of the `teiHeader`.
 In the attribute `@who` enter your id, in the `@when` enter the date of the change, in the format YYYY-MM-DD. Inside the element, briefly describe the changes you have made.
 
-```
+```xml
 <revisionDesc>
    <change when="2010-12-04">registered</change>
    <change who="DN" when="2015-09-11T19:18:15.444Z">last edited</change>
@@ -996,7 +996,7 @@ than in `locus` together with the other attributes add again the `@facs` contain
 TEI records are for **Text** encoding. We record in Manuscripts records the Transcription of the text on the catalogued manuscript, when available, whilst the edited text or the theoretical structure of it should be recorded into the Work Entity. 
 Text is entered in the `body` of a TEI file. Each text part should be contained into a `div`. `div`s should always be well nested one into the other. These will always take a `@subtype='textpart'` and a `@subtype` with the desired value. There should always be also a @n identifying for example chapter 3 as well as a `@corresp` pointing to the appropriate `msPart` or `msItem` 
 
-````
+````xml
 
 <div type="textpart" subtype="chapter" n="7" corresp="#ms_i3" xml:id="chapter7" xml:lang="gez">
     <ab>
