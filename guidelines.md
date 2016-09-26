@@ -151,7 +151,8 @@ When adding records to the Zotero Group Library, please follow the simple princi
 
 ## Referencing the manuscript
 `locus` element can be used almost everywhere to indicate the physical location of an item. It contains always the two attributes `@from` and `to`. Please do not use other numbering systems or spaces within these attributes. 
-    <locus from=“5ra" to="43vb"/>
+    
+<locus from=“5ra" to="43vb"/>
 
 When a line number is given, use also `@n`. A list of individual references at page level (without line indication) can be given in a single `layout` with a `@target`
 
@@ -226,7 +227,7 @@ This means that for manuscripts made of only one part we will use only `msDesc` 
 ### Identifiers
 Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (respectively p, i or f) and a progressive number. For nested msParts numeration should restart and use a full stop for the second level.
 
-```
+```xml
 <msDesc xml:id="ms">
   <msIdentifier>
      <repository ref="INS0030Addaqaharsi"/>
@@ -258,7 +259,7 @@ Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (res
 
 `msItem`s will have an id formed of the msPart, underscore and the item id, like `p.1.1_i1` 
 
-```
+```xml
 <msPart xml:id="p1.1">
   <msIdentifier>
     <idno>  </idno>
@@ -286,7 +287,7 @@ Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (res
 #### More than one identifier for a manuscript or a part of manuscript
 If there are other possible identifiers, add them with the following elements Inside msIdentifier
                   
-```   
+```xml   
   <altIdentifier>
      <repository ref="INS00000030Addaqaharsi"></repository> 
      <idno>XX0000</idno>
@@ -306,7 +307,7 @@ The description of the manuscript part is contained in [`physDesc`](guidelines#d
 
 The contents of each manuscript part should be given into the smallest possible unit (`msPart`) to which they refer to, into an `msContent`, but they can be added at any level in a hierarchy of parts. 
 
-```
+```xml
 <msContents>
     <summary>
        I) Gädlä Kiros (fols. 5ra-43rb)
@@ -334,7 +335,7 @@ The contents of each manuscript part should be given into the smallest possible 
 
 ##### msItem
 `msItem` will hold information about contents of the manuscript.
-```
+```xml
  <msItem xml:id=“p1_i5”>
      <textLang mainLang="gez">Ge'ez</textLang>
      <locus from="1ra" to="182vb">1ra-182vb</locus>
@@ -357,7 +358,7 @@ The contents of each manuscript part should be given into the smallest possible 
 ```
 If the text of an incipit, explicit, or addition which is quoted in the catalogue record contains text in verse, do use `lb` with a progressive number in @n for each line.
 
-````
+````xml
 <incipit xml:lang="gez">
     <lb n="1"/>ኦእግዚአብሔር ፡ ጥበበ ፡ ጠቢባን ፡ ከሃሊ ።
     <lb n="2"/> እስከ ፡ ለዓለም ፡ እምጥንት ፡ እንተ ፡ ኢትበሊ ።
