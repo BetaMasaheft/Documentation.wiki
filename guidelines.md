@@ -983,12 +983,26 @@ than in `locus` together with the other attributes add again the `@facs` contain
 
 
 
-## Further clarification
-
-### on `@corresp` and `@ref`
+### `@corresp` and `@ref`
 
 * if you point to an internal id, use #
 * if you point to an external id don't use #. That is why `witness`does not take that, as `@active`, `@passive` and `@mutual` inside `relation` should not. In fact you want to be able to point to ids within the records you are pointing to.
+
+### certainty
+
+TEI can express much more precisely where the uncertainty about a certain information provided is using the element certainty.
+
+````xml
+     <title type="Complete" ref="LIT1716Kidanz"><certainty locus="value" match="../@type" cert="low"></title>
+````
+
+instead of
+
+````xml
+     <title type="Complete" cert="low" ref="LIT1716Kidanz"/>
+`````
+
+will express that the uncertainty is about the completeness of the work referenced, not about the work generally.
 
 
 ## Text Encoding
