@@ -1003,7 +1003,7 @@ instead of
 `````
 
 will express that the uncertainty is about the completeness of the work referenced, not about the work generally.
-
+Please refer to the TEI guidelines for further guidance and example of how to use this element.
 
 ## Text Encoding
 
