@@ -719,6 +719,7 @@ Inside `handNote` you can also list abbreviations
 Available values of `@types` for decorations are
 * frame
 * miniature
+* engraving
 
 Include always a `locus[@target]` to identify the position of the drawing.
 
