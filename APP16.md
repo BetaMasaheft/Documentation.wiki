@@ -2,6 +2,10 @@
 
 ## Description
 
+available texts for encoding
+
+https://creator.zoho.com/comstudies/ethiopictexts/#View:Texts_Report
+
 ## Notes
 
 ## Implementation
