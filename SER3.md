@@ -23,4 +23,7 @@ test on Collation quires
 ## Prerequisites
 image server, image metadata serialization for presentation api 2.1
 
+
+## progress
+at the moment images are served by exist directly and access is controlled in the controller.
 [back to list](spec)
