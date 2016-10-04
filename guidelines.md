@@ -23,6 +23,7 @@ You can also test view what you have encoded following the instruction for a [ba
 * [Manuscript Structure](#manuscript-structure)
 * [Text](#text-encoding)
 * [Transcriptions](#text-transcription)
+* [See also](#see-also)
 
 
 ***
@@ -1186,3 +1187,9 @@ Ambiguities:
 * Ha (or ha) > Ha / Hā(or ha / hā) depending on the order
 * Ḥa (or ḥa) > Ḥa / Ḥā (or ḥa / ḥā) depending on the order
 * Ḫa (or ḫa) > Ḫa / Ḫā (or ḫa / ḫā) depending on the order
+
+
+##See also
+* http://mycms-vs03.rrz.uni-hamburg.de/domlib/content/main/manuscript/manuscript.xml
+* http://eap.bl.uk/database/results.a4d?projID=EAP704;r=41
+* https://www.vhmml.org/
