@@ -1193,3 +1193,4 @@ Ambiguities:
 * http://mycms-vs03.rrz.uni-hamburg.de/domlib/content/main/manuscript/manuscript.xml
 * http://eap.bl.uk/database/results.a4d?projID=EAP704;r=41
 * https://www.vhmml.org/
+* http://www.tau.ac.il/~hacohen/Biblia.html
