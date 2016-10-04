@@ -140,7 +140,7 @@ As usual all elements can take a `@xml:lang`.
 A template with comments for a person description is available [here](https://github.com/SChAth/schema/blob/master/modelfilePerson.xml)
 
 ## Groups
-For distinct groups of people as an abstract notion (so a "specific group of monks", but not "friary" or "family") we use a record in TEI which is the same as that for a person, but contains a `persongrp` in the listPerson, with the persNames of the group. Relations should than be used to provide evidence for members of this group, which can be fixed or flexible.
+For distinct groups of people as an abstract notion (so a "specific group of monks", but not "friary" or "family") we use a record in TEI which is the same as that for a person, but contains a `persongrp` in the listPerson, with the persNames of the group. Relations should then be used to provide evidence for members of this group, which can be fixed or flexible.
 
 ````
 <listPerson>
