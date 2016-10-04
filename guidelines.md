@@ -719,6 +719,28 @@ Inside `handNote` you can also list abbreviations
 Available values of `@types` for decorations are
 * frame
 * miniature
+* band
+* punctuation
+* drawing
+* border
+* diagram
+* frieze
+* illustration
+* initial
+* map
+* marginal
+* mixed
+* other
+* ornamentation
+* paratext
+* printmark
+* publishmark
+* rubrication
+* secondary
+* tooling
+* unspecified
+* unwan
+* vignette
 * engraving
 
 Include always a `locus[@target]` to identify the position of the drawing.
