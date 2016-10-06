@@ -899,8 +899,12 @@ If a precise date is know, please use `@when` instead of `@notBefore` and `@notA
 
 If the date is documented in the manuscript add `@evidence='internal-date'`. you can also use this attribute in a `date` element , e.g. marking up the colophon text.
 
-Please, note that within such a description all entities can be annotated, for example with a `date` for each of those mentioned. If marking up a sentence, there is no need to remove the names as they are formulated in the text, just mark them up with a `@ref`.
+Please, note that almost anywhere text can be annotated, for example with a `date` element which can take the same attributes as described above. If marking up a sentence, for example "in the early 1920s-1930s" there is no need to remove the text just mark it up, as there is no way to consistently output all options for a date value. 
 
+````xml
+in the <date from="1620" precision="low" to="1635">1620s - early 1630s</date>
+
+````
  
 ***
 ## Additional 
