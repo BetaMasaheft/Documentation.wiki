@@ -163,6 +163,6 @@ For distinct groups of people as an abstract notion (so a "specific group of mon
      </listRelation>
 </listPerson>
 ````
-Members of the group should have a relation saws:isMemberOf linking to the group record
+Members of the group should have a relation saws:isMemberOf linking to the group record. This is valid for example for monks belonging to the orders of Takla Hāymānot, Sāmuʾel of Waldəbbā or ʾEwosṭātewos.
 
 [guidelines](guidelines)
