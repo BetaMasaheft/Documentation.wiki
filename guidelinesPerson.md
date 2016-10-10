@@ -163,5 +163,6 @@ For distinct groups of people as an abstract notion (so a "specific group of mon
      </listRelation>
 </listPerson>
 ````
+Members of the group should have a relation saws:isMemberOf linking to the group record
 
 [guidelines](guidelines)
