@@ -78,15 +78,15 @@ The title should be intended as a generic title for this manuscript record, whic
 ## References
 Any `@xml:id` within the file can be pointed to with an element `ref` with a `@target` attribute. oXygen will not let you enter a double id, and will pull up a list of `@xml:id` when you attempt to enter `@target` or `@corresp`
 
-    <ref target=“#p1”/>
+    <ref target="#p1"/>
 
 This example will point to the `msPart` with `@xml:id=‘p1’`. I the preview you will see it as ’n. p1’ with a link to the point in the resource you are speaking of. You can also use this to mark up a value, e.g.
     
-    this happens also in <ref target=“#q14”>the final quire</ref>
+    this happens also in <ref target="#q14">the final quire</ref>
 
 this will preserve your text. However, please note that multiple references will be splitted in several links, so having something like
 
-    this happens also in <ref target=“#q14 #q15”>the final quires</ref>
+    this happens also in <ref target="#q14 #q15">the final quires</ref>
 
 will not return the text in the element but the values of the targets.
 
@@ -99,7 +99,7 @@ If you want to refer to another entity in the project but you don’t want to ma
 
 In `@corresp` don’t start with a `#` but use it if you are referring to a specific part of the quoted manuscript.
 
-    This manuscript is in the same hand as <ref type=“hand” corresp="ESap002#h2”/>
+    This manuscript is in the same hand as <ref type="hand" corresp="ESap002#h2"/>
 
 Please specify the `@type` for each reference. The values of type are 
 
@@ -180,7 +180,7 @@ Throughout the document `placeName` and `persName` will take a `@ref` containing
 
 `title` takes a `@ref` as well, pointing to the work id, which will contain the standard edition of the text.
 
-     <title ref=“LIT1013ActaSa”>
+     <title ref="LIT1013ActaSa">
 
 Variant titles, translations of the title, etc. will be contained in the [file for that work](guidelinesWork).
 
