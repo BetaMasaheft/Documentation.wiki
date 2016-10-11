@@ -169,3 +169,4 @@
 | [DAT24](DAT24)| Classical Text Editor TEI export | Team | 1||
 | [DAT25](DAT25)| Import Taxonomies from myCore | Team | 1|DONE|
 | [DAT26](DAT26)| Automatic update of Translitterations | Team | 5|DONE|
+| [DAT27](DAT27)| CIDOC Serialization | Team | 5||
