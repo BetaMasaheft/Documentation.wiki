@@ -10,7 +10,8 @@
 | [WFL5](WFL5)| Post processing of entered Data | Dev | 1|PROGRESS|
 | [WFL6](WFL6)| Workflow description | Team | 1|DONE|
 | [WFL7](WFL7)| Test Transformation for non XML content check | Team | 1|DONE|
-| [WFL8](WFL8)| Unified combining OpenType Font | Team | 1|DONE|
+| [WFL8](WFL8)| Unified combining OpenType Font | Team | 1|PROGRESS|
+| [WFL9](WFL9)| Editing for guest users (collaboration) | Guest | 4||
 
 
 # Application requirements
