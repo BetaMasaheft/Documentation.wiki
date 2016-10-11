@@ -14,6 +14,7 @@ For example. If the Work A has four versions 1, 2, 3 and 4, 1 being a short vers
 
 A further example: a text which is made of parts which can occur in different orders within different manuscripts. This will have 1 Work record, describing the ideal or majoritarian, or standard sequence, while each witness (Manuscript) will contain the specific order of the parts in it. 
 
+Create a new record for every different version, recensions, etc. and then express the diverse relations between the records with relation elements. This should be clearer and leave space for more differing opinions than to try to express the relations within one single record.
 
 
 ## Title
