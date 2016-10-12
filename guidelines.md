@@ -558,7 +558,19 @@ To notate singletons and stubs, please use the following pattern as in Ethio-Spa
 
     6, stub after 3
 
-where the number before the comma is the folio number of the singleton. During preview, this will be analyzed to produce diagrams of each quire and formula notations.
+Added leaves, where no stub is visible might be recorded as 
+
+    1, no stub
+
+where the number before the comma is the folio number of the singleton. 
+
+Also, you can use with care for consistence the following values
+
+    3 replaced, 4 missing, 5 missing, 6 replaced, 9 added 
+
+During preview, this will be analyzed to produce diagrams of each quire and formula notations.
+
+Sometimes you might need to describe the position of a quire using `locus` elements. please, do this in a note, as the locus element is here reserved for the quire extent.
 
 Different numerations of quires are encoded as follows
 ````xml
