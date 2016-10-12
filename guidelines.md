@@ -572,6 +572,26 @@ During preview, this will be analyzed to produce diagrams of each quire and form
 
 Sometimes you might need to describe the position of a quire using `locus` elements. please, do this in a note, as the locus element is here reserved for the quire extent.
 
+When a Quire and not just a leaf is added into another quire at some point, you can follow this example
+
+
+````xml
+<item xml:id="q11" rend="withInsertion" corresp="#q12">
+     <dim unit="leaf">4</dim>
+      <locus from="92r" to="99v"/>
+       X (<note>between <locus target="#94">94v</locus>
+       and <locus target="#99"> 99r</locus>: <ref target="#q12">the
+     second codicological unit</ref></note>) 
+</item>
+<item xml:id="q12" rend="inserted"  corresp="#q11">
+     <dim unit="leaf">4</dim>
+    <locus from="95" to="98"/>
+    XI (s.l.: 2, stub after 4; 1, stub after 4)
+</item>
+````
+
+Here @rend is used in `quire`s and takes two values (free), "inserted in" or "with insertion". The value of the `locus` in the item, needs to have the extremes of the quire, as in `<locus from="92r" to="99v"/>` this remains true, and is then clarified in the note as necessary. You can use `@corresp` to express the linked quire. This assumes that the two quires are described separately and that they are put in some order. You might also decide to put the inserted quire at the end of your list, then using `@corresp` is very important.
+
 Different numerations of quires are encoded as follows
 ````xml
 <item xml:id="q26" n="25"> <num value="20">፳</num> <dim unit="leaf">8</dim> <locus from="195r" to="202v"/> </item>
