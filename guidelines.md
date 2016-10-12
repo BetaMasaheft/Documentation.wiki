@@ -568,7 +568,7 @@ Also, you can use with care for consistence the following values
 
     3 replaced, 4 missing, 5 missing, 6 replaced, 9 added 
 
-During preview, this will be analyzed to produce diagrams of each quire and formula notations.
+During preview, this will be analyzed to produce diagrams of each quire and formula notations. Added leaves are shown with hyphens, stubs are not shown, replaced leaves are dot-hyphen lines.
 
 Sometimes you might need to describe the position of a quire using `locus` elements. please, do this in a note, as the locus element is here reserved for the quire extent.
 
