@@ -953,6 +953,8 @@ To specify important people related to the manuscript we will use a `particDesc`
 * other
 * ...
 
+Here it is enough to enumerate the scribe, owner, donor and patron, not everyone mentioned in the manuscript.
+
 ```xml
 <particDesc>
  <listPerson>
