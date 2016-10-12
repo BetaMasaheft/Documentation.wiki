@@ -357,15 +357,22 @@ The contents of each manuscript part should be given into the smallest possible 
 </msItem>
 
 ```
+One msItem can have more than one locus, for instance in composite mss:
+
+````xml
+<msItem xml:id="p1_i8">
+<locus from="94v" to="105"/>
+ <locus from="107"/>
+````
 If the text of an incipit, explicit, or addition which is quoted in the catalogue record contains text in verse, do use `lb` with a progressive number in @n for each line.
 
 ````xml
 <incipit xml:lang="gez">
-    <lb n="1"/>ኦእግዚአብሔር ፡ ጥበበ ፡ ጠቢባን ፡ ከሃሊ ።
-    <lb n="2"/> እስከ ፡ ለዓለም ፡ እምጥንት ፡ እንተ ፡ ኢትበሊ ።
-    <lb n="3"/> ድኩመ ፡ ሕሊና ፡ ገብርከ ፡ ወፈራሃ ፡ ልብ ፡ ኢተሃባሊ ።
-    <lb n="4"/> እስመ ፡ ኀቤከ ፡ እግዚኦ ፡ ጸሎተ ፡ አድኅኖ ፡ እጼሊ ።
-    <lb n="5"/>  አድኅነኒ ፡ አድኅነኒ ፡ እምኵሉ ፡ ቀታሊ ።
+    <lb n="1"/>ኦእግዚአብሔር፡ ጥበበ፡ ጠቢባን፡ ከሃሊ።
+    <lb n="2"/> እስከ፡ ለዓለም፡ እምጥንት፡ እንተ፡ ኢትበሊ።
+    <lb n="3"/> ድኩመ፡ ሕሊና፡ ገብርከ፡ ወፈራሃ፡ ልብ፡ ኢተሃባሊ።
+    <lb n="4"/> እስመ፡ ኀቤከ፡ እግዚኦ፡ ጸሎተ፡ አድኅኖ፡ እጼሊ።
+    <lb n="5"/>  አድኅነኒ፡ አድኅነኒ፡ እምኵሉ፡ ቀታሊ።
 </incipit>
 ````
 ###### Title
