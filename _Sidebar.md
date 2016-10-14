@@ -24,3 +24,4 @@
     * [miniMSS](minimss)
     * [Authority files](taxonomies)
 * [Boilerplate](Ideas)
+* [Bibliography principles](zoteroguidelines)
