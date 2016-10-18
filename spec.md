@@ -93,8 +93,6 @@
 | [NAV7](NAV7)| People Browsing | Generic | 1|Progress|
 | [NAV8](NAV8)| People List View (Onomasticon) | Generic | 1|Progress|
 | [NAV9a](NAV9a)| Person Record View | Generic | 1|Progress|
-| [NAV9b](NAV9b)| Donor Record View | Generic | 1||
-| [NAV9c](NAV9c)| Copist Record View | Generic | 1||
 | [NAV10](NAV10)| Images Browsing | Generic | 1||
 | [NAV11](NAV11)| Images List View | Generic | 1||
 | [NAV12](NAV12)| Image Record View | Generic | 1|Progress|
@@ -130,15 +128,15 @@
 | [GUI4](GUI4)| Navigation | Generic | 1||
 | [GUI5](GUI5)| Data Entry | Team | 1||
 | [GUI6](GUI6)| Project specific Map Layers | Generic | 5|DONE|
-| [GUI7](GUI7)| Mouse Over Named Entity popups | Generic | 1||
+| [GUI7](GUI7)| Mouse Over Named Entity popups | Generic | 1|PROGRESS|
 | [GUI8](GUI8)| Visualize parallel versions of complex works | Generic | 1||
-| [GUI9](GUI9)| General Timeline | Generic | 1||
-| [GUI10](GUI10)| Images Viewer | Generic | 1||
-| [GUI11](GUI11)| Map Viewer | Generic | 1||
+| [GUI9](GUI9)| General Timeline | Generic | 1|DONE|
+| [GUI10](GUI10)| Images Viewer | Generic | 1|PROGRESS|
+| [GUI11](GUI11)| Map Viewer | Generic | 1|DONE|
 | [GUI12](GUI12)| Add Ludulfus and TITUS for use in exist-db css | Team | 3||
 | [GUI13](GUI13)| Use numeric values only for Display of ids and urls | Team | 3|DONE|
 | [GUI14](GUI14)| Manuscript Viewer | Generic | 1|PROGRESS|
-| [GUI15](GUI15)| Collation Viewer | Generic | 1||
+| [GUI15](GUI15)| Collation Viewer | Generic | 1|DONE|
 
 ## Data Management
 
