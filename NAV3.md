@@ -8,6 +8,30 @@ for distinct msParts it would be better to structure the description in Codicolo
 
 ## Notes
 
+we need to work on an example to render the stratigraphy of a manuscript based on the description.
+
+The description should be done in `history` within the `msDesc`, `msPart` or `msFrag` as appropriate and make proper use of `provenance` `acquisition` and `origin` whereas the information available which does not belong there could be provided in `summary`.  This should be then visualized as a stratigraphy based on dates e.g.
+
+each of these could have a simple @n and/or @xml:id identifying the stratigraphic sequence when possible
+this could be visualized using the numbering of the strata in a schematic way, e.g. as follows.
+
+| str. 1 (date) | str. 2 | str. 3  | str. 4  | str. 5 (date)  |
+|---|---|---|---|---|
+| p1.1 was written by h2  | h3 added a5  |   |   |   |
+|  p.1.2 was written by h1   |   |   |   | h5 added a2 and deleted i2 to replace it with a3  |
+|   |   | p.2 was written by h3  | h4 corrected p.2 with interlinear notes  |   |
+
+
+at COMSt conference Andrist has presented this StruViMan tool which could do something similar and will be open access. more info needed!
+
+distinguish production and circulation units in visualization. this needs to be coded in the history pointing to the described items. grouping the units. needs explicit description of the UniCirc?
+````xml
+<uniCirc n="1" corresp="p1.1">
+<uniProd n="1" corresp="p1.1.">
+</uniProd>
+</uniCirc>
+````
+would it work? needs to be defined as TEI extension for Synthax du codex encoding?
 ## Implementation
 
 
