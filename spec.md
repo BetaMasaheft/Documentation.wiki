@@ -129,7 +129,7 @@
 | [GUI3](GUI3)| Index | Generic | 1||
 | [GUI4](GUI4)| Navigation | Generic | 1||
 | [GUI5](GUI5)| Data Entry | Team | 1||
-| [GUI6](GUI6)| Project specific Map Layers | Generic | 5||
+| [GUI6](GUI6)| Project specific Map Layers | Generic | 5|DONE|
 | [GUI7](GUI7)| Mouse Over Named Entity popups | Generic | 1||
 | [GUI8](GUI8)| Visualize parallel versions of complex works | Generic | 1||
 | [GUI9](GUI9)| General Timeline | Generic | 1||
