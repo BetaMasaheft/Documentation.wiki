@@ -1,5 +1,11 @@
 A few ideas to initiate project
 
+# terminology and ids should follow a proper terminology
+Gumbert 2004 ?
+Andrist 2013 ?
+
+RBMS ?
+
 # Frameworks
 1. eXist DB
 2. Django
