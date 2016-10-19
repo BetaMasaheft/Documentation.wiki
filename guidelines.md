@@ -1077,7 +1077,7 @@ Please refer to the TEI guidelines for further guidance and example of how to us
 ## Text Encoding
 
 TEI records are for **Text** encoding. We record in Manuscripts records the Transcription of the text on the catalogued manuscript, when available, whilst the edited text or the theoretical structure of it should be recorded into the Work Entity. 
-Text is entered in the `body` of a TEI file. Each text part should be contained into a `div`. `div`s should always be well nested one into the other. These will always take a `@subtype='textpart'` and a `@subtype` with the desired value. There should always be also a @n identifying for example chapter 3 as well as a `@corresp` pointing to the appropriate `msPart` or `msItem` 
+Text is entered in the `body` of a TEI file under into a `div[@type='edition']` . Each text part should be contained into a `div`. `div`s should always be well nested one into the other. These will always take a `@subtype='textpart'` and a `@subtype` with the desired value. There should always be also a @n identifying for example chapter 3 as well as a `@corresp` pointing to the appropriate `msPart` or `msItem` 
 
 ````xml
 
