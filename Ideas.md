@@ -2,9 +2,10 @@ A few ideas to initiate project
 
 # terminology and ids should follow a proper terminology
 Gumbert 2004 ?
-Andrist 2013 ?
-
+Andrist et al. 2013 ?
 RBMS ?
+vHMML lexicon? https://www.vhmml.org/lexicon
+
 
 # Frameworks
 1. eXist DB
@@ -13,7 +14,6 @@ RBMS ?
 
 ## import and export
 * EMML
-* geoJson
 * CIDOC-CRM
 
 
