@@ -2,6 +2,10 @@
 
 ## Description
 
+This is now implemented. 
+A call to bm/tei/ID.xml returns a TEI file with the data described below.
+A call to bm/ID.xml returns the source TEI from REST.
+
 Data is entered witha a template or a form in a simplified form to speed up the process and transformed before going to production with several standard information.
 
 ## Notes
