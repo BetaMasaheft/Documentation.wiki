@@ -4,7 +4,7 @@ Coordinates are used to display the place on a map and can be obtained from open
 
 It can be expanded with much more information, following TEI guidelines for [`place`](http://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-person.html)
 
-```
+```xml
 <text>
       <body>
          <listPlace>
@@ -38,7 +38,7 @@ Please, refer to Institution below for geo location and administrative location.
 ***
 For Institutions where manuscripts are preserved, some more information is required.
 Please, note the `@subtype=‘institution’`.
-```
+```xml
 <listPlace>
             <place type="church dabr" subtype="institution">
                <placeName xml:id="n1" xml:lang="gez">ዓደቃሐርሲ፡ ጰራቅሊጦስ፡</placeName>
@@ -74,7 +74,7 @@ Please, note the `@subtype=‘institution’`.
 
 If you want to give other administrative location information, use `settlement`. One settlement for each set of information, but only one if there is only one set. Please do not remove text if it is there, simply mark it up as in the following example. If you are adding info and you want to do it more quickly you can also enter only empty `placeName`s withe corresp and type. 
 
-````
+````xml
 <country ref="LOC3010Ethiop"/>
 <region ref="LOC5932Tegray"/>
 <settlement when="2009-11-16">wäräda <placeName ref="LOC1564ASbiW" type="waradā">ʾAṣbi Wänbärta</placeName>, 
@@ -83,8 +83,29 @@ If you want to give other administrative location information, use `settlement`.
 
 ````
 
+a full example of how to encode the various possible placeNames is the following
+
+````xml
+<placeName xml:id="n1" xml:lang="am">አክሱም፡ ጽዮን፡</placeName>
+<placeName corresp="#n1" xml:lang="am" type="normalized">ʾAksum Ṣǝyon</placeName>
+<placeName xml:id="n2" xml:lang="gez" type="alt">ማርያም፡ ጽዮን፡</placeName>
+<placeName corresp="#n2" xml:lang="gez" type="normalized">Māryām Ṣǝyon</placeName>
+<placeName corresp="#n2" xml:lang="en">Mary of Zion</placeName>
+<placeName xml:id="n3" xml:lang="gez" type="alt">ገበዘ፡ ጽዮን፡</placeName>
+<placeName corresp="#n3" xml:lang="gez" type="normalized">Gabaza Ṣǝyon</placeName>
+<country ref="LOC3010Ethiop"/>
+<region notBefore="1991" type="RegionalState" ref="LOC5932Tegray"/>
+<region notAfter="1974" type="Province" ref="LOC6556Tegre"/>
+`````
+
+On referring to places, please look carefully for available records. e.g.:
+- LOC6569Tegray (Tǝgrāy historical province) vs LOC5932Tegray (contemporary regional state)
+- LOC6568Amhara (ʾAmhārā historical province) vs LOC1426Amhara (contemporary regional state)
+- LOC3577Gondar (Gondar town) vs LOC6554GondarineK (Gondarine Kingdom) 
+
+
 For tabots please use an `ab[@type='tabot’]` including the number of the tabots and persNames[@type='tabot'] for each of the dedicatory persons. Avoid using @type for other persons mentioned in the texts.
-````
+````xml
 <ab type="tabot">
    <measure quantity="4"/>
    Tabots of <persName ref="PRS3249Cyriacus" type="tabot">Qirqos</persName>, <persName 
