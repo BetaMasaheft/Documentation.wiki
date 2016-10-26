@@ -121,6 +121,12 @@ Please specify the `@type` for each reference. The values of type are
 
 To link to a manuscript in vHMML, please, use the provided permalink in the metadata.
 
+     <ref type="mss" corresp="https://w3id.org/vhmml/readingRoom/view/133001">
+
+For citations, like Matthew 14, 3 use ref with a @cRef containing the urn which you can get from perseus catalogue searching for the passage.
+
+     <ref cRef="urn:cts:greekLit:tlg0031.tlg001.perseus-grc1:14.3">Matthew 14, 3</ref> 
+
 ***
 ## Bibliographic References
 
@@ -166,6 +172,12 @@ Please DO NOT use unknow as a value for any of this attributes. Simply do not en
 NOT `<locus from="20r" to="unknown"/>`
 
 ***
+
+## language
+
+The TEI file is in english. Please, make sure you use `@xml:lang` with the appropriate value for each element containing text in a different language. If the content of the element is mixed, please, use `foreign`
+     
+     <p> <foreign xml:lang="gez">ሄሮድያዳ፡</foreign> <foreign xml:lang="grc">Ἡροδιάδα</foreign> </p>
 
 ## Named Entities and authority lists
 
