@@ -3,6 +3,13 @@
 ## Description
 user can click on map to see institutions and manuscripts there preserved.
 
+as here, with search extension
+
+http://maximromanov.github.io/projects/althurayya_01/
+
+add also heatmap
+
+
 ## Notes
 We have three sets of informations about places
 * institutions
