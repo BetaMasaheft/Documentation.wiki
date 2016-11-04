@@ -4,7 +4,7 @@ This record contains information about a single individual, including names, occ
 
 It can be expanded with much more information, following TEI guidelines for [`person`](http://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-person.html)
 
-```
+```xml
 <text>
       <body>
          <listPerson>
@@ -18,7 +18,7 @@ It can be expanded with much more information, following TEI guidelines for [`pe
                <occupation type="ecclesiastic">monk</occupation>
                <birth></birth>
                <death>1471</death>
-               <floruit>1390-1471</floruit>
+               <floruit notBefore="1390" notAfter="1471">1390-1471</floruit>
                <residence>
                   <placeName ref="LOC2331DabraQ">Däbrä Qäʿat</placeName>
                </residence>
@@ -68,7 +68,7 @@ For Saints you might wish to record the commemoration dates. Please follow this 
 ## Epithet
 Epithet should be recorded as `addName[@type='epithet']` and should have their `@xml:id` with a chosen value. Please, if there is a likelihood that such epithet, e.g. "Saviour of the World" is used as such, do copy the id also in the google spreadsheet for quick reference. The assuming the xml:id is in this case "SaviourOfTheWorld" id to be copied there will be the like PRS5684JesusCh#SaviourOfTheWorld 
 
-````
+````xml
 <persName xml:lang="gez" xml:id="n1">ኢየሱስ፡ ክርስቶስ፡</persName>
 <persName xml:lang="gez" type="normalized" corresp="#n1">Iyasus Krǝstos</persName>
 <persName xml:lang="gez" type="alt" xml:id="n2">ክርስቶስ፡</persName>
@@ -118,7 +118,7 @@ also for `faith`you will find a list of values for `@type`
 ## VIAF
 please, always add the VIAF id, when known, using a @sameAs in the `person` element
 
-````
+````xml
 <person sex="1" sameAs="http://viaf.org/viaf/44281777">
 <persName xml:lang="gez" xml:id="n1">ኢየሱስ፡ ክርስቶስ፡</persName>
 ````
@@ -142,7 +142,7 @@ A template with comments for a person description is available [here](https://gi
 ## Groups
 For distinct groups of people as an abstract notion (so a "specific group of monks", but not "friary" or "family") we use a record in TEI which is the same as that for a person, but contains a `persongrp` in the listPerson, with the persNames of the group. Relations should then be used to provide evidence for members of this group, which can be fixed or flexible.
 
-````
+````xml
 <listPerson>
    <personGrp>
       <persName xml:lang="gez" xml:id="n1">ሥላሴ፡</persName>
