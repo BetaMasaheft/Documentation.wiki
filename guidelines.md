@@ -1040,6 +1040,11 @@ Here it is enough to enumerate the scribe, owner, donor and patron, not everyone
  </listPerson>
 </particDesc>
 ```
+
+You can also be more precise and assign a @corresp to the `persName` if for example a person has commissioned only a specific part.
+```xml
+  <person><persName role="patron" ref="PRS9170TaklaIy" corresp="#p1"/></person>
+```
 ***
 ### Keywords
 These keywords are used for the whole record. You can either point use the value provided for `@key` from the [Subject Taxonomy](https://github.com/SChAth/Authority-Files/blob/master/subject.xml) for these or enter a `term` with the desired keyword.
