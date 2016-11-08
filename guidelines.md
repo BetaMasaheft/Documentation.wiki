@@ -231,6 +231,17 @@ Information about a place should be entered in the TEI record for that person fo
 
 Information about a person should be entered in the TEI record for that person following the [guidelines for a Person entity](guidelinesPerson).
 
+If possible, persNames should take a `@role` where relevant in the description, and then don't need to be listed again in `<listPers>`:
+
+```xml
+<item xml:id="e1">
+<locus target="#60v #143r #144r #152v #167v #171r #173r #189v #192r #234r #255r"/> 
+<desc>The names of the owner <persName role="owner" ref="PRS11297ZenaG"/> and his wife <persName ref="PRS11298SeyonM"/> are mentioned several times.</desc>
+</item>
+```
+
+If there is no sensible place within the description, then the information on the role can also be encoded in `<listPers>` in `particDesc`.
+
    > IF YOU CHANGE AN ID, YOU SHOULD ALSO MAKE SURE TO UPDATE ANY REFERENCE IN ANY FILE WHICH ALREADY CONTAINS IT    
 
 ***
@@ -1012,13 +1023,13 @@ Here the `msDesc` or `msPart` ends. Check that all is well nested and that all e
 ## Profile Description
 
 ### People
-To specify important people related to the manuscript we will use a `particDesc` with a list of pointers to names with a specific role. Allowed value of role here are
+Important people related to the manuscript can be listed in `particDesc` with a list of pointers to names with a specific role. Allowed value of role here are
 * donor
 * scribe
 * other
 * ...
 
-Here it is enough to enumerate the scribe, owner, donor and patron, not everyone mentioned in the manuscript.
+Here it is enough to enumerate the scribe, owner, donor and patron, not everyone mentioned in the manuscript. If this information has already been stated elswhere in the description - which is preferable - it doesn't need to be repeated.
 
 ```xml
 <particDesc>
