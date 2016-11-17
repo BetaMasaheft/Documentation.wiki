@@ -179,6 +179,10 @@ The TEI file is in english. Please, make sure you use `@xml:lang` with the appro
      
      <p> <foreign xml:lang="gez">ሄሮድያዳ፡</foreign> <foreign xml:lang="grc">Ἡροδιάδα</foreign> </p>
 
+`foreign` should also be used for transliterated words:
+
+`<p> <foreign xml:lang="gez">salām</foreign> </p>`
+
 ## Named Entities and authority lists
 
 Throughout the document `placeName` and `persName` will take a `@ref` containing the `xml:id` of the place in the authority file. 
