@@ -1267,7 +1267,7 @@ Prepositions are always separated by the following word by a hyphen. In the case
 
     kāhǝnāt wa-diyāqonāt 
 
-    Ba-Ḫāyla Mikāʾel and not Baḫāyla Mikāʾel
+    Ba-Ḫayla Mikāʾel and not Baḫayla Mikāʾel
 
 
 
