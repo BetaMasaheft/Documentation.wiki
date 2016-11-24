@@ -1101,7 +1101,7 @@ To link to an external set of images, use the `@facs` attribute. In `msDesc/msId
 
 A link to a digital copy of a manuscript can be added to the main identifier:
 
-`<idno facs="http://gallica.bnf.fr/ark:/12148/btv1b525067237">BnF Éthiopien 167</idno>`
+`<idno facs="http://gallica.bnf.fr/ark:/12148/btv1b52000460z/f1.image">BnF Éthiopien 150</idno>`
 
 then in `locus` together with the other attributes add again the `@facs` containing only the reference to the first page in the range indicated _exactly_ as it appears in the url for that page.
 
