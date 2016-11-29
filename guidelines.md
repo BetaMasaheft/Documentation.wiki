@@ -45,17 +45,17 @@ Remember, in contents put spaces only where you really want them. As much as you
 
 this  
 
-    <roleName type="title">aṣe</roleName>Galāwdewos 
+    <roleName type="title">ʾaṣe</roleName>Galāwdewos 
 
 will always return this result
 
-    aṣeGalāwdewos
+    ʾaṣeGalāwdewos
 
-if you want the space between aṣe and Galāwdewos or any other two words, please, remember to have it. On the other side, the following two are equal in XML
+if you want the space between ʾaṣe and Galāwdewos or any other two words, please, remember to have it. On the other side, the following two are equal in XML
 
-    <roleName type="title">aṣe</roleName>                   Galāwdewos
+    <roleName type="title">ʾaṣe</roleName>                   Galāwdewos
 
-    <roleName type="title">aṣe</roleName>
+    <roleName type="title">ʾaṣe</roleName>
     
     Galāwdewos
 
