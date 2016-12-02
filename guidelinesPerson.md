@@ -124,7 +124,7 @@ please, always add the VIAF id, when known, using a @sameAs in the `person` elem
 ````
 
 ## Dates
-If you want to give extremes of the date also in `@when` `@notBefore` `@notAfter` please follow [TEI guidelines for date](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/CO.html#CONADA). Do, please always give also the dating in the content of the element. 
+If you want to give extremes of the date also in `@when` `@notBefore` `@notAfter` please follow [TEI guidelines for date](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/CO.html#CONADA). It is not necessary to give the dating in the content of the element. 
 
 ## Relationships
 Each relationship should be listed separately in a `relation`. 
