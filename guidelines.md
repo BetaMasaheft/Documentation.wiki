@@ -93,9 +93,10 @@ will not return the text in the element but the values of the targets.
 You can also use `@target` to point to external resources. In this case, please enter the full url, including http. 
 
 If you are adding a reference, please simply mark it up using placeName, persName, etc.
-If you want to refer to another entity in the project but you don’t want to mark up the entity you can use `ref` with `@corresp` as follows. This is intended to be useful especially for pointing directly to a particular part of a manuscript description, e.g. a hand or a quire or a part.
+If you want to refer to another entity in the project but you don’t want to mark up the entity you can use `ref` with `@corresp` as follows. This is intended to be useful especially for pointing directly to a particular part of a manuscript description, e.g. a hand or a quire or a part. This should also be used to refer to specific works. 
 
     <ref type="mss" corresp="ESap001">AP-001</ref>
+    <ref type="work" corresp="LIT4018Mashafa"/>
 
 In `@corresp` don’t start with a `#` but use it if you are referring to a specific part of the quoted manuscript.
 
