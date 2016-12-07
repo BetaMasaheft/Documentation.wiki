@@ -427,7 +427,7 @@ If the text of an incipit, explicit, or addition which is quoted in the catalogu
 ###### Title
 `title` will point to a univocally identified work, for `msItem`s which correspond to an identifiable work or can be identified as a work. The id of the work in the authority list file will be given in a `@ref`
      
-      <title type=“complete” ref="LIT1468GadlaK">Gädlä Kiros</title>
+      <title type="complete" ref="LIT1468GadlaK">Gädlä Kiros</title>
 
 you can use `@type` to give information about the completeness of the text. Allowed values are
 * Complete
@@ -447,14 +447,14 @@ Within the text all TEI markup can be used to indicate mistakes, lacunas, editor
 
 
 ```xml
-<msItem xml:id=“p1_i5”>
+<msItem xml:id="p1_i5">
 …
- <msItem xml:id=“p1_i5.1”  class="content">
+ <msItem xml:id="p1_i5.1"  class="content">
        <locus from="1ra" to="2vb">fols. 1ra-2vb</locus>
        <title type="uniform" xml:lang="la">Index of the Statutes or Commandments (təˀəzazat) of the Apostles </title>
        <textLang mainLang="gez">Ge'ez</textLang>
 </msItem>
-<msItem xml:id="p1_i5.2”  class="content">
+<msItem xml:id="p1_i5.2"  class="content">
        <locus from="3ra" to="40vb">fols. 3ra-40vb</locus>
        <title type="uniform" xml:lang="la">Statutes or Commandments (təˀəzazat) of the Apostles </title>
        <textLang mainLang="gez">Ge'ez</textLang>
@@ -499,7 +499,7 @@ Within a `msItem` such relations and a description of them should be given withi
     <bibl></bibl>
     <relation name="saws:isRelatedTo" active="ESam002" passive="ESam003">
          <desc>It is always a nice idea to provide a description of this relations with a sentence or two.</desc>
-    <relation>
+    </relation>
 </listBibl>
 </filiation>
 ````
