@@ -1303,3 +1303,4 @@ Ambiguities:
 * http://eap.bl.uk/database/results.a4d?projID=EAP704;r=41
 * Virtual HMML https://www.vhmml.org/
 * http://www.tau.ac.il/~hacohen/Biblia.html
+* http://pudl.princeton.edu/objects/zc77sr50z
