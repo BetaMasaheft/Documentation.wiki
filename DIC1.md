@@ -1,0 +1,1 @@
+the search should ignore <i/> in the definition
