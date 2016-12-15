@@ -150,6 +150,7 @@ To provide a short summary of contents use the element `abstract` in  as in this
 
 ```` 
 The abstract can also mention the total number of words, which might be then marked up with a `measure[@type='words']` within the `abstract`. 
+Summaries given in catalogues can be copied here and edited.
 
 # Narrative Units
 
