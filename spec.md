@@ -58,7 +58,7 @@
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [ARC1](ARC1)| TEI editing schema | Team | 1|DONE|
-| [ARC2](ARC2)| IDs and URIs structure | Team | 1|PROGRESS|
+| [ARC2](ARC2)| IDs and URIs structure | Team | 1|DONE|
 | [ARC3](ARC3)| Models design | Team | 1|PROGRESS|
 | [ARC4](ARC4)| Validating Forms | Team | 1|Progress|
 | [ARC5](ARC5)| Alignment of Authority lists | Team | 3||
@@ -70,11 +70,11 @@
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [SRC1](SRC1)| Full Text Search (simple search) | General | 1|Progress|
-| [SRC2](SRC2)| Help menus for search | General | 4||
-| [SRC2](SRC2)| Ignore Diacritics | General | 4||
+| [SRC2](SRC2)| Help menus for search | General | 4|Done|
+| [SRC2](SRC2)| Ignore Diacritics | General | 4|Progress|
 | [SRC4](SRC4)| Advanced Search | General | 1|Progress|
-| [SRC5](SRC5)| Filter searches | General | 2||
-| [SRC6](SRC6)| Facets in results lists | General | 5||
+| [SRC5](SRC5)| Filter searches | General | 2|Done|
+| [SRC6](SRC6)| Facets in results lists | General | 5|Done|
 | [SRC7](SRC7)| Related Results | General | 3|PROGRESS|
 | [SRC8](SRC8)| Switch Keyboard for string search | General | 1||
 | [SRC9](SRC9)| Export Results list | General | 1||
@@ -84,38 +84,38 @@
 ### Browse (views)
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [NAV1](NAV1)| Catalogue Browsing | Generic | 1|PROGRESS|
-| [NAV2](NAV2)| Catalogue List View | Generic | 1|Progress|
-| [NAV3](NAV3)| Catalogue Record View | Generic | 1|Progress|
-| [NAV4](NAV4)| Places Browsing | Generic | 1|Progress|
-| [NAV5](NAV5)| Places List View (gazetteer) | Generic | 1|Progress|
-| [NAV6](NAV6)| Place Record View | Generic | 1|Progress|
-| [NAV7](NAV7)| People Browsing | Generic | 1|Progress|
-| [NAV8](NAV8)| People List View (Onomasticon) | Generic | 1|Progress|
-| [NAV9a](NAV9a)| Person Record View | Generic | 1|Progress|
+| [NAV1](NAV1)| Catalogue Browsing | Generic | 1|done|
+| [NAV2](NAV2)| Catalogue List View | Generic | 1|done|
+| [NAV3](NAV3)| Catalogue Record View | Generic | 1|done|
+| [NAV4](NAV4)| Places Browsing | Generic | 1|done|
+| [NAV5](NAV5)| Places List View (gazetteer) | Generic | 1|done|
+| [NAV6](NAV6)| Place Record View | Generic | 1|done|
+| [NAV7](NAV7)| People Browsing | Generic | 1|done|
+| [NAV8](NAV8)| People List View (Onomasticon) | Generic | 1|done|
+| [NAV9a](NAV9a)| Person Record View | Generic | 1|done|
 | [NAV10](NAV10)| Images Browsing | Generic | 1||
 | [NAV11](NAV11)| Images List View | Generic | 1||
 | [NAV12](NAV12)| Image Record View | Generic | 1|Progress|
 | [NAV13](NAV13)| Auth. List Browsing | Generic | 1||
 | [NAV14](NAV14)| Auth. List List View | Generic | 1||
 | [NAV15](NAV15)| Auth. List Record View | Generic | 1||
-| [NAV16](NAV16)| Work/Narrative Browsing | Generic | 1|Progress|
-| [NAV17](NAV17)| Work/Narrative List View (clavis) | Generic | 1|Progress|
-| [NAV17.1](NAV17.1)| use numeric value in ids as generic value for a text in the CLAVIS view | Generic | 1|Progress|
-| [NAV18](NAV18)| Work/Narrative Record View | Generic | 1|Progress|
-| [NAV19](NAV19)| Institution Browsing | Generic | 1|Progress|
-| [NAV20](NAV20)| Institution List View | Generic | 1|Progress|
-| [NAV21](NAV21)| Institution Record View | Generic | 1|Progress|
-| [NAV22](NAV22)| Browse Catalogue by Title | Generic | 2||
-| [NAV23](NAV23)| Browse Catalogue by Author | Generic | 2||
-| [NAV24](NAV24)| Browse Catalogue by Toponym | Generic | 2||
-| [NAV25](NAV25)| Browse Catalogue by Date | Generic | 2||
-| [NAV26](NAV26)| Browse Catalogue by object characteristics | Generic | 3||
-| [NAV27](NAV27)| Visualize graph or related entities | Generic | 3|PROGRESS|
+| [NAV16](NAV16)| Work/Narrative Browsing | Generic | 1|done|
+| [NAV17](NAV17)| Work/Narrative List View (clavis) | Generic | 1|done|
+| [NAV17.1](NAV17.1)| use numeric value in ids as generic value for a text in the CLAVIS view | Generic | 1|done|
+| [NAV18](NAV18)| Work/Narrative Record View | Generic | 1|done|
+| [NAV19](NAV19)| Institution Browsing | Generic | 1|done|
+| [NAV20](NAV20)| Institution List View | Generic | 1|done|
+| [NAV21](NAV21)| Institution Record View | Generic | 1|done|
+| [NAV22](NAV22)| Browse Catalogue by Title | Generic | 2|done|
+| [NAV23](NAV23)| Browse Catalogue by Author | Generic | 2|done|
+| [NAV24](NAV24)| Browse Catalogue by Toponym | Generic | 2|done|
+| [NAV25](NAV25)| Browse Catalogue by Date | Generic | 2|done|
+| [NAV26](NAV26)| Browse Catalogue by object characteristics | Generic | 3|done|
+| [NAV27](NAV27)| Visualize graph or related entities | Generic | 3|done|
 | [NAV27](NAV27)| Visualize graph and related entities in item | Generic | 3|DONE|
 | [NAV28](NAV28)| Show related resources from other projects | Generic | 4||
-| [NAV29](NAV29)| View Full Bibliography | Generic | 3|PROGRESS|
-| [NAV30](NAV30)| Results list view | General | 1|Progress|
+| [NAV29](NAV29)| View Full Bibliography | Generic | 3|progress|
+| [NAV30](NAV30)| Results list view | General | 1|done|
 
 
 ## Design (GUI)
