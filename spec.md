@@ -42,8 +42,8 @@
 | [APP19](APP19)| Report bugs | Team | 1|Done|
 | [APP20](APP20)| Report uncatalogued data | Generic | 2||
 | [APP21](APP21)| Data Languages | Team | 1|Done|
-| [APP22](APP22)| View/Download source file for record | General | 1||
-| [APP23](APP23)| Connection to other catalogues | General | 1||
+| [APP22](APP22)| View/Download source file for record | General | 1|Done|
+| [APP23](APP23)| Connection to other catalogues | General | 1|Progress|
 
 ## Server
 
@@ -51,7 +51,7 @@
 | ------------- | ------------- |------------- |------------- |------------- |
 | [SER1](SER1)| Analyze and find best server for production | Team | 1|DONE|
 | [SER2](SER2)| Setup server for production | Team | 2|DONE|
-| [SER3](SER3)| Make server IIIF ready (LORIS) | Team | 3||
+| [SER3](SER3)| Make server IIIF ready (LORIS) | Team | 3|Progress|
 
 ## Architecture
 
@@ -60,7 +60,7 @@
 | [ARC1](ARC1)| TEI editing schema | Team | 1|DONE|
 | [ARC2](ARC2)| IDs and URIs structure | Team | 1|PROGRESS|
 | [ARC3](ARC3)| Models design | Team | 1|PROGRESS|
-| [ARC4](ARC4)| Validating Forms | Team | 1||
+| [ARC4](ARC4)| Validating Forms | Team | 1|Progress|
 | [ARC5](ARC5)| Alignment of Authority lists | Team | 3||
 | [ARC6](ARC6)| TEI schema | Team | 1|PROGRESS|
 
