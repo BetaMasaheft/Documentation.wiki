@@ -1,1 +1,1 @@
-the result of a search for a term should show not only the hits but also the morphological analysis of the term entered.
+the result of a search for a term should show not only the hits but also the morphological analysis of the term entered, as in perseus greek word study tool
