@@ -113,8 +113,8 @@
 | [NAV26](NAV26)| Browse Catalogue by object characteristics | Generic | 3|done|
 | [NAV27](NAV27)| Visualize graph or related entities | Generic | 3|done|
 | [NAV27](NAV27)| Visualize graph and related entities in item | Generic | 3|DONE|
-| [NAV28](NAV28)| Show related resources from other projects | Generic | 4||
-| [NAV29](NAV29)| View Full Bibliography | Generic | 3|progress|
+| [NAV28](NAV28)| Show related resources from other projects | Generic | 4|progress|
+| [NAV29](NAV29)| View Full Bibliography | Generic | 3|done|
 | [NAV30](NAV30)| Results list view | General | 1|done|
 
 
@@ -127,7 +127,7 @@
 | [GUI3](GUI3)| Index | Generic | 1||
 | [GUI4](GUI4)| Navigation | Generic | 1||
 | [GUI5](GUI5)| Data Entry | Team | 1||
-| [GUI6](GUI6)| Project specific Map Layers | Generic | 5|DONE|
+| [GUI6](GUI6)| Project specific Map Layers | Generic | 5|progress|
 | [GUI7](GUI7)| Mouse Over Named Entity popups | Generic | 1|PROGRESS|
 | [GUI8](GUI8)| Visualize parallel versions of complex works | Generic | 1||
 | [GUI9](GUI9)| General Timeline | Generic | 1|DONE|
@@ -169,3 +169,21 @@
 | [DAT26](DAT26)| Automatic update of Translitterations | Team | 5|DONE|
 | [DAT27](DAT27)| CIDOC Serialization | Team | 5||
 | [DAT28](DAT28)| get data from linked resources, as VIAF, GEONAMES, etc. | Team | 5||
+
+## Dictionary and Lemmatization
+
+| ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
+| ------------- | ------------- |------------- |------------- |------------- |
+| [DIC1](DIC1)| Browse and Search Dillmann in a web app | center | |progress|
+| [DIC2](DIC2)| edit Dillmanns record and save | center | |progress|
+| [DIC3](DIC3)| Dillmann dictionary data format | center | ||
+| [DIC4](DIC4)| link citations in Dillmann's lexicon to text | center | ||
+| [DIC5](DIC5)| Browse Dillmann's lexicon by citation in entry | center | ||
+| [DIC6](DIC6)| Browse Dillmann's lexicon by citation in entry | center | ||
+| [DIC7](DIC7)| align new geez english lexicon to dillmann | center | ||
+| [DIC8](DIC8)| view morphological analysis of searched term in dictionary | center | ||
+| [DIC9](DIC9)| from a given root input show all the schema as in betmarduto syriac tool | center | ||
+| [DIC10](DIC10)| show all occurrences of all the realization of a given lemma in BM corpus | center | ||
+| [DIC11](DIC11)| link geez text to dictionary word by word | center | ||
+| [DIC12](DIC12)| for dic11, function to guess dictionary lemma based on string | center | ||
+
