@@ -1,0 +1,1 @@
+Together with the list of entries there should be a way to browse entries based on the citations they contain.
