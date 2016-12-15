@@ -20,6 +20,8 @@ test on Collation quires
 - display the single zoomable image on a click on each link to a folio
 - display a viewer for the whole mss
 
+Initial downloads of dependencies started
+
 ## Prerequisites
 image server, image metadata serialization for presentation api 2.1
 
