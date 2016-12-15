@@ -520,6 +520,10 @@ inside any msItem in the description of the contents a `colophon` with `@xml:id=
 
 ```
 
+##### Lists of similar Manuscripts
+
+Information given in the catalogues about manuscripts belonging to other traditions, i.e. Arabic, should not be included in our description.
+
 #### Note
 
 `note` can contain any other information which cannot be better structured in the description. It can be used within most elements of a manuscript description.
