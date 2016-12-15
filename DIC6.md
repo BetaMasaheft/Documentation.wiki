@@ -1,0 +1,4 @@
+vel ሃሌ፡ ሉያ፡ (etiam siglo ሌ፡ ሉያ፡ vel ለያ፡ scriptum) 1) Ἀλληλούϊα, Halleluja הַלְלוּיָה Apoc. 19,1; Tob. 13,19; in titulis psalmorum 105 seq.; sexcenties in Deguâ, Mavâset, Genzat et aliis libris liturgicis legitur, nam ingentem Allelujarum summam et in gaudio et in luctu intonant Abyssini (Ludolfi hist. III,6,105) 2) Cum ut in aliis festis ita per septimanam Paschae ab Abyssinis hymni et antiphonae hallelujarum solemniter decantentur, in versione Octateuchi Deut. 16,16 pro ἑορτὴ τῶν ἀζύμων በዓለ፡ ሃሌሉያ፡ et Ex. 13,4 pro μὴν τῶν νέων ወርኀ፡ ሃሌሉያ፡ ኔሳን፡ intrusum est. {{DiL.1425} Vid. ሐሌ፡ col. 69}.
+
+
+mark with foreign the strings in greek, hebrew, fidel, etc.
