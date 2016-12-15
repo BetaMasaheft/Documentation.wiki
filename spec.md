@@ -22,14 +22,14 @@
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [APP1](APP1)| Login | Team | 1|PROGRESS|
-| [APP2](APP2)| Create and save Data | Team | 1||
-| [APP3](APP3)| Update and save existing Data | Team | 1||
+| [APP2](APP2)| Create and save Data | Team | 1|DONE|
+| [APP3](APP3)| Update and save existing Data | Team | 1|DONE|
 | [APP4](APP4)| Lookup ids and Authority files of items in edit mode | Team | 3||
 | [APP5](APP5)| Compare draft and published status | Team | 4||
-| [APP6](APP6)| Public API | Team, Extra | 5||
+| [APP6](APP6)| Public API | Team, Extra | 5|PROGRESS|
 | [APP7](APP7)| Print PDF | Generic | 5||
 | [APP8](APP8)| Print EPUB | Generic | 5||
-| [APP9](APP9)| Cite record as publication | Generic | 4||
+| [APP9](APP9)| Cite record as publication | Generic | 4|PROGRESS|
 | [APP10](APP10)| Register Account | Generic | 5||
 | [APP11](APP11)| Save results to personal account | Generic | 5||
 | [APP12](APP12)| Retrive results from personal account | Generic | 5||
