@@ -7,6 +7,7 @@
 * [Browse](spec#browse-views)
 * [Design](spec#design-gui)
 * [Data](spec#data-management)
+* [Dictionary](spec#dictionary-and-lemmatization)
 * [Workflow](spec#workflow)
 
 ***
