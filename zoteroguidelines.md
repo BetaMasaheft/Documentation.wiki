@@ -2,11 +2,11 @@
 
 When adding titles to the EthioStudies Group bibliography please make sure you follow the simple rules:
 
-1. 	Make sure that the entry is not there already. And make sure that you choose the correct publication type (Journal article, Encyclopedia article, etc.). For papers in Conference proceedings - use "Book section" in Zotero, do not use "Conference paper" as the publication type as then you cannot enter series number and some other things in the mask.
+1. Make sure that the entry is not there already. And make sure that you choose the correct publication type (Journal article, Encyclopedia article, etc.). For papers in Conference proceedings - use "Book section" in Zotero, do not use "Conference paper" as the publication type as then you cannot enter series number and some other things in the mask.
 
-2. 	The titles must be quoted in full (not abbreviated), in the way they appear on the frontispiece. All diacritics must be preserved.
+2. The titles must be quoted in full (not abbreviated), in the way they appear on the frontispiece. All diacritics must be preserved. If the title is in UPPER CASE, then copy it capitalising only the first letter of the first word, proper names, language names (even if adjectives), nationalities, first letters of alternative or sub-titles. If the title is not in upper case follow the capitalisation as it appears on the book cover. 
 
-3. 	The names of all authors, editors and translators must be provided - in full and as they appear on the book. Make sure that you enter editors as editors and authors as authors, not e.g. editors as authors in the mask.
+3. The names of all authors, editors and translators must be provided - in full and as they appear on the book. Make sure that you enter editors as editors and authors as authors, not e.g. editors as authors in the mask.
  
 4. For the names of the authors/editors, Zotero has the option to choose between the “Surname, First name” and simply “Name” (one field) form. Make sure that you use 2 fields for occidental names, and the 1-field mode for oriental (Ethiopian) names. You can switch between the options clicking on the field to the right of the name.
 
