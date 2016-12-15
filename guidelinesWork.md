@@ -100,6 +100,8 @@ within `listBibl[@type='editions']` each bibl will be an edition of this work. e
 ````
 make sure there is at least a minimanuscript entry for the referred manuscript.
 
+Secondary bibliographic references given in catalogues about a certain work can also be copied here, as they do not belong to the manuscript description.
+
 ***
 ## Relations
 Each relationship should be listed separately in a `relation`. 
@@ -150,6 +152,7 @@ To provide a short summary of contents use the element `abstract` in  as in this
 
 ```` 
 The abstract can also mention the total number of words, which might be then marked up with a `measure[@type='words']` within the `abstract`. 
+
 Summaries given in catalogues can be copied here and edited.
 
 # Narrative Units
