@@ -1,0 +1,1 @@
+new entries will be created or translated in english. should this be in the same file or in a parallel and aligned version?
