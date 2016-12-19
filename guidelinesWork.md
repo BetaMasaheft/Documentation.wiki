@@ -44,6 +44,47 @@ Titles of the same work in another tradition will be reported following the same
 * if a subpart without independent circulation in the Ethiopic tradition needs to reference the work independently in other traditions titles will be added and referenced in the appropriate `div[@type='textpart']`
 
 ***
+## Edition statement, Source statement, and encoding description
+
+These elements should be provided in the header for texts that we provide edition for. The Edition statement should specify the origin of the text. The encoding description specifies the principles used when encoding, when known (e.g. transcription, specific tag sets, etc.)
+
+```
+<editionStmt>
+          <p>Digital text based on  <bibl><ptr target="bm:Marrassini1993AmdaSeyon"/></bibl>.</p>
+</editionStmt>
+
+```
+```
+<encodingDesc>
+         <projectDesc>
+            <p>Text prepared within the framework of the TraCES project.</p>
+         </projectDesc>
+         <editorialDecl>
+            <correction>
+               <p>The following errors
+                  in Marrassini edition have been corrected:
+                  <list>
+                     <item>...</item>
+                     <item>...</item>
+                     <item>...</item>
+                     
+                  </list>
+               </p>
+               
+            </correction>
+                       
+            <normalization>
+               <p>Original spelling and typography is retained.</p>
+            </normalization>
+         </editorialDecl>
+         <tagsDecl>
+            <!-- the format for the tagsDecl to be specified -->
+         </tagsDecl>
+         
+      </encodingDesc>
+```
+
+***
 ## Extent
 
 Extent should be specified for the works wherever possible; obligatory for works with digital text provided, after the edition statement:
