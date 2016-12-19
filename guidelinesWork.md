@@ -48,11 +48,13 @@ Titles of the same work in another tradition will be reported following the same
 
 Extent should be specified for the works wherever possible; obligatory for works with digital text provided, after the edition statement:
 
-`
+```
 <editionStmt>
-            <p>Digital text based on  <bibl><ptr target="bm:Marrassini1993AmdaSeyon"/></bibl>.</p>
-         </editionStmt>
-<extent>10170  words</extent>`
+          <p>Digital text based on  <bibl><ptr target="bm:Marrassini1993AmdaSeyon"/></bibl>.</p>
+</editionStmt>
+
+<extent>10170  words</extent>
+```
 
 
 
