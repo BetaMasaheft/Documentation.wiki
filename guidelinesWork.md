@@ -44,6 +44,19 @@ Titles of the same work in another tradition will be reported following the same
 * if a subpart without independent circulation in the Ethiopic tradition needs to reference the work independently in other traditions titles will be added and referenced in the appropriate `div[@type='textpart']`
 
 ***
+## Extent
+
+Extent should be specified for the works wherever possible; obligatory for works with digital text provided, after the edition statement:
+
+`
+<editionStmt>
+            <p>Digital text based on  <bibl><ptr target="bm:Marrassini1993AmdaSeyon"/></bibl>.</p>
+         </editionStmt>
+<extent>10170  words</extent>`
+
+
+
+***
 ## Witnesses
 ```
 <listWit>
