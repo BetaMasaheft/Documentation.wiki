@@ -144,17 +144,9 @@ At the moment there are no text to be entered. However there will be. The body o
     </text>
 ```
 different `listBibl` will be used for separate types of entries.
-within `listBibl[@type='editions']` each bibl will be an edition of this work. each of this editions will have used different manuscripts. please liste them within the edition bibl as described [here](guidelines#listbibltypemss)
- 
-````
-<bibl>
-   <ptr target="bm:Huntingford1965cat"/>
-   <citedRange unit="item">821</citedRange>
-   <bibl corresp="BL821"/>
-</bibl>
+within `listBibl[@type='editions']` each bibl will be an edition of this work. each of this editions will have used different manuscripts. 
 
-````
-make sure there is at least a minimanuscript entry for the referred manuscript.
+References to these witnesses can be done with a link directly to a `witness`'s or a `listWit`'s @xml:id like in LIT2317Senodo and LIT1709Kebran.
 
 Secondary bibliographic references given in catalogues about a certain work can also be copied here, as they do not belong to the manuscript description.
 
