@@ -2,3 +2,30 @@ vel ሃሌ፡ ሉያ፡ (etiam siglo ሌ፡ ሉያ፡ vel ለያ፡ scriptum) 1)
 
 
 mark with foreign the strings in greek, hebrew, fidel, etc.
+
+## initial Txt file preprocessing
+add root Term
+* substitute \nL with `</term><term>` add first opening and last closing BETTER in Text Edit due to size!
+* isolate id and form 
+    * search (L[0-9A-Za-z]+)(\$)([\p{InEthiopic}\s\w\.,]+)(\$)
+    * replace `<id>\1</id><form>\3</form>`
+* search each language with \p{InGreekExtended} and wrap into <foreign xml:lang="grc"></foreign> BE CAREFUL WITH SUBSTITUTIONS NOT TO LOOSE DATA!
+   * gez
+   * grc
+   * he
+   * ar
+   * syr
+   * cop
+* (([\p{InEthiopic}\p{InEthiopicExtended}\p{InEthiopicSupplement}\p{InEthiopicExtended-A}]+\s?)+) --> `<foreign xml:lang="gez">\1</foreign>`
+* (([\p{InGreek}\p{InGreekExtended}]+(\s+)?)+) -->
+`<foreign xml:lang="grc">\1</foreign>`
+   * tested also for Avestan, Phoenician, Armenian, Georgian: none found.
+* search all quotations and substitute with `<ref cRef="Job" loc="1,1">Job 1,1</ref>` ((((\d\s)?([\p{javaUpperCase}][a-z]+\.?\s?)+([A-Za-z]+\.?\s?)?))(\s+)((\d+)[,\.\s]?(\d+)?))replace with
+`<ref cRef="\2" loc="\7">\1</ref>` THIS leaves plenty of dirty remains
+     * 0 Matt when preceding number from other info is there
+     * matches any string at the end of which there might be a number... 
+     * if other abbreviations like Acc. are preposed these are also matched generating a big mess.
+
+
+
+
