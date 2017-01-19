@@ -176,10 +176,10 @@
 | ------------- | ------------- |------------- |------------- |------------- |
 | [DIC1](DIC1)| Browse and Search Dillmann in a web app | center | |progress|
 | [DIC2](DIC2)| edit Dillmanns record and save | center | |progress|
-| [DIC3](DIC3)| Dillmann dictionary data format | center | ||
-| [DIC4](DIC4)| link citations in Dillmann's lexicon to text | center | ||
-| [DIC5](DIC5)| Browse Dillmann's lexicon by citation in entry | center | ||
-| [DIC6](DIC6)| extract information from different languages | center | ||
+| [DIC3](DIC3)| Dillmann dictionary data format | center | |done|
+| [DIC4](DIC4)| link citations in Dillmann's lexicon to text | center | |progress|
+| [DIC5](DIC5)| Browse Dillmann's lexicon by citation in entry | center | |progress|
+| [DIC6](DIC6)| extract information from different languages | center | |done|
 | [DIC7](DIC7)| align new geez english lexicon to dillmann | center | ||
 | [DIC8](DIC8)| view morphological analysis of searched term in dictionary | center | ||
 | [DIC9](DIC9)| from a given root input show all the schema as in betmarduto syriac tool | center | ||
