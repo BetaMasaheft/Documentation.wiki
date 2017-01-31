@@ -31,4 +31,17 @@ e.g.
 SEARCH : abs\.
 replace with: <gramGrp><pos expand="absolute">\1</pos><gramGrp>
 
+tags used in dillmann
 
+<lbl expand= "annotation">
+<note>amh.<note> for amahricus referring to following string
+<case value="accusativus">
+<gramGrp><pos expand="adverbium">adv.</pos></gramGrp>
+ap. apocr. cannot be treated as both Dan ap. 1,1 Dan. apoc. 1.1 and dan 1.1 apoc. occour. will be cateched by citations catcher.
+
+gramm. 
+<bibl><ptr target="bm:Dillmann1857Gramm"/>\1</lbl>
+
+((((\s\d{1}\s)?([\p{javaUpperCase}][a-z]+\.\s?)+([A-Za-z]+\.?\s?)?))(\s+)((\d+(?![\)\s]))[,\.\s]?(\d+)?))
+
+<ref cRef="\2" loc="\8">\1</ref>
