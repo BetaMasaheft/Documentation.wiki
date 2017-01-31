@@ -26,6 +26,9 @@ add root Term
      * matches any string at the end of which there might be a number... 
      * if other abbreviations like Acc. are preposed these are also matched generating a big mess.
 
-
+to exclude the known abbreviation, hand substitution of the grammatical forms
+e.g.
+SEARCH : abs\.
+replace with: <gramGrp><pos expand="absolute">\1</pos><gramGrp>
 
 
