@@ -1213,6 +1213,12 @@ You might have to encode excerpts or text. Please see BLorient719.xml for a full
 
 TEI is made for this and there are a number of other things which can be much better and more precisely encoded.
 
+When the record does not yet contain any text transcription, but information about some of the above listed phenomena is available, this should be stated temporarily in a note with a commentary for future changes in the respective msItem:
+
+```<note>This prayer is written in negative writing. </note> <!--Information belongs to text transcription-->```
+
+Note, however, the different usage for the information about rubrication.
+
 ## Text Transcription
 
  1| 2| 3| 4| 5| 6| 7
