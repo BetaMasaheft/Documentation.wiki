@@ -1207,6 +1207,9 @@ You might have to encode excerpts or text. Please see BLorient719.xml for a full
 |text supplied by editor|`supplied[@reason='lost']`||[the supplied text]|
 |text supplied by copist in the manuscript| `supplied[@reason='omitted']` |`ቃል፡ ዘ<add place="inline"><supplied reason="omitted">ማ</supplied></add>ርቆስ፡ ፼ወ፯፻` |<the omitted text> with a tooltip giving info on the position|
 |correction|`choice[sic[@resp] and corr[@resp]]`||this will print the corrected version and a tooltip which reports the original version and the author of it |
+|written upside down| `hi[@rend='reversed']` |
+|written in negative writing| `hi[@rend='negative']` |
+
 
 TEI is made for this and there are a number of other things which can be much better and more precisely encoded.
 
