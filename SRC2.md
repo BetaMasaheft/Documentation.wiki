@@ -1,4 +1,4 @@
-# Help menus for search
+# Ignore diacriticts
 
 ## Description
 
