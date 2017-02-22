@@ -168,7 +168,12 @@ Each relationship should be listed separately in a `relation`.
       </relation>
     </listBibl>
 
+## Authors
 Please Note that we will encode **AUTHORSHIP** as a relation in the work record, to be more specific and explicit about the sort of authorship.
+
+`<relation name="dcterms:creator" active="LIT1608hoheta" passive="PRS4709Giyorgis"/>`
+
+This means that the work has this author.
 
 If a work is traditionally attributed to an author whose authorship is not currently considered to be historical, 
 this can be expressed verbally with bibliographic references in the description of the relation, for example LIT1608hoheta:
@@ -178,7 +183,10 @@ this can be expressed verbally with bibliographic references in the description 
 `<relation name="saws:isAttributedToAuthor" active="LIT1608hoheta" passive="PRS3709eleni"><desc>The traditional attribution to <persName ref="PRS3709eleni"/>
             is considered unlikely by <bibl><ptr target="bm:Habtemichael2007Hoheta"/></bibl>.</desc></relation>`
 
+you can use many of this and also have different types for one work. If you come across records which use the author element, please correct them.
+
 You might need to express concept which need more than one relation. For example if Person A is author of a translation B of a work C in arabic, you will need a relation of authorship between A and B (A isAuthorOf B) and the relation stating the fact that B is a translation of C (B isLooseTranslationOf C). If a digital edition of the translated work exists, please use that as a value in the relation. If no such edition exist you might point to the id of the title in the language of the original.
+
 
 ***
 ## Date
