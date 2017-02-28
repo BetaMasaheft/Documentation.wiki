@@ -1221,7 +1221,7 @@ Note, however, the different usage for the information about rubrication.
 
 ## Text Transcription
 
-You can use [this tool](http://betamasaheft.aai.uni-hamburg.de/transcription.html) to update text transcribed according to the old convention to this.
+You can use [this tool](http://betamasaheft.aai.uni-hamburg.de/transcription.html) to update text transcribed according to the old convention to these.
 
  1| 2| 3| 4| 5| 6| 7
 ---|---|---|---|---|---|---
