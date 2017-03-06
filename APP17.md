@@ -24,6 +24,9 @@ http://daten.digitale-sammlungen.de/~db/0009/bsb00094801/images/
 
 ## Implementation
 
+a tool to produce image annotations very simply
+http://tapor.uvic.ca/~mholmes/image_markup/index.php
+
 ## Prerequisites
 
 
