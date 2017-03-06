@@ -1223,9 +1223,10 @@ Note, however, the different usage for the information about rubrication.
 
 Typically a Work file, but also manuscript transcriptions can have critical apparatus.
 
-We follow the TEI guidelines for [Location Referenced External Apparatus](http://www.tei-c.org/Vault/P5/2.9.1/doc/tei-p5-doc/en/html/TC.html#TCAPLK). 
+We follow the TEI guidelines for [Location Referenced External Apparatus](http://www.tei-c.org/Vault/P5/2.9.1/doc/tei-p5-doc/en/html/TC.html#TCAPLK) when adding apparatus notes to manuscript transcriptions. `@wit` shall contain the id of the manuscript in the collection.
 
-@wit shall contain the id of the manuscript in the collection.
+Follow instead for critical edition (i.e. text in a work record) the [inline parallel segmentation method](http://www.tei-c.org/Vault/P5/2.9.1/doc/tei-p5-doc/en/html/TC.html#TCAPPS), pointing to the ids of `witnesses` in that record.  
+
 
 ## Text Transcription
 
