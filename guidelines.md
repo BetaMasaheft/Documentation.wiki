@@ -1219,6 +1219,14 @@ When the record does not yet contain any text transcription, but information abo
 
 Note, however, the different usage for the information about rubrication.
 
+### Critical Apparatus
+
+Typically a Work file, but also manuscript transcriptions can have critical apparatus.
+
+We follow the TEI guidelines for [Location Referenced External Apparatus](http://www.tei-c.org/Vault/P5/2.9.1/doc/tei-p5-doc/en/html/TC.html#TCAPLK). 
+
+@wit shall contain the id of the manuscript in the collection.
+
 ## Text Transcription
 
 You can use [this tool](http://betamasaheft.aai.uni-hamburg.de/transcription.html) to update text transcribed according to the old convention to these.
