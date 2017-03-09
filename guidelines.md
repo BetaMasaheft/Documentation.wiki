@@ -968,6 +968,21 @@ oXygen should prompt the values from the schema.
 You can always further specify this information within one of the `decoNote` elements within `binding`.
 For `decoNote[@type=‘bindingMaterial’]` use `material` with a key equal to one of the values of the corresponding taxonomy from the schema. oXygen should prompt the values from the schema.
 
+##### Seals
+
+you can use sealDesc and seal for seals reported in the catologue description
+
+````xml
+<sealDesc>
+  <seal xml:id="s1">
+    <p><locus target="#3r"/> Part of the seal of <persName ref="PRS7006Menilek"/> in violet ink.</p>
+  </seal>
+  <seal xml:id="s2">
+     <p><locus target="#64v"/> The entire seal of <persName ref="PRS7006Menilek"/> in violet ink.</p>
+ </seal>
+</sealDesc>
+````
+
 #### History
 
 Event in the history of a manuscript part can be described in `history`. These events are grouped in:
