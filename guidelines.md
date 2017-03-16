@@ -188,16 +188,21 @@ The TEI file is in english. Please, make sure you use `@xml:lang` with the appro
 
 Throughout the document `placeName` and `persName` will take a `@ref` containing the `xml:id` of the place in the authority file. 
 
-    <placeName ref="LOC2969Ensala"/>
-
+    ````xml
+<placeName ref="LOC2969Ensala"/>
+````
 
 `repository` takes a `@ref` as well, pointing to the institution id, which will contain further place pointers.
 
+````xml
      <repository ref="INS0030Addaqaharsi">
+`````
 
 `title` takes a `@ref` as well, pointing to the work id, which will contain the standard edition of the text.
 
-     <title ref="LIT1013ActaSa">
+    ````xml
+ <title ref="LIT1013ActaSa">
+````
 
 Variant titles, translations of the title, etc. will be contained in the [file for that work](guidelinesWork).
 
@@ -222,6 +227,16 @@ to decide whether to create a new place record or not if in doubt, try the follo
                 * if not (but check thoroughly, because it would be an exception) create a new place record 
 
 generally, when possible I would always prefer an external link to an authority file for places out of scope which we are not going to describe or give details about. If there is already a record, no need to delete it or update it. Simply add the geonames ID.
+
+
+###Dates
+
+Dates anywhere in the text quoted can be tagged with precision
+
+````xml
+<date calendar="ethiopian" when="1888" when-custom="1881" evidence="internal">፲ወ፰፻፹ወ፩ ዓመት፡ ምሕረት፡ </date>
+````
+`@when` always carries the standard ISO date in the gregorian calendar, while the `@when-custom` (or notBefore-custom, notAfter-custom) can hold the value in the calendar specified by `@calendar`.
 
 ### In-text placeName and persName
 
@@ -250,7 +265,7 @@ If there is no sensible place within the description, then the information on th
    > IF YOU CHANGE AN ID, YOU SHOULD ALSO MAKE SURE TO UPDATE ANY REFERENCE IN ANY FILE WHICH ALREADY CONTAINS IT    
 
 ***
-Filenames and IDs should correspond EXACTELY and as always they are case sensitive. The main xml:id of a record is directly into the `TEI` root element.
+Filenames and IDs should correspond EXACTLY and as always they are case sensitive. The main xml:id of a record is directly into the `TEI` root element.
   
    <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="PRS1009Abakaraz">
 
