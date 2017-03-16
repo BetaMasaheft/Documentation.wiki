@@ -238,6 +238,12 @@ Dates anywhere in the text quoted can be tagged with precision
 
 `@when` always carries the standard ISO date in the gregorian calendar, while the `@when-custom` (or notBefore-custom, notAfter-custom) can hold the value in the calendar specified by `@calendar`.
 
+date expressing a duration rather than a point in time, might use the `@dur` [following w3c recommendations ](https://www.w3.org/TR/xmlschema-2/#duration). A period of 10 years and 5 months would be encoded as 
+
+````xml
+<date dur="P10Y5M"/>
+````
+
 ### In-text placeName and persName
 
 All information related to places or people should be stored in the [authority file](https://docs.google.com/spreadsheets/d/1a0LtliOVuXoRcDhgj3p5V1Z2i-M5k5_MkT6YgPgh04s/edit#gid=299181318). Please, note that this file is also used for [workflow](workflow), so read the simple instructions there. If a long description needs to be provided, then the name of the place might not be omitted.
