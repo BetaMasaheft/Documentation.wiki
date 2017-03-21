@@ -11,6 +11,7 @@ IslHornAfr team will:
 * serve an XML version of the data in TEI according to the guidance and mappings below
    * a list of available entities by type
    * a record for each entity
+  this should ideally be via a public api or as a view of the data as XML with a stable uri
 * link from its public records to BM
 
 BM team will:
