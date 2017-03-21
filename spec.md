@@ -168,7 +168,8 @@
 | [DAT25](DAT25)| Import Taxonomies from myCore | Team | 1|DONE|
 | [DAT26](DAT26)| Automatic update of Translitterations | Team | 5|DONE|
 | [DAT27](DAT27)| CIDOC Serialization | Team | 5||
-| [DAT28](DAT28)| get data from linked resources, as VIAF, GEONAMES, etc. | Team | 5||
+| [DAT28](DAT28)| get data from linked resources, as VIAF, GEONAMES, etc. | Team | 5|Progress|
+| [DAT29](DAT29)| IslHornAfr integration | Team | 5|Progress|
 
 ## Dictionary and Lemmatization
 
