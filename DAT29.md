@@ -4,14 +4,28 @@ we describe here the process of integration of data from IslHornAfr database pos
 
 ## workflow
 
-As of first
+* licensing and attribution to be defined
+
+IslHornAfr team will:
+
+* serve an XML version of the data in TEI according to the guidance and mappings below
+   * a list of available entities by type
+   * a record for each entity
+* link from its public records to BM
+
+BM team will:
+
+* harvest regularly the data served from IslHornAfr
+* disambiguate entities such as persons and places
+* store the data in GIT with other project data
+* provide access to the data via the BM app.
 
 ## entities
 
-### [manuscripts](IHAmanuscripts)
-### [works](IHAworks)
-### [places](IHAplaces)
-### [persons](IHApersons)
+* [manuscripts](IHAmanuscripts)
+* [works](IHAworks)
+* [places](IHAplaces)
+* [persons](IHApersons)
 
 ## roadmap
 
