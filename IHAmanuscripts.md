@@ -1,8 +1,12 @@
 # mapping
 
-|IHA field | xpath|
-|----|----|
-|identifier|TEI//msDesc/msIdentifier/idno|
+|IHA field | xpath|note|
+|----|----|---|
+|record id|TEI/@xml:id| should be the exact same of the filename |
+|repository|TEI//msDesc/msIdentifier/repository/@ref| only the id of the collection/repository goes here|
+|shelfmark|TEI//msDesc/msIdentifier/idno| |
+|msPart|TEI//msDesc//msPart| one for each msPart with msIdentifier, same for msFrag|
+|title|TEI//msContents/msItem/title/@ref| id of the work |
 
 # example 
 
