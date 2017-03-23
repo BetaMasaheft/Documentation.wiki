@@ -6,7 +6,10 @@
 |repository|TEI//msDesc/msIdentifier/repository/@ref| only the id of the collection/repository goes here|
 |shelfmark|TEI//msDesc/msIdentifier/idno| |
 |msPart|TEI//msDesc//msPart| one for each msPart with msIdentifier, same for msFrag|
-|title|TEI//msContents/msItem/title/@ref| id of the work |
+|title|TEI//msContents/msItem/title/@ref| id of the work (the stable numeric value in the url is ok) |
+|incipit|TEI//msItem/incipit| |
+|explicit|TEI//msItem/explicit | |
+
 
 # example 
 
