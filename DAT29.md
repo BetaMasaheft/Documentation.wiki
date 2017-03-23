@@ -28,6 +28,11 @@ BM team will:
 * [places](IHAplaces)
 * [persons](IHApersons)
 
+Bibliography to be used by BM needs to be in one of this two ways
+
+1. exported to Zotero RDF and loaded to the Ethio Studies group, with one unique namespaced tag for each entry. the tag is used in ptr elements in the record
+1. alternatively the bibliography can be entered in the records as TEI each time.
+
 ## roadmap
 
 * [list of correspondences](https://docs.google.com/spreadsheets/d/1MU7LeR_Q7zHh3JO5xBV2rxsNXXmH6uoCIlSLkSvPEN0/edit#gid=819070794) of the list used for references and relations in IHA need to be mapped to realtions names. for relations like spiritual disciple of properties need to be searched or minted 
