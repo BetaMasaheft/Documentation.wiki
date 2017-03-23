@@ -22,7 +22,15 @@ $ sudo JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/jre" ./build.sh
 $ sudo tools/yajsw/bin/installDaemon.sh
 ````
 * answer n when prompted
-* set conf.xml to use 1024M cache and nodesbuffer -1 
+* set conf.xml to use 1024M cache and nodesbuffer -1
+````
+$ sudo nano conf.xml
+````
+````xml
+<db-connection cacheSize="1024M" checkMaxCacheSize="true" collectionCache="64M" database="native"
+        files="webapp/WEB-INF/data" pageSize="4096" nodesBuffer="-1" cacheShrinkThreshold="10000"
+        doc-ids="default" minDiskSpace="1024M">
+```` 
 * start exist with deamon to run as a service
 
 ````
