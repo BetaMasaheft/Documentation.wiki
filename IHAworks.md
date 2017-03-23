@@ -1,5 +1,7 @@
 # mapping
 
+no disambiguation needed, no overlap
+
 |IHA field | xpath|
 |----|----|
 |identifier|TEI//msDesc/msIdentifier/idno|
