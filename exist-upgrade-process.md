@@ -14,9 +14,19 @@ notes on upgrade process
 * echo the variable `echo JAVA_HOME`
 
 ````
-sudo JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/jre" ./build.sh
+$ sudo JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/jre" ./build.sh
 ````
+* install deamon to run as a service
 
+````
+$ sudo tools/yajsw/bin/installDaemon.sh
+````
+* answer n when prompted
+* start exist with deamon to run as a service
+
+````
+$ sudo tools/yajsw/bin/startDaemon.sh
+````
 * import apps
 * import collection.conf files
 * index
