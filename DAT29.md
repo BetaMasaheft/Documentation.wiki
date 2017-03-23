@@ -30,7 +30,7 @@ BM team will:
 
 ## roadmap
 
-* [list of correspondences](iharelnames) of the list used for references and relations in IHA need to be mapped to realtions names. for relations like spiritual disciple of properties need to be searched or minted 
+* [list of correspondences](https://docs.google.com/spreadsheets/d/1MU7LeR_Q7zHh3JO5xBV2rxsNXXmH6uoCIlSLkSvPEN0/edit#gid=819070794) of the list used for references and relations in IHA need to be mapped to realtions names. for relations like spiritual disciple of properties need to be searched or minted 
 
 ## meetings
 
