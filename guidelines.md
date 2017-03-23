@@ -246,17 +246,17 @@ date expressing a duration rather than a point in time, might use the `@dur` [fo
 |attribute|value|
 |----|----|
 |@when| ISO gregorian date |
-@when-custom =  date in specified calendar
-@notBefore = date range limit
-@notAfter = date range limit
-@notBefore-custom = date range limit in specified calendar 
-@notAfter-custom = date range limit in specified calendar 
-@dur = duration
-@type = type of date (reign, lifespan, etc.) 
-@calendar  = specified calendar according to list
-@resp = with the id of responsible
-@cert = certainty low, medium or high (default)
-@evidence = especially for date assigned to something, with set of values
+@when-custom |  date in specified calendar
+@notBefore | date range limit
+@notAfter | date range limit
+@notBefore-custom | date range limit in specified calendar 
+@notAfter-custom | date range limit in specified calendar 
+@dur | duration
+@type | type of date (reign, lifespan, etc.) 
+@calendar  | specified calendar according to list
+@resp | with the id of responsible
+@cert | certainty low, medium or high (default)
+@evidence | especially for date assigned to something, with set of values
 
 ### In-text placeName and persName
 
