@@ -244,6 +244,19 @@ date expressing a duration rather than a point in time, might use the `@dur` [fo
 <date dur="P10Y5M"/>
 ````
 
+@when = ISO gregorian date
+@when-custom =  date in specified calendar
+@notBefore = date range limit
+@notAfter = date range limit
+@notBefore-custom = date range limit in specified calendar 
+@notAfter-custom = date range limit in specified calendar 
+@dur = duration
+@type = type of date (reign, lifespan, etc.) 
+@calendar  = specified calendar according to list
+@resp = with the id of responsible
+@cert = certainty low, medium or high (default)
+@evidence = especially for date assigned to something, with set of values
+
 ### In-text placeName and persName
 
 All information related to places or people should be stored in the [authority file](https://docs.google.com/spreadsheets/d/1a0LtliOVuXoRcDhgj3p5V1Z2i-M5k5_MkT6YgPgh04s/edit#gid=299181318). Please, note that this file is also used for [workflow](workflow), so read the simple instructions there. If a long description needs to be provided, then the name of the place might not be omitted.
