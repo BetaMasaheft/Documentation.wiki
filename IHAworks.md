@@ -6,6 +6,9 @@ no disambiguation needed, no overlap
 |----|----|
 |identifier|TEI//msDesc/msIdentifier/idno|
 
+the list of keuwords used needs to be matched to the BM taxonomy adding values as required.
+
+
 # example 
 
 ````xml
