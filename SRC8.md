@@ -14,6 +14,13 @@ but search all those variants.
 ## Notes
 
 ## Implementation
+for entry like syriaca
+https://github.com/Mottie/Keyboard/wiki
+https://mottie.github.io/Keyboard/index.html
+
+guidelines to create layout
+https://github.com/Mottie/Keyboard/wiki/Contributing
+
 for data entry, use this
 https://github.com/r12a/r12a.github.io/tree/master/pickers/ethiopic
 and enhance for normalized (only the official project one!)
