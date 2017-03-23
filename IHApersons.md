@@ -4,6 +4,9 @@
 |----|----|
 |identifier|TEI//msDesc/msIdentifier/idno|
 
+different names should be in one persName and follow guidelines for the attributes usage in the person guidelines.
+each alternative and variant should get its own persName with no need to further encode it.
+
 # example 
 
 ````xml
