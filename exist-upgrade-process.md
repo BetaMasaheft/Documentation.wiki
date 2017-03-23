@@ -31,11 +31,12 @@ $ sudo tools/yajsw/bin/startDaemon.sh
 * import packages
     * xqjson
     * [expath](http://exist-db.org/exist/apps/public-repo/packages/expath-crypto-exist-lib.html?eXist-db-min-version=2.3.0)
+* create new admin account (if not Pietro, you will need to change password where used)
 * import apps
 * import collection.conf files
 * index
 * open, minor modify and save rest Xquery files to updated register
-* create all accounts again
 * set view.xql prermissions to disallow access
+* create all accounts again
 * disable guest account
 * fix problems....
