@@ -27,6 +27,9 @@ $ sudo tools/yajsw/bin/installDaemon.sh
 ````
 $ sudo tools/yajsw/bin/startDaemon.sh
 ````
+* import packages
+    * xqjson
+    * [expath](http://exist-db.org/exist/apps/public-repo/packages/expath-crypto-exist-lib.html?eXist-db-min-version=2.3.0)
 * import apps
 * import collection.conf files
 * index
