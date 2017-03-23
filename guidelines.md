@@ -243,8 +243,9 @@ date expressing a duration rather than a point in time, might use the `@dur` [fo
 ````xml
 <date dur="P10Y5M"/>
 ````
-
-@when = ISO gregorian date
+|attribute|value|
+|----|----|
+|@when| ISO gregorian date |
 @when-custom =  date in specified calendar
 @notBefore = date range limit
 @notAfter = date range limit
