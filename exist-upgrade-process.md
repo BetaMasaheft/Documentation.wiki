@@ -22,6 +22,7 @@ $ sudo JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/jre" ./build.sh
 $ sudo tools/yajsw/bin/installDaemon.sh
 ````
 * answer n when prompted
+* set conf.xml to use 1024M cache and nodesbuffer -1 
 * start exist with deamon to run as a service
 
 ````
