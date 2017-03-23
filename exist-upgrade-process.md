@@ -1,0 +1,27 @@
+notes on upgrade process
+* upgrade to required JAVA version (needs more notes...)
+* ...
+* backup apps and collection.conf
+* stop exist if running
+* terminal navigate to exist `sudo rm -r exist`
+* clone a new exist master from http 
+````
+  $ git clone https://github.com/eXist-db/exist.git
+  $ cd exist
+  $ git checkout master
+````
+* build adding the prepended variable JAVA_HOME 
+* echo the variable `echo JAVA_HOME`
+
+````
+sudo JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/jre" ./build.sh
+````
+
+* import apps
+* import collection.conf files
+* index
+* open, minor modify and save rest Xquery files to updated register
+* create all accounts again
+* set view.xql prermissions to disallow access
+* disable guest account
+* fix problems....
