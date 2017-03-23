@@ -9,7 +9,10 @@
 |title|TEI//msContents/msItem/title/@ref| id of the work (the stable numeric value in the url is ok) |
 |incipit|TEI//msItem/incipit| |
 |explicit|TEI//msItem/explicit | |
-
+|paratext|TEI//additions/list/item[@xml:id][@corresp] | @xml:id according to guidelines, @corresp is the msPart|
+|colophon|| as paratexts with type colophon|
+|entities related to text|//relation[@active][@name][@passive]| relations can be used instead of markup in the text, the subject should go in active, object in passive and the name should be one of those available in the schema|
+||||
 
 # example 
 
