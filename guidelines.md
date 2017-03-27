@@ -543,6 +543,13 @@ This relations can be much more precise than a simple list of ref elements stati
 
 in the @active, @passive and @mutual attributes, please don't use # as this hinders the possibility to use further specific ids within the record, and to point to a specific msItem, e.g.
 
+###### mss-mss
+###### mss-work
+###### work-work
+###### work-person
+###### person-person
+###### place-place
+###### person-place
 
 
 ##### Colophon
