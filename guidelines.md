@@ -544,12 +544,67 @@ This relations can be much more precise than a simple list of ref elements stati
 in the @active, @passive and @mutual attributes, please don't use # as this hinders the possibility to use further specific ids within the record, and to point to a specific msItem, e.g.
 
 ###### mss-mss
+saws:isDirectCopyOf
+
+saws:isAncestorOf
+
 ###### mss-work
+
 ###### work-work
+saws:formsPartOf
+
+saws:isVersionInAnotherLanguageOf
+
+saws:contains
+
+ecrm:P57_has_number_of_parts
+
+ecrm:CLP46i_may_form_part_of
+
+saws:isDifferentTo
+
+saws:isShorterVersionOf
+
+saws:isRelatedTo
+
+saws:follows
+
 ###### work-person
+saws:isAttributedToAuthor
+
+ecrm:P129_is_about
+
+dcterms:creator
+
 ###### person-person
+bm:wifeOf
+
+bm:husbandOf
+
+snap:AllianceWith
+
+bm:ordainedBy
+
+rel:enemyOf
+
+snap:SonOf
+
+snap:FatherOf
+
+###### person-mss
+saws:isCopierOf
+
+saws:hasOwned
+
+lawd:hasAttestation
+
+###### person-work
+ecrm:P129i_is_subject_of
+
 ###### place-place
+
 ###### person-place
+syriaca:has-relation-to-place
 
 
 ##### Colophon
