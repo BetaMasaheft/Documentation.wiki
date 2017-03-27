@@ -16,6 +16,14 @@ notes on upgrade process
 ````
 $ sudo JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/jre" ./build.sh
 ````
+
+* set environment variables in /yajsw/conf/wrapper.conf
+````
+$ sudo nano tools/yajsw/conf/wrapper.conf
+````
+these are set with the following syntax [doc](http://yajsw.sourceforge.net/Migrating%20from%20JSW.html):
+wrapper.app.env.path = c:\\temp
+
 * install deamon to run as a service
 
 ````
@@ -31,13 +39,6 @@ $ sudo nano conf.xml
         files="webapp/WEB-INF/data" pageSize="4096" nodesBuffer="-1" cacheShrinkThreshold="10000"
         doc-ids="default" minDiskSpace="1024M">
 ```` 
-
-* set environment variables in /yajsw/conf/wrapper.conf
-````
-$ sudo nano tools/yajsw/conf/wrapper.conf
-````
-these are set with the following syntax [doc](http://yajsw.sourceforge.net/Migrating%20from%20JSW.html)
-wrapper.app.env.path = c:\\temp
 
 * start exist with deamon to run as a service
 
