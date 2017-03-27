@@ -170,6 +170,7 @@
 | [DAT27](DAT27)| CIDOC Serialization | Team | 5||
 | [DAT28](DAT28)| get data from linked resources, as VIAF, GEONAMES, etc. | Team | 5|Progress|
 | [DAT29](DAT29)| IslHornAfr integration | Team | 5|Progress|
+| [DAT30](DAT30)| PAThs Collaboration | Team | 3|Progress|
 
 ## Dictionary and Lemmatization
 
