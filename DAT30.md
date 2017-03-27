@@ -2,18 +2,26 @@
 Works
 Authors
 Places
+
 ### CLAVIS
 allineamento delle informazioni sulle opere in altre tradizioni
-CC Clavis Coptica
-CPG Graecorum
-BHO Bibliotheca agiographica
-CANT Apocriph. Nuovo Testamento
-CAVT Apocriph.  Antico Testamento
-BHL Biblioteca Agiographica latina
-Syriaca.org
-CE (Clavis Ethiopica? chiedere Alessandro)
-opzione preferita. end point comune.
+* CC Clavis Coptica
+* CPG Graecorum
+* BHO Bibliotheca agiographica
+* CANT Apocriph. Nuovo Testamento
+* CAVT Apocriph.  Antico Testamento
+* BHL Biblioteca Agiographica latina
+* Syriaca.org
+* CE (Clavis Ethiopica? chiedere Alessandro)
 
-opzione uno. interroga in tempo reale e crea tabelle virtuali 
-opzione due. documento google comune
-opzione tre. tool comune in terza parte
+opzione preferita. end point comune. interroga tutti gli api disponibili e propone risultati.
+inserendo titolo rida i corrispondenti ID in clavis 
+
+
+### Pelagios e gazeeteers
+
+deliver data as gazeteer to pelagios
+https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format
+
+### VIAF contribution
+aggiungere VIAF ID
