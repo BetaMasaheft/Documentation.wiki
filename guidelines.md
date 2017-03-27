@@ -228,6 +228,11 @@ to decide whether to create a new place record or not if in doubt, try the follo
 
 generally, when possible I would always prefer an external link to an authority file for places out of scope which we are not going to describe or give details about. If there is already a record, no need to delete it or update it. Simply add the geonames ID.
 
+adding references to places not in our db:
+for ancient place prefere pleiades, with namespace pleiades:
+for places related to coptic literary tradition use PAThs paths: 
+
+
 ### Dates
 
 Dates anywhere in the text quoted can be tagged with precision
