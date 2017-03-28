@@ -223,6 +223,22 @@ The abstract can also mention the total number of words, which might be then mar
 
 Summaries given in catalogues can be copied here and edited.
 
+
+## divs edition and textparts
+
+
+````xml
+<div type="textpart" xml:id="Athanasius1">
+            <label>Homily on the Incarnation by Athanasius of Alexandria</label>
+         </div>
+````
+
+````xml
+<div type="textpart" xml:id="example" corresp="LIT1234blabla">
+            
+         </div>
+````
+
 # Narrative Units
 
 The model file for a Narrative Unit is much simpler. Just assign a title to your file and add in the `body` a short description. You can mark up content as in any other entity. Recommended but not compulsory are a bibliography and a `listBibl[@type='relations']`
