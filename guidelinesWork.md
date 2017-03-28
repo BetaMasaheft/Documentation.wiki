@@ -226,12 +226,36 @@ Summaries given in catalogues can be copied here and edited.
 
 ## divs edition and textparts
 
+Text is entered in the `body` of a TEI file under into a `div[@type='edition']` . Each text part should be contained into a `div`. `div`s should always be well nested one into the other. These will always take a `@subtype='textpart'` and a `@subtype` with the desired value. There should always be also a @n identifying for example chapter 3 as well as a `@corresp` pointing to the appropriate `msPart` or `msItem` 
+
+````xml
+
+<div type="edition">
+<div type="textpart" subtype="chapter" n="1">
+<ab>
+<l n="1">
+ዝውእቱ ፡ አስማቲሆሙ ፡ ለደቂቀ ፡ እስራኤል ፡ እለ ፡ ቦኡ ፡ ብሔረ ፡ ግብጽ ፡ ምስለ ፡ ያዕቆብ ፡ አቡሆሙ ፡ [ለ]ለአሐዱ ፡ አሐዱ ፡ በበ ፡ አዕጻዲሆሙ ፡ ቦኡ ።
+</l>
+<l n="2">ሮቤል ፡ ወስምዖን ፡ ወሌዊ ፡ ወይሁዳ ።</l>
+<l n="3">ወይ[ሳኮ]ር ፡ ወዛቡሎን ፡ ወብንያም ።</l>
+</ab>
+  </div>
+</div>
+```` 
+Note that after each word there should be a separator or punctuation without space.
+
+If the text contains verses we will use `l` as in the example above. Also `lb` can be used to mark linebreaks, for example in Inscriptions. 
+Be carefull: `ab` should be only in the lowest level div nesting!
+
+to identify a div you can use a label
 
 ````xml
 <div type="textpart" xml:id="Athanasius1">
             <label>Homily on the Incarnation by Athanasius of Alexandria</label>
          </div>
 ````
+
+or a corresp pointing to another work
 
 ````xml
 <div type="textpart" xml:id="example" corresp="LIT1234blabla">
