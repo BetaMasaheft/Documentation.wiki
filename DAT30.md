@@ -24,4 +24,4 @@ deliver data as gazeteer to pelagios
 https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format
 
 ### VIAF contribution
-aggiungere VIAF ID
+aggiungere VIAF ID and investigate how to submit data
