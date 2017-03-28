@@ -1,3 +1,5 @@
+## details
+from https://github.com/SChAth/ScAthiop/issues/316
 search Naʾakkʷǝtaka ʾǝgziʾo [ba-fǝqur waldǝka ʾǝgziʾǝna ʾIyasus] and find 
 
  ነአኵተከ፡ እግዚኦ፡ [በፍቁር፡ ወልድከ፡ እግዚእነ፡ ኢየሱስ፡] ዘበደኃሪ፡ መዋዕል፡ 
