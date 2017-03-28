@@ -116,7 +116,7 @@ inside sourceDesc, there will be a section like this
 ````xml
 <listBibl type="clavis">
                <bibl corresp="#t2coptic" type="CC"><ptr target="bm:CPG"/><citedRange unit="item">123</citedRange></bibl>
-               <bibl  type="CPG"><ptr target="bm:CPG"/><citedRange unit="item">123</citedRange></bibl>
+               <bibl  type="CPG"><ptr target="bm:CC"/><citedRange unit="item">123</citedRange></bibl>
                <bibl type="BHO"><ptr target="bm:BHO"/><citedRange unit="item">123</citedRange></bibl>
                <bibl  type="CANT"><ptr target="bm:CANT"/><citedRange unit="item">123</citedRange></bibl>
                <bibl  type="CAVT"><ptr target="bm:CAVT"/><citedRange unit="item">123</citedRange></bibl>
