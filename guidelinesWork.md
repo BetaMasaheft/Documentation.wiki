@@ -21,7 +21,7 @@ Create a new record for every different version, recensions, etc. and then expre
 ## Title
 A work file will mainly contain the edited text in the `body` element. It will not have instead a `msDesc`, although the view of the text will show manuscript which point to this work.
 
-```
+```xml
 <titleStmt>
   <title xml:lang="gez" xml:id="t1">
    <date></date>
@@ -60,13 +60,13 @@ You can also use `@type='short'` for shortened titles like citation forms.
 
 These elements should be provided in the header for texts that we provide edition for. The Edition statement should specify the origin of the text. The encoding description specifies the principles used when encoding, when known (e.g. transcription, specific tag sets, etc.)
 
-```
+```xml
 <editionStmt>
           <p>Digital text based on  <bibl><ptr target="bm:Marrassini1993AmdaSeyon"/></bibl>.</p>
 </editionStmt>
 
 ```
-```
+```xml
 <encodingDesc>
          <projectDesc>
             <p>Text prepared within the framework of the TraCES project.</p>
@@ -101,7 +101,7 @@ These elements should be provided in the header for texts that we provide editio
 
 Extent should be specified for the works wherever possible; obligatory for works with digital text provided, after the edition statement:
 
-```
+```xml
 <editionStmt>
           <p>Digital text based on  <bibl><ptr target="bm:Marrassini1993AmdaSeyon"/></bibl>.</p>
 </editionStmt>
@@ -128,7 +128,7 @@ containing ids of the work pointing eventually to the title in titleStmt.
 
 ***
 ## Witnesses
-```
+```xml
 <listWit>
      <witness cert="low" corresp="EMML1234"/>
      <witness type="external" facs="http://archivesetmanuscrits.bnf.fr/ead.html?id=FRBNFEAD000091073" corresp="BNFEAD000091073"/>
@@ -147,7 +147,7 @@ If the manuscript is into an external catalogue, than use @type='external' as in
 ***
 ## Bibliography
 At the moment there are no text to be entered. However there will be. The body of the Work entity will contain a series of `div`s for marked up text
-```
+```xml
  <text>
         <body>
         <div type="bibliography">
