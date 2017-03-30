@@ -7,7 +7,7 @@ the user needs to be able to
 
 * entering text to search in normalized latin, as in EthioSPaRe
 
-* enter easypeasy e for shwa, etc.
+* enter easypeasy e for shwa, etc. done in search query
 
 but search all those variants.
 
