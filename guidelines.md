@@ -4,8 +4,6 @@ TEI should always be referred to for definitions and use of elements and attribu
 
 However TEI is not a prescriptive system or a schema, and the present guidelines describe the declension of the TEI for this project and its purposes. Whenever possible the reason for a particular encoding decision is given. This shall help also to track bugs related to data entry.
 
-Templates commented and not to start new files are available in the SCHEMA repo. 
-
 The [ODD](https://github.com/SChAth/schema/blob/master/tei-betamesaheft.xml) and the [schema](https://github.com/SChAth/schema/blob/master/tei-betamesaheft.rng) can be found in the schema repo.
 
 You can also test view what you have encoded following the instruction for a [basic transformation to html](transform).
