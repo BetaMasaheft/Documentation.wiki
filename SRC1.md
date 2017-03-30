@@ -36,7 +36,9 @@ u finds u ū
 q finds q q̱
 ## Implementation
 
-## Prerequisites
+this has been done with Wolfgang Meier Analyzer, thus adding diacritics='no' to the lucene index definition.
 
+## Prerequisites
+some of the conversions cannot be done simply ignoring the diacritics and are thus done passing OR queries to the engine
 
 [back to list](spec)
