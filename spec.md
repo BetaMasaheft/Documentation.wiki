@@ -69,7 +69,7 @@
 ### Search
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [SRC1](SRC1)| Full Text Search (simple search) | General | 1|Progress|
+| [SRC1](SRC1)| Full Text Search (simple search) | General | 1|done|
 | [SRC2](SRC2)| Help menus for search | General | 4|Done|
 | [SRC2](SRC2)| Ignore Diacritics | General | 4|done|
 | [SRC4](SRC4)| Advanced Search | General | 1|done|
