@@ -5,14 +5,14 @@ Places
 
 ### CLAVIS
 allineamento delle informazioni sulle opere in altre tradizioni
-* CC Clavis Coptica
-* CPG Graecorum
-* BHO Bibliotheca agiographica
-* CANT Apocriph. Nuovo Testamento
-* CAVT Apocriph.  Antico Testamento
-* BHL Biblioteca Agiographica latina
+* CC 
+* CPG 
+* BHO 
+* CANT 
+* CAVT 
+* BHL 
 * Syriaca.org
-* CE (Clavis Ethiopica? chiedere Alessandro)
+* CAe 
 
 opzione preferita. end point comune. interroga tutti gli api disponibili e propone risultati.
 inserendo titolo rida i corrispondenti ID in clavis 
