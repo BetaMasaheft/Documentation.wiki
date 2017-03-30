@@ -76,7 +76,7 @@
 | [SRC5](SRC5)| Filter searches | General | 2|Done|
 | [SRC6](SRC6)| Facets in results lists | General | 5|Done|
 | [SRC7](SRC7)| Related Results | General | 3|done|
-| [SRC8](SRC8)| Switch Keyboard for string search | General | 1||
+| [SRC8](SRC8)| Switch Keyboard for string search | General | 1|done|
 | [SRC9](SRC9)| Export Results list | General | 1||
 | [SRC10](SRC10)| Search from Map | General | 1|Progress|
 | [SRC11](SRC11)| Save queries | General | 1||
