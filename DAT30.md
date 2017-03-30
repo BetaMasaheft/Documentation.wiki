@@ -13,6 +13,7 @@ allineamento delle informazioni sulle opere in altre tradizioni
 * BHL 
 * Syriaca.org
 * CAe 
+* BAI
 
 opzione preferita. end point comune. interroga tutti gli api disponibili e propone risultati.
 inserendo titolo rida i corrispondenti ID in clavis 
