@@ -48,7 +48,7 @@ $ sudo nano conf.xml
 $ sudo tools/yajsw/bin/startDaemon.sh
 ````
 * import packages
-    * xqjson
+    * [xqjson](http://exist-db.org/exist/apps/public-repo/packages/xqjson.html) (version 0.1.6)
     * [expath](http://exist-db.org/exist/apps/public-repo/packages/expath-crypto-exist-lib.html?eXist-db-min-version=2.3.0)
 * create new admin account (if not Pietro, you will need to change password where used)
 * import apps
