@@ -24,6 +24,8 @@ $ sudo nano tools/yajsw/conf/wrapper.conf
 these are set with the following syntax [doc](http://yajsw.sourceforge.net/Migrating%20from%20JSW.html):
 wrapper.app.env.path = c:\\temp
 
+* set java min heap to 1024 and max to 2048
+
 * install deamon to run as a service
 
 ````
