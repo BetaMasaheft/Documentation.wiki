@@ -186,7 +186,7 @@
 | [DIC7](DIC7)| align new geez english lexicon to dillmann | center | ||
 | [DIC8](DIC8)| view morphological analysis of searched term in dictionary | center | ||
 | [DIC9](DIC9)| from a given root input show all the schema as in betmarduto syriac tool | center | ||
-| [DIC10](DIC10)| show all occurrences of all the realization of a given lemma in BM corpus | center | ||
-| [DIC11](DIC11)| link geez text to dictionary word by word | center | ||
+| [DIC10](DIC10)| show all occurrences of all the realization of a given lemma in BM corpus | center | |progress|
+| [DIC11](DIC11)| link geez text in Beta Masaheft to dictionary word by word | center | ||
 | [DIC12](DIC12)| for dic11, function to guess dictionary lemma based on string | center | ||
 
