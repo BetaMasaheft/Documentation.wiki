@@ -177,6 +177,7 @@
 ## Dictionary connection to lexicon app
 
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
+| ------------- | ------------- |------------- |------------- |------------- |
 | [DIC10](DIC10)| show all occurrences of all the realization of a given lemma in BM corpus | center | |progress|
 | [DIC11](DIC11)| link geez text in Beta Masaheft to dictionary word by word | center | ||
 
