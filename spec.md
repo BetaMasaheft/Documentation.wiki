@@ -172,6 +172,7 @@
 | [DAT28](DAT28)| get data from linked resources, as VIAF, GEONAMES, etc. | Team | 5|Progress|
 | [DAT29](DAT29)| IslHornAfr integration | Team | 5|Progress|
 | [DAT30](DAT30)| PAThs Collaboration | Team | 3|Progress|
+| [DAT31](DAT31)| Imports TraCES texts in BM as TEI | Team | 1|Progress|
 
 ## Dictionary and Lemmatization
 
