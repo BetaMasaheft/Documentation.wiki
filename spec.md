@@ -177,11 +177,11 @@
 
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
-| [DIC1](DIC1)| Browse and Search Dillmann in a web app | center | |progress|
+| [DIC1](DIC1)| Browse and Search Dillmann in a web app | center | |done|
 | [DIC2](DIC2)| edit Dillmanns record and save | center | |progress|
 | [DIC3](DIC3)| Dillmann dictionary data format | center | |done|
-| [DIC4](DIC4)| link citations in Dillmann's lexicon to text | center | |progress|
-| [DIC5](DIC5)| Browse Dillmann's lexicon by citation in entry | center | |progress|
+| [DIC4](DIC4)| link citations in Dillmann's lexicon to text | center | |done|
+| [DIC5](DIC5)| Browse Dillmann's lexicon by citation in entry | center | |done|
 | [DIC6](DIC6)| extract information from different languages | center | |done|
 | [DIC7](DIC7)| align new geez english lexicon to dillmann | center | ||
 | [DIC8](DIC8)| view morphological analysis of searched term in dictionary | center | ||
