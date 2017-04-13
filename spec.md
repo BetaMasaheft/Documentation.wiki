@@ -174,16 +174,9 @@
 | [DAT30](DAT30)| PAThs Collaboration | Team | 3|Progress|
 | [DAT31](DAT31)| Imports TraCES texts in BM as TEI | Team | 1|Progress|
 
-## Dictionary and Lemmatization
+## Dictionary connection to lexicon app
 
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
-| ------------- | ------------- |------------- |------------- |------------- |
-| [DIC1](DIC1)| Browse and Search Dillmann in a web app | center | |done|
-| [DIC2](DIC2)| edit Dillmanns record and save | center | |progress|
-| [DIC3](DIC3)| Dillmann dictionary data format | center | |done|
-| [DIC4](DIC4)| link citations in Dillmann's lexicon to text | center | |done|
-| [DIC5](DIC5)| Browse Dillmann's lexicon by citation in entry | center | |done|
-| [DIC6](DIC6)| extract information from different languages | center | |done|
 | [DIC10](DIC10)| show all occurrences of all the realization of a given lemma in BM corpus | center | |progress|
 | [DIC11](DIC11)| link geez text in Beta Masaheft to dictionary word by word | center | ||
 
