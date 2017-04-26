@@ -39,7 +39,7 @@ It can be expanded with much more information, following TEI guidelines for [`pe
    </text>
 ```
 ## surname forename
-Use surname and forename only for european names. for other names you can use `addName` `genName` (e.g. for the ordinal in the name of a king) or simply `name`. To `name` you can give a `@type` with one of the following values:
+Use surname and forename only for european names. for other names you can use `addName` `genName` (e.g. for the ordinal in the name of a king) or simply `name`. To `persName` you can give a `@type` with one of the following values:
 
 * given
 * birth
