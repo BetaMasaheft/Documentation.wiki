@@ -16,13 +16,13 @@ It can be expanded with much more information, following TEI guidelines for [`pl
                    <geo>51.969604 -2.893146</geo>
                </location>
             </place>
-            <listRelations>
+            <listRelation>
 <relation name="gn:nearBy" active=“LOC00000sssss”
                passive="LOC1111sssss LOC2222ggggg”>
                <desc>It is always a nice idea to provide a description of this relations with a sentence or two.         
                </desc>
             </relation>
-</listRelations>
+</listRelation>
          </listPlace>
       </body>
    </text>
