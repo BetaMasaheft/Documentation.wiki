@@ -1320,7 +1320,25 @@ You might have to encode excerpts or text. Please see BLorient719.xml for a full
 |correction|`choice[sic[@resp] and corr[@resp]]`||this will print the corrected version and a tooltip which reports the original version and the author of it |
 |written upside down| `hi[@rend='reversed']` |
 |written in negative writing| `hi[@rend='negative']` |
-|text erased | `del[@rend=erasure]`|
+|text erased (scratched with a knife or similar) | `del[@rend=erasure]`|
+|text crossed out with red or black ink, a line or dashes| `del[@rend=strikethrough]`|
+|text marked with dots above or below the line| `del[@rend=exponctuated]`|
+|text deleted or washed out, the material is untouched| `del[@rend=effaced]`|
+|text added above| `add[@place=above]`|
+|text added below| `add[@place=below]`|
+|text added at the bottom| `add[@place=bottom]`|
+|text added inline| `add[@place=inline]`|
+|text added interlinear| `add[@place=interlinear]`|
+|text added at the left| `add[@place=left]`|
+|text added in the margin| `add[@place=margin]`|
+|text added mixed| `add[@place=mixed]`|
+|text added opposite| `add[@place=opposite]`|
+|text added overleaf| `add[@place=overleaf]`|
+|text written over previously deleted text| `add[@place=overstrike]`|
+|text added at the right| `add[@place=right]`|
+|text added at the top| `add[@place=top]`|
+|text added at an unspecified place| `add[@place=unspecified]`|
+
 
 TEI is made for this and there are a number of other things which can be much better and more precisely encoded.
 
