@@ -238,6 +238,16 @@ The abstract can also mention the total number of words, which might be then mar
 
 Summaries given in catalogues can be copied here and edited.
 
+### Keywords
+These keywords are used for the whole record. You can use one or more of the values provided for `@key`.
+```xml
+<textClass>
+  <keywords>
+    <term key=“Liturgy”/>
+  </keywords>
+</textClass>
+```
+***
 
 ## divs edition and textparts
 
