@@ -180,7 +180,7 @@ The TEI file is in english. Please, make sure you use `@xml:lang` with the appro
 
 ## Named Entities and authority lists
 
-Throughout the document `placeName` and `persName` will take a `@ref` containing the `xml:id` of the place in the authority file. 
+Throughout the document `placeName` and `persName` will take a `@ref` containing the `xml:id` of the place or person record. 
 
 ````xml
 <placeName ref="LOC2969Ensala"/>
@@ -259,7 +259,7 @@ date expressing a duration rather than a point in time, might use the `@dur` [fo
 
 ### In-text placeName and persName
 
-All information related to places or people should be stored in the [authority file](https://docs.google.com/spreadsheets/d/1a0LtliOVuXoRcDhgj3p5V1Z2i-M5k5_MkT6YgPgh04s/edit#gid=299181318). Please, note that this file is also used for [workflow](workflow), so read the simple instructions there. If a long description needs to be provided, then the name of the place might not be omitted.
+All information related to places or people should be stored in the respective place or person record. If a long description needs to be provided, then the name of the place might not be omitted.
 
    > The manuscript was perhaps found in `<placeName ref="LOC2969Ensala"> Ǝnsälale </placeName>` but there is no agreement about this.
 
