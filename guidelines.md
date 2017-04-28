@@ -1167,7 +1167,7 @@ You can also be more precise and assign a @corresp to the `persName` if for exam
 ```
 ***
 ### Keywords
-These keywords are used for the whole record. You can either point use the value provided for `@key` from the [Subject Taxonomy](https://github.com/SChAth/Authority-Files/blob/master/subject.xml) for these or enter a `term` with the desired keyword.
+These keywords are used for the whole record. You can point use one or more of the values provided for `@key`.
 ```xml
 <textClass>
   <keywords>
