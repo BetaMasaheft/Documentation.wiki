@@ -1100,7 +1100,7 @@ Event in the history of a manuscript part can be described in `history`. These e
 
 If a precise date is know, please use `@when` instead of `@notBefore` and `@notAfter`.
 
-If the date is documented in the manuscript add `@evidence='internal-date'`. you can also use this attribute in a `date` element , e.g. marking up the colophon text.
+If the date is documented in the manuscript add `@evidence='internal-date'`. You can also use this attribute in a `date` element , e.g. marking up the colophon text. If the date is known by another source, such as the date of the reign of a ruler or paleography, please chose the relevant value prompted by the schema for @evidence.
 
 Please, note that almost anywhere text can be annotated, for example with a `date` element which can take the same attributes as described above. If marking up a sentence, for example "in the early 1920s-1930s" there is no need to remove the text just mark it up, as there is no way to consistently output all options for a date value. 
 
