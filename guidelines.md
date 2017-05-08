@@ -308,6 +308,8 @@ Reading of [TEI guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/de/html/
 
 This means that for manuscripts made of only one part we will use only `msDesc` only, but in any case where a structure in units occurs we will use `msPart`. msPart can contain other msPart. msFrag can be used when there are at least two parts of one manuscript kept in different repositories. 
 
+As for [issue 368](https://github.com/SChAth/ScAthiop/issues/368) we have decided to use msFrag and msPart as follows in cases where leaves or quires have been moved. The Ms containing currently the unit, will have a msPart with it, with an appropriate description and pointer to the manuscript where the unit comes from. The Ms which has lost a unit will instead have a msFrag pointing to the Ms where the unit is now. Please, do not confuse this with cases where leaves or quires are lost.
+
 ### Identifiers
 Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (respectively p, i or f) and a progressive number. For nested msParts numeration should restart and use a full stop for the second level.
 
