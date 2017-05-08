@@ -1313,6 +1313,7 @@ You might have to encode excerpts or text. Please see BLorient719.xml for a full
 |text deleted removing material and rewritten|`subst/del[@rend'erasure'] and add[@place'overstrike']`|the  top layer of the parchment  was removed and the text was written again.|{text}|
 |marginal signs|`emph`||[word]|
 |a sign, pointing to the place where the text should be added |`<gap reason="illegible" unit="chars" quantity="1"/>`| you can vary unit and quantity. for characters, you will get a plus sign for each missing character|+|
+|spaces left blank for rubrication, never filled|`<gap reason="rubrication" unit="chars" quantity="1"/>`|||
 |underlined text|`hi[@rend="underline"]`||underlined|
 |unclear letters or words|`unclear`||word/letter?|
 |undeciphrable words|`orig`||text grey|
