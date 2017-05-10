@@ -1410,6 +1410,8 @@ ethiopic | transcription
 ሸ|ša
 ኘ|ña
 ዠ|ža
+ጘ|[ŋa]
+ⶓ|[ŋʷa]
 
 for Schwa - please always use ǝ (01DD, Latin Small Letter Turned E) and not ə (0259, Latin Small Letter Schwa)
 
