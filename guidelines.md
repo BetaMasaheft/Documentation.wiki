@@ -53,7 +53,20 @@ if you want the space between ʾaṣe and Galāwdewos or any other two words, pl
     
     Galāwdewos
 
-## Title
+## ID and Title
+
+The manuscript ID should be composed of:
+- The abbreviation of the institution holding the manuscript, as it is contained in the insitution ID, written in capitals
+- The abbreviation of the collection to which the manuscript belongs
+- a numeral:
+BAVet1
+The collection and the numeral should be given as they are in the current/most commonly used official shelfmark of the manuscript.
+
+If the manuscript has not yet been catalogued and/or has no shelfmark, an ID has to created individually, following as much as possible the usual process_
+- The abbreviation of the insitution holding the manuscript, as it is contained in the insitution ID, written in capitals
+- If no more information is available, the ID can be created with a work contained in the manuscript and a numeral, such as:
+TMChronicle1
+
 
 ```xml
 <titleStmt>
@@ -342,6 +355,7 @@ Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (res
   </msPart>
 </msDesc>
 ```
+
 
 `msItem`s will have an id formed of the msPart, underscore and the item id, like `p.1.1_i1` 
 
