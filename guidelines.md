@@ -478,6 +478,14 @@ you can use `@type` to give information about the completeness of the text. Allo
 
 Within the text all TEI markup can be used to indicate mistakes, lacunas, editorial interventions, etc.
 
+The use of `explicit` follows the TEI definition: "the closing words of the text proper, exclusive of any rubric or colophon which might follow it"
+
+Subscriptions stating that the text is completed,  which have not been added later to the text, are encoded as 
+`<explicit type="subscription">`:
+
+` <explicit type="subscription" xml:lang="gez">ተፈጸመ፡ ነገር፡ ዘጦቢት፡ ወጦቢያ፡ ወልዱ፡፡ `
+                                `በረከቶሙ፡ ትኲን፡ ምስለ፡ ንጉሥነ፡ ኢያሱ፡ ለዓለመ፡ ዓለም፡፡ አሜን፡፡</explicit>`
+
 ##### msItem for contents of a work
 > N.B.: You can nest into a `msItem` also other `msItems` which describe part of a work. If the content is partial, you can use `@defective` with the value true. Default is false and is not encoded.
 
