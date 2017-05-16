@@ -951,6 +951,7 @@ Within this text simply use `ref` to refer to each `decoNote`. If there is a not
 
 ##### Additions
 Always in physDesc, you can add a `additions` element, which will contain a `list` of additions. Each `item` will have a structure as follows. 
+`additions` should be used only for elements added later to the text!
 
 ```xml
 <list>
