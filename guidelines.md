@@ -1384,10 +1384,13 @@ We follow the TEI guidelines for [Location Referenced External Apparatus](http:/
 
 Follow instead for critical edition (i.e. text in a work record) the [inline parallel segmentation method](http://www.tei-c.org/Vault/P5/2.9.1/doc/tei-p5-doc/en/html/TC.html#TCAPPS), pointing to the ids of `witnesses` in that record.  
 
+a sample file is the [Chronicle of Galawdewos](http://betamasaheft.aai.uni-hamburg.de/works/LIT3122Galaw.xml)
+
+
 
 ## Text Transcription
 
-You can use [this tool](http://betamasaheft.aai.uni-hamburg.de/transcription.html) to update text transcribed according to the old convention to these.
+You can use [this tool](http://betamasaheft.aai.uni-hamburg.de/transcription.html) to update text transcribed according to the old convention to these or to enter fidal or correctly transcribed text and get the other of the two.
 
  1| 2| 3| 4| 5| 6| 7
 ---|---|---|---|---|---|---
