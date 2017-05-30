@@ -52,6 +52,10 @@ $ sudo tools/yajsw/bin/startDaemon.sh
     * [expath](http://exist-db.org/exist/apps/public-repo/packages/expath-crypto-exist-lib.html?eXist-db-min-version=2.3.0)
 * create new admin account (if not Pietro, you will need to change password where used)
 * import apps
+   * BetMas
+   * Gez-en
+   * EAGLE ids 
+   * OEDUc
 * import collection.conf files
 * index
 * set up regular backups
