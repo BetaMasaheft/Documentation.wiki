@@ -54,6 +54,7 @@ $ sudo tools/yajsw/bin/startDaemon.sh
 * import apps
 * import collection.conf files
 * index
+* set up regular backups
 * use BetMas/admin/groups.xql to create accounts and set correct permissions to modules and collections.
 * open, minor modify and save rest Xquery files to updated register
 * set view.xql prermissions to disallow access
