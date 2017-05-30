@@ -47,6 +47,8 @@ $ sudo nano conf.xml
 ````
 $ sudo tools/yajsw/bin/startDaemon.sh
 ````
+
+* open package manager in dashboard
 * import packages
     * [xqjson](http://exist-db.org/exist/apps/public-repo/packages/xqjson.html) (version 0.1.6)
     * [expath](http://exist-db.org/exist/apps/public-repo/packages/expath-crypto-exist-lib.html?eXist-db-min-version=2.3.0)
