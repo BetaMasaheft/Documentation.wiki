@@ -70,7 +70,7 @@ $ sudo tools/yajsw/bin/startDaemon.sh
    * OEDUc (in EpiDoc git repo)
 * import collection.conf files
 * index
-* set up regular backups
+* set up regular backups, following this instructions: http://exist-db.org/exist/apps/doc/backup.xml
 * use BetMas/admin/users.xql and permissions.xql to create accounts and set correct permissions to modules and collections.
 * open, minor modify and save rest Xquery files to updated register
 * set view.xql prermissions to disallow access
