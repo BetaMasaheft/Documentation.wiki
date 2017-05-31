@@ -21,7 +21,7 @@ $ sudo JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/jre" ./build.sh
 ````
 $ sudo nano tools/yajsw/conf/wrapper.conf
 ````
-these are set with the following syntax [doc](http://yajsw.sourceforge.net/Migrating%20from%20JSW.html):
+these are set with the following syntax in this file [doc](http://yajsw.sourceforge.net/Migrating%20from%20JSW.html):
 `wrapper.app.env.path = c:\\temp` you need to set:
 
 * wrapper.app.env.GITTOKEN=VALUE
@@ -33,6 +33,7 @@ these are set with the following syntax [doc](http://yajsw.sourceforge.net/Migra
 * wrapper.app.env.GIT_SECRETms=VALUE
 * wrapper.app.env.GIT_SECRETn=VALUE
 
+the token will need to be regenerated and copied here, while it is better to set the new value for the secrets here and before saving the file in nano, make sure you copied them in each repo
 * set java min heap to 512 and max to 4096
 
 * install deamon to run as a service
