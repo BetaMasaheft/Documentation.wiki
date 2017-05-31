@@ -60,6 +60,7 @@ $ sudo tools/yajsw/bin/startDaemon.sh
    * OEDUc (in EpiDoc git repo)
 * import collection.conf files
 * index
+* set environment variables in wrapper.conf as `wrapper.app.env.VARIABLENAME=VALUE`
 * set up regular backups
 * use BetMas/admin/users.xql and permissions.xql to create accounts and set correct permissions to modules and collections.
 * open, minor modify and save rest Xquery files to updated register
