@@ -72,8 +72,5 @@ $ sudo tools/yajsw/bin/startDaemon.sh
 * index
 * set up regular backups, following this instructions: http://exist-db.org/exist/apps/doc/backup.xml
 * use BetMas/admin/users.xql and permissions.xql to create accounts and set correct permissions to modules and collections.
-* open, minor modify and save rest Xquery files to updated register
-* set view.xql prermissions to disallow access
-* create all accounts again
-* disable guest account
+* open, minor modify and save rest Xquery files to updated restxq.register
 * fix problems....
