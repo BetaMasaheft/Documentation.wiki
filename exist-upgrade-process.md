@@ -23,6 +23,15 @@ $ sudo nano tools/yajsw/conf/wrapper.conf
 ````
 these are set with the following syntax [doc](http://yajsw.sourceforge.net/Migrating%20from%20JSW.html):
 wrapper.app.env.path = c:\\temp
+you need to set:
+     * wrapper.app.env.GITTOKEN=VALUE
+     * wrapper.app.env.GIT_SECRETi=VALUE
+     * wrapper.app.env.GIT_SECRETa=VALUE
+     * wrapper.app.env.GIT_SECRETpl=VALUE
+     * wrapper.app.env.GIT_SECRETp=VALUE
+     * wrapper.app.env.GIT_SECRETw=VALUE
+     * wrapper.app.env.GIT_SECRETms=VALUE
+     * wrapper.app.env.GIT_SECRETn=VALUE
 
 * set java min heap to 512 and max to 4096
 
@@ -60,7 +69,6 @@ $ sudo tools/yajsw/bin/startDaemon.sh
    * OEDUc (in EpiDoc git repo)
 * import collection.conf files
 * index
-* set environment variables in wrapper.conf as `wrapper.app.env.VARIABLENAME=VALUE`
 * set up regular backups
 * use BetMas/admin/users.xql and permissions.xql to create accounts and set correct permissions to modules and collections.
 * open, minor modify and save rest Xquery files to updated register
