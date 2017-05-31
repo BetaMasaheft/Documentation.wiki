@@ -23,14 +23,15 @@ $ sudo nano tools/yajsw/conf/wrapper.conf
 ````
 these are set with the following syntax [doc](http://yajsw.sourceforge.net/Migrating%20from%20JSW.html):
 `wrapper.app.env.path = c:\\temp` you need to set:
-     * wrapper.app.env.GITTOKEN=VALUE
-     * wrapper.app.env.GIT_SECRETi=VALUE
-     * wrapper.app.env.GIT_SECRETa=VALUE
-     * wrapper.app.env.GIT_SECRETpl=VALUE
-     * wrapper.app.env.GIT_SECRETp=VALUE
-     * wrapper.app.env.GIT_SECRETw=VALUE
-     * wrapper.app.env.GIT_SECRETms=VALUE
-     * wrapper.app.env.GIT_SECRETn=VALUE
+
+* wrapper.app.env.GITTOKEN=VALUE
+* wrapper.app.env.GIT_SECRETi=VALUE
+* wrapper.app.env.GIT_SECRETa=VALUE
+* wrapper.app.env.GIT_SECRETpl=VALUE
+* wrapper.app.env.GIT_SECRETp=VALUE
+* wrapper.app.env.GIT_SECRETw=VALUE
+* wrapper.app.env.GIT_SECRETms=VALUE
+* wrapper.app.env.GIT_SECRETn=VALUE
 
 * set java min heap to 512 and max to 4096
 
