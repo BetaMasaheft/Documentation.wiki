@@ -22,8 +22,7 @@ $ sudo JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/jre" ./build.sh
 $ sudo nano tools/yajsw/conf/wrapper.conf
 ````
 these are set with the following syntax [doc](http://yajsw.sourceforge.net/Migrating%20from%20JSW.html):
-wrapper.app.env.path = c:\\temp
-you need to set:
+`wrapper.app.env.path = c:\\temp` you need to set:
      * wrapper.app.env.GITTOKEN=VALUE
      * wrapper.app.env.GIT_SECRETi=VALUE
      * wrapper.app.env.GIT_SECRETa=VALUE
