@@ -234,6 +234,7 @@ Look at this fictitious example, where I have entered a placeName with Q item id
 <placeName ref="Q115" xml:id="Ptest"></placeName>
 </creation>
 ````` 
+this sounds like a dirty hack to get it working... and it is! 
 
 ## Attested placeNames
 
