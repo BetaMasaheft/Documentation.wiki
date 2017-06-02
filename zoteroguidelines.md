@@ -1,6 +1,6 @@
 # Zotero Bibliography Guidelines
 
-When adding titles to the EthioStudies Group bibliography please make sure you follow the simple rules:
+When adding titles to the EthioStudies Group bibliography please make sure you follow the rules:
 
 1. Make sure that the entry is not there already. And make sure that you choose the correct publication type (Journal article, Encyclopedia article, etc.). For papers in Conference proceedings - use "Book section" in Zotero, do not use "Conference paper" as the publication type as then you cannot enter series number and some other things in the mask.
 
