@@ -219,13 +219,21 @@ You might need to express concept which need more than one relation. For example
 
 For the date of creation of a work, use the element `creation` in `profileDesc` as in the following example
 ````xml
-<creation when="1555-06-23" corresp="#damot">23 Sane (17 June) 1555 in <placeName ref="LOC2488Damot" xml:id="damot">Damot</placeName></creation>
+<creation when="1555-06-23" corresp="#Pdamot">23 Sane (17 June) 1555 in <placeName ref="LOC2488Damot" xml:id="Pdamot">Damot</placeName></creation>
 ````
 any other date relevant to the work elaboration or life could be added in a date element, possibly pointing to one of the placeNames in the file with a proper id as in the example below.
 
 ````xml
-<date when="1555-06-23" corresp="#damot">23 Sane (17 June) 1555</date> in <placeName ref="LOC2488Damot" xml:id="damot">Damot</placeName>
+<date when="1555-06-23" corresp="#Pdamot">23 Sane (17 June) 1555</date> in <placeName ref="LOC2488Damot" xml:id="Pdamot">Damot</placeName>
 ````
+It is important that the id of the referred place starts with P because there are cases where corresp is already used to point to another id, e.g. a work in another tradition title.
+Look at this fictitious example, where I have entered a placeName with Q item id from wikidata (Ethiopia) and assigned the second corresp and the id with P
+
+`````xml
+ <creation corresp="#t2arabic #Ptest" when="1238-09" >
+<placeName ref="Q115" xml:id="Ptest"></placeName>
+</creation>
+````` 
 
 ## Attested placeNames
 
