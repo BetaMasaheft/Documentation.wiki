@@ -1,9 +1,19 @@
-notes on upgrade process
-* upgrade to required JAVA version (needs more notes...)
-* ...
+## prepare
 * backup apps and collection.conf
+* trigger a zip backup from dashboard
+* change directory to /webapp/WEB-INF/data/export 
+* unzip the zip backup in /etc/ 
+````
+unzip THELATESTBACKUP.zip /etc/ExistBackupDATEOFTHEBACKUP
+````
+
+## install JAVA and eXist-db
+* upgrade to required JAVA version 
 * stop exist if running
-* terminal navigate to exist `sudo rm -r exist`
+* run exist/build.sh clean-all
+* navigate to exist directory and `sudo rm -r exist`
+
+### from git:
 * clone a new exist master from http 
 ````
   $ git clone https://github.com/eXist-db/exist.git
@@ -58,19 +68,72 @@ $ sudo nano conf.xml
 $ sudo tools/yajsw/bin/startDaemon.sh
 ````
 
+### from bintray:
+* `sudo wget "url to the lateste exist release .jar"`
+* create exist directory /etc/exist
+* run `sudo java -jar NAMEOFTHEDOWNLOADED.jar`
+* select /etc/exist as landing for the install
+* set admin password
+* follow instructions here http://exist-db.org/exist/apps/doc/quickstart.xml
+* set environment variables in /yajsw/conf/wrapper.conf
+````
+$ sudo nano tools/yajsw/conf/wrapper.conf
+````
+these are set with the following syntax in this file [doc](http://yajsw.sourceforge.net/Migrating%20from%20JSW.html):
+`wrapper.app.env.path = c:\\temp` you need to set:
+
+* wrapper.app.env.GITTOKEN=VALUE
+* wrapper.app.env.GIT_SECRETi=VALUE
+* wrapper.app.env.GIT_SECRETa=VALUE
+* wrapper.app.env.GIT_SECRETpl=VALUE
+* wrapper.app.env.GIT_SECRETp=VALUE
+* wrapper.app.env.GIT_SECRETw=VALUE
+* wrapper.app.env.GIT_SECRETms=VALUE
+* wrapper.app.env.GIT_SECRETn=VALUE
+
+the token will need to be regenerated and copied here, while it is better to set the new value for the secrets here and before saving the file in nano, make sure you copied them in each repo
+
+
+* install deamon to run as a service
+
+````
+$ sudo tools/yajsw/bin/installDaemon.sh
+````
+* answer n when prompted
+
+
+## then in both cases:
+
 * open package manager in dashboard
 * import packages
     * [xqjson](http://exist-db.org/exist/apps/public-repo/packages/xqjson.html) (version 0.1.6)
     * [expath](http://exist-db.org/exist/apps/public-repo/packages/expath-crypto-exist-lib.html?eXist-db-min-version=2.3.0)
 * create new admin account (if not Pietro, you will need to change password where used)
-* import apps
+
+### import apps from backup
+import one by one. MAKE SURE TO POINT TO THE CORRECT BACKUP!
+`````
+sudo bin/backup.sh -u admin -p admin-pass -r /etc/ExistBackupDATE/db/system/config/__contents__.xml
+`````
+and then import configuration
+`````
+sudo bin/backup.sh -u admin -p admin-pass -r /etc/ExistBackupDATE/db/system/config/__contents__.xml
+`````
+
+
+### ALTERNATIVELY install apps from .XAR
+* import apps from .XAR 
    * BetMas (in app backups)
    * Gez-en (in app backups)
    * EAGLE ids (on desktop, and emails to trismegistos)
    * OEDUc (in EpiDoc git repo)
 * import collection.conf files
-* index
+
+## setup steps
+* index all collections with reindex files in each admin folder
 * set up regular backups, following this instructions: http://exist-db.org/exist/apps/doc/backup.xml
-* use BetMas/admin/users.xql and permissions.xql to create accounts and set correct permissions to modules and collections.
+* use BetMas/admin/users.xql and BetMas/admin/permissions.xql to create accounts and set correct permissions to modules and collections. this sets the users also for dict
 * open, minor modify and save rest Xquery files to updated restxq.register
+
+## done?
 * fix problems....
