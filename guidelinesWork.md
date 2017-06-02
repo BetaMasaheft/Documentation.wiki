@@ -135,8 +135,8 @@ containing ids of the work pointing eventually to the title in titleStmt.
      <witness type="external" corresp="EMML"/>
   <listWit>
      <witness corresp="ES123"/>
-     <witness corresp="BL8910">this manuscript was donated by<persName corresp="PRS123124trhas"/>, 
-     at <placeName corresp="LOC21321asa"/> and is a copy of <ref corresp="EMML2" type="mss"/>
+     <witness corresp="BL8910">this manuscript was donated by <persName ref="PRS123124trhas"/>, 
+     at <placeName ref="LOC21321asa"/> and is a copy of <ref corresp="EMML2" type="mss"/>
     </witness>
  </listWit>
 </listWit>
@@ -252,8 +252,8 @@ To provide a short summary of contents use the element `abstract` in  as in this
 ````
 <abstract>
    <p>A theological treatise believed to be a responce of king <persName 
-       corresp="PRS4428Galawdew">Galāwdewos</persName> to the Jesuit missionaries headed by <persName     
-       corresp="PRS7691Oviedo">Oviedo</persName>.
+       ref="PRS4428Galawdew">Galāwdewos</persName> to the Jesuit missionaries headed by <persName     
+       ref="PRS7691Oviedo">Oviedo</persName>.
    </p>
 </abstract>
 
