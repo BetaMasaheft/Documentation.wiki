@@ -219,12 +219,12 @@ You might need to express concept which need more than one relation. For example
 
 For the date of creation of a work, use the element `creation` in `profileDesc` as in the following example
 ````xml
-<creation when="1555-06-23" corresp="#damot">23 Sane (17 June) 1555 in <placeName corresp="LOC2488Damot" xml:id="damot">Damot</placeName></creation>
+<creation when="1555-06-23" corresp="#damot">23 Sane (17 June) 1555 in <placeName ref="LOC2488Damot" xml:id="damot">Damot</placeName></creation>
 ````
 any other date relevant to the work elaboration or life could be added in a date element, possibly pointing to one of the placeNames in the file with a proper id as in the example below.
 
 ````xml
-<date when="1555-06-23" corresp="#damot">23 Sane (17 June) 1555</date> in <placeName corresp="LOC2488Damot" xml:id="damot">Damot</placeName>
+<date when="1555-06-23" corresp="#damot">23 Sane (17 June) 1555</date> in <placeName ref="LOC2488Damot" xml:id="damot">Damot</placeName>
 ````
 
 ## Attested placeNames
@@ -232,8 +232,18 @@ any other date relevant to the work elaboration or life could be added in a date
 The attestations of placeNames should be marked as in the example below
 
 `````xml
-<ab> ምዕራፍ፡፱።1 aወእምዝ፡2 ዓደወ፡ ማር፡ ገላውዴዎስ፡ ማዕዶተ፡ ክልኤቱ፡ አፍላግ፡ መንገለ፡ ምድረ፡ <placeName ref="LOC5597Sawa" notBefore="1540" notAfter="1559">ሼዋ፡</placeName>a3 እመንገለ፡4
-                  ምድረ፡5 <placeName ref="gn:444187" notBefore="1540" notAfter="1559">ትግራይ፡</placeName>6 ከመ፡7 ይርአይ፡ መርዔቶ፡ bእለ፡8 ህየ፡b9 በጽድቅ፡ ወይዋሄ፡10 cሕዝቦ፡11 በርትዕ። c12 ወበጽሐ፡</ab>
+<ab> ምዕራፍ፡፱። ወእምዝ፡ ዓደወ፡ ማር፡ ገላውዴዎስ፡ 
+ማዕዶተ፡ ክልኤቱ፡ አፍላግ፡ መንገለ፡ ምድረ፡ 
+<placeName 
+ref="LOC5597Sawa" 
+notBefore="1540" 
+notAfter="1559">ሼዋ፡</placeName> 
+እመንገለ፡ምድረ፡ 
+<placeName 
+ref="gn:444187" 
+notBefore="1540" 
+notAfter="1559">ትግራይ፡</placeName>
+ ከመ፡ ይርአይ፡ መርዔቶ፡ bእለ፡ ህየ፡ በጽድቅ፡ ወይዋሄ፡ cሕዝቦ፡ በርትዕ። ወበጽሐ፡</ab>
 
 `````
 ## Short Summary of Contents
