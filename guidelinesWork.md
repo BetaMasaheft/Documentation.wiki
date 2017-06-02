@@ -255,6 +255,9 @@ notAfter="1559">ትግራይ፡</placeName>
  ከመ፡ ይርአይ፡ መርዔቶ፡ bእለ፡ ህየ፡ በጽድቅ፡ ወይዋሄ፡ cሕዝቦ፡ በርትዕ። ወበጽሐ፡</ab>
 
 `````
+
+you can also add a @resp with the id of one of our person records or editors and a @source with a list of bm:tags from the Zotero Ethiostudies group library.
+
 ## Short Summary of Contents
 To provide a short summary of contents use the element `abstract` in  as in this example from [Confessio Claudii](https://github.com/SChAth/Works/blob/master/LIT1252Confes.xml)
 
