@@ -27,6 +27,8 @@ It can be expanded with much more information, following TEI guidelines for [`pl
       </body>
    </text>
 ```
+
+### type
 `type`contains a value from the [controlled list of Qualifiers](https://docs.google.com/spreadsheets/d/1a0LtliOVuXoRcDhgj3p5V1Z2i-M5k5_MkT6YgPgh04s/edit#gid=1295787771)
 in `relation` allowed values of `@name` are
 * contains
@@ -36,6 +38,7 @@ in `relation` allowed values of `@name` are
 Please, refer to Institution below for geo location and administrative location. Also place records can be enriched with this information.
 
 ***
+### specifical encoding for institutions
 For Institutions where manuscripts are preserved, some more information is required.
 Please, note the `@subtype=‘institution’`.
 ```xml
@@ -72,6 +75,7 @@ Please, note the `@subtype=‘institution’`.
          </listPlace>
 ````
 
+### administrative location
 If you want to give other administrative location information, use `settlement`. One settlement for each set of information, but only one if there is only one set. Please do not remove text if it is there, simply mark it up as in the following example. If you are adding info and you want to do it more quickly you can also enter only empty `placeName`s withe corresp and type. 
 
 ````xml
@@ -83,6 +87,7 @@ If you want to give other administrative location information, use `settlement`.
 
 ````
 
+### Place Names
 a full example of how to encode the various possible placeNames is the following
 
 ````xml
@@ -98,12 +103,14 @@ a full example of how to encode the various possible placeNames is the following
 <region notAfter="1974" type="Province" ref="LOC6556Tegre"/>
 `````
 
+all placeName can take an xml:id if it is needed for referencing, following the above example. i.e. nothing prevents Mary of Zion to have a @xml:id='n5' AND @corresp='#n2'
+
 On referring to places, please look carefully for available records. e.g.:
 - LOC6569Tegray (Tǝgrāy historical province) vs LOC5932Tegray (contemporary regional state)
 - LOC6568Amhara (ʾAmhārā historical province) vs LOC1426Amhara (contemporary regional state)
 - LOC3577Gondar (Gondar town) vs LOC6554GondarineK (Gondarine Kingdom) 
 
-
+### Tabots
 For tabots please use an `ab[@type='tabot’]` including the number of the tabots and persNames[@type='tabot'] for each of the dedicatory persons. Avoid using @type for other persons mentioned in the texts.
 ````xml
 <ab type="tabot">
@@ -113,6 +120,11 @@ For tabots please use an `ab[@type='tabot’]` including the number of the tabot
    ref="PRS10777Madhane" type="tabot">Madḫane ʿĀlam</persName>
 </ab>
 ````
+
+### @source
+You can use the attribute `@source` to point to any xml:id within the file, most typically a bibl element to which you have assigned one. This is especially relevant if evidence is not clear and needs to be clearly attributed to a bibliographic source.
+
+
 
 ## creating a new record or deciding between institution and place
 
