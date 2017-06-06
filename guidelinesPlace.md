@@ -27,6 +27,18 @@ It can be expanded with much more information, following TEI guidelines for [`pl
       </body>
    </text>
 ```
+### alignment
+
+Use @sameAs inside place to declare the authority file. prefer Wikidata if an item is present, otherways use geonames. 
+
+`````xml
+<place type="region" sameAs="Q2894614">
+               <placeName>Wägära</placeName>
+               <placeName type="alt">Wäggära</placeName>
+            </place>
+`````
+
+GN id number should use a prefix gn:.
 
 ### type
 `type`contains a value from the [controlled list of Qualifiers](https://docs.google.com/spreadsheets/d/1a0LtliOVuXoRcDhgj3p5V1Z2i-M5k5_MkT6YgPgh04s/edit#gid=1295787771)
@@ -37,8 +49,10 @@ in `relation` allowed values of `@name` are
 
 Please, refer to Institution below for geo location and administrative location. Also place records can be enriched with this information.
 
+coordinates must be provided latitude longitude and separated only by one white space.
+
 ***
-### specifical encoding for institutions
+### specific encoding for repositories/institutions
 For Institutions where manuscripts are preserved, some more information is required.
 Please, note the `@subtype=‘institution’`.
 ```xml
@@ -121,10 +135,52 @@ For tabots please use an `ab[@type='tabot’]` including the number of the tabot
 </ab>
 ````
 
+## syriaca historical Geography schema alignment
+to encode historical places we follow in the above and what follows the Syriaca.org TEI manual for Historical Geography, with some divergences due to our project
+
 ### @source
 You can use the attribute `@source` to point to any xml:id within the file, most typically a bibl element to which you have assigned one. This is especially relevant if evidence is not clear and needs to be clearly attributed to a bibliographic source.
 
+example: 
 
+### relative location
+If the location of an ancient place which does not exist any more is known only in relation to another place, you can use `location[@type='relative']` and provide a description, for example "5 days walk from Gondar". You can encode with `measure` also the unit and quantity of the distance if you can and want to.
+
+example: 
+
+### state and certainty
+
+If the place does not exist any more, then you need to specify when it existed with a state element
+
+````xml
+<state type="existence" from="0410" to="0605">
+		<certainty locus='value' match="@from" notAfter="0410"/>
+		<certainty locus='value' match="@to" notBefore="0605"/>
+	</state>
+````
+if this is an attested place only in one source, note down that as well in @source or in `desc`
+
+example: 
+
+### event
+Any event affecting the definition of the place can be encoded and described in an event element as below. Examples are made up and will be replaced by real one asap.
+
+````xml
+<event when="1201" source="#Eae3-author">
+		<desc xml:lang="en">destruction of the city from the arabs</desc>
+	</event>
+
+````
+event can take also @notBefore and @notAfter, @from and @to.
+
+````xml
+<event from="1201" to="1256" source="#Eae3-author">
+		<desc xml:lang="en">capital of the region</desc>
+	</event>
+
+````
+
+example: 
 
 ## creating a new record or deciding between institution and place
 
