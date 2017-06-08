@@ -1486,13 +1486,17 @@ Please transcribe name starting with aleph with aleph.
     
     ʾƎsṭifānos and not Ǝsṭifānos
 
-Prepositions are always separated by the following word by a hyphen. In the case of names, both the preposition and the following word are written with a capital letter:
+Prepositions are always separated by the following word by a hyphen:
 
-    kāhǝnāt wa-diyāqonāt 
+ kāhǝnāt wa-diyāqonāt 
 
-    Ba-Ḫayla Mikāʾel and not Baḫayla Mikāʾel
+Names containing prepositions are however, spelled as one word:
 
+      Baḫayla Mikāʾel and not Ba-Ḫayla Mikāʾel
 
+      Zamikāʾel ʾAragāwi (not Za-Mikāʾel ʾAragāwi)
+ 
+      Naʾakkwǝto Laʾab (not La-ʾAb)
 
 ### Standardisation of transcription from Encyclopaedia Aethiopica
 
