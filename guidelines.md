@@ -729,6 +729,21 @@ You can also specify which leaves are blank, adding a `locus` immediately after 
 Give a `@xml:id` to each item in the list to be able to refer to this unit, 
 using “q” and a consecutive number. You can also nest lists, following the same id pattern used for [`msPart`](guidelines#identifiers) for example.
 
+Quires with an uneven dim[@unit] will ALWAYS need clarification of the phenomenon occurring as below. No item view will be loaded if only the following is given
+````xml
+WRONG ENCODING EXAMPLE
+<item xml:id="q2">
+           <dim unit="leaf">9</dim>
+       </item>
+````
+you need at least the following
+````xml
+<item xml:id="q2">
+           <dim unit="leaf">9</dim>
+1 added
+       </item>
+````
+
 To notate singletons and stubs, please use the following pattern as in Ethio-Spare
 
     6, stub after 3
