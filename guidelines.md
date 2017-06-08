@@ -963,6 +963,18 @@ Include always a `locus[@target]` to identify the position of the drawing.
 If you have notes about decorations in general, use a `summary` directly into `decoDesc`.
 Within this text simply use `ref` to refer to each `decoNote`. If there is a note about all miniatures and a note about all drawings of a certain type, then the sentence in description will point to the decoNotes involved.
 
+Legends of decorations should be copied in `<desc>` inside the corresponding `<decoNote>` and use `<q>`:
+```xml
+       <decoNote type="engraving" xml:id="d2">
+                          <locus target="#125v"/>
+                          <desc>
+                              <persName ref="PRS11251Erasmus">Saint Erasmus</persName> tortured and <persName ref="PRS11252Nicholas">saint Nicholas</persName>. 
+                             <q xml:lang="gez">ኤጲስ፡ ቆጶስ፡ ዘሮማ፡</q>
+                           </desc>
+                       </decoNote>
+```
+
+
 ##### Additions
 Always in physDesc, you can add a `additions` element, which will contain a `list` of additions. Each `item` will have a structure as follows. 
 `additions` should be used only for elements added later to the text!
