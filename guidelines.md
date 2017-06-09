@@ -1371,17 +1371,19 @@ You might have to encode excerpts or text. Please see BLorient719.xml for an exa
 |undeciphrable words|`orig`||text grey|
 |Words or lines skipped in omitted by the editor in transcription|`gap[@reason='omitted']`||.....|
 |ellipsis of words by author scribe|`gap[@reason='ellipsis']`||(...)|
-|used to indicate a material loss or a portion of text that is to be hypothesized for material reasons ("it was there!"), but which is lost for loss of the material |`gap[@reason='lost']`||[- ca. @quantity @unit -]|
-|text supplied by editor|`supplied[@reason='lost']`||[the supplied text]|
+|Lost text |`gap[@reason='lost']`|used to indicate a material loss or a portion of text that is to be hypothesized for material reasons ("it was there!"), but which is lost for loss of the material|[- ca. @quantity @unit -]|
+|text supplied by editor|`supplied[@reason='lost']`|are used to indicate some portions of text that were restored on the basis of philological and textual considerations|[the supplied text]|
+|text supplied by editor|`supplied[@reason='omitted']`|are used to indicate some portions of text that were integrated on the basis of philological and textual considerations|<the supplied text>|
+|text supplied by editor|`supplied[@reason='undefined']`||<the supplied text>|
 |text supplied by copist in the manuscript| `supplied[@reason='omitted']` |`ቃል፡ ዘ<add place="inline"><supplied reason="omitted">ማ</supplied></add>ርቆስ፡ ፼ወ፯፻` |<the omitted text> with a tooltip giving info on the position|
-|correction|`choice[sic[@resp] and corr[@resp]]`||this will print the corrected version and a tooltip which reports the original version and the author of it |
+|correction|`choice[sic[@resp] and corr[@resp]]`||this will print the corrected version and a tooltip which reports the original version and the author of it clicking on the correct form will toogle the other|
 |written upside down| `hi[@rend='reversed']` |
 |written in negative writing| `hi[@rend='negative']` |
-|text erased (scratched with a knife or similar) | `del[@rend=erasure]`|
+|text erased (scratched with a knife or similar) | `del[@rend=erasure]`||〚deleted text (when still legible)〛|
 |text crossed out with red or black ink, a line or dashes| `del[@rend=strikethrough]`|
 |text marked with dots above or below the line| `del[@rend=exponctuated]`|
 |text deleted or washed out, the material is untouched| `del[@rend=effaced]`|
-|text added above| `add[@place=above]`|
+|text added above| `add[@place=above]`| |all these will also have a popup indicating where the text was added|
 |text added below the line| `add[@place=below]`|
 |text added at the bottom| `add[@place=bottom]`|
 |text added within the body of the text| `add[@place=inline]`|
