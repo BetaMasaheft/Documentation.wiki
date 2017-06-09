@@ -1373,9 +1373,9 @@ You might have to encode excerpts or text. Please see BLorient719.xml for an exa
 |ellipsis of words by author scribe|`gap[@reason='ellipsis']`||(...)|
 |Lost text |`gap[@reason='lost']`|used to indicate a material loss or a portion of text that is to be hypothesized for material reasons ("it was there!"), but which is lost for loss of the material|[- ca. @quantity @unit -]|
 |text supplied by editor|`supplied[@reason='lost']`|are used to indicate some portions of text that were restored on the basis of philological and textual considerations|[the supplied text]|
-|text supplied by editor|`supplied[@reason='omitted']`|are used to indicate some portions of text that were integrated on the basis of philological and textual considerations|<the supplied text>|
-|text supplied by editor|`supplied[@reason='undefined']`||<the supplied text>|
-|text supplied by copist in the manuscript| `supplied[@reason='omitted']` |`ቃል፡ ዘ<add place="inline"><supplied reason="omitted">ማ</supplied></add>ርቆስ፡ ፼ወ፯፻` |<the omitted text> with a tooltip giving info on the position|
+|text supplied by editor|`supplied[@reason='omitted']`|are used to indicate some portions of text that were integrated on the basis of philological and textual considerations|&lt;the supplied text&gt;|
+|text supplied by editor|`supplied[@reason='undefined']`|please do not use this unless really necessary there are other nice options.|[the supplied text (?)]|
+|text supplied by copist in the manuscript| `ቃል፡ ዘ<add place="inline"><supplied reason="omitted">ማ</supplied></add>ርቆስ፡ ፼ወ፯፻` | see above for supplied and below for add|&lt;the omitted text&gt; with a tooltip giving info on the position|
 |correction|`choice[sic[@resp] and corr[@resp]]`||this will print the corrected version and a tooltip which reports the original version and the author of it clicking on the correct form will toogle the other|
 |written upside down| `hi[@rend='reversed']` |
 |written in negative writing| `hi[@rend='negative']` |
