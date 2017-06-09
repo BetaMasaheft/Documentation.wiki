@@ -1356,7 +1356,7 @@ The `@place` has specific values, as the schema will tell you. Please read caref
 Always point to the `handDesc` `xml:id`s of each `handNote` in a @hand attribute if you know who added a specific text or letter.
 
 #### In text
-You might have to encode excerpts or text. Please see BLorient719.xml for a full example. 
+You might have to encode excerpts or text. Please see BLorient719.xml for an example including some of these markup, or BDLaethe3.xml . 
 
 | description   | tag | usage  | current preview |
 | ------------- | ------------- |------------- |------------- |
@@ -1365,11 +1365,13 @@ You might have to encode excerpts or text. Please see BLorient719.xml for a full
 |text deleted removing material and rewritten|`subst/del[@rend'erasure'] and add[@place'overstrike']`|the  top layer of the parchment  was removed and the text was written again.|{text}|
 |marginal signs|`emph`||[word]|
 |a sign, pointing to the place where the text should be added |`<gap reason="illegible" unit="chars" quantity="1"/>`| you can vary unit and quantity. for characters, you will get a plus sign for each missing character|+|
-|spaces left blank for rubrication, never filled|`<gap reason="rubrication" unit="chars" quantity="1"/>`|||
+|spaces left blank for rubrication, never filled|`<space reason="rubrication" unit="chars" quantity="1"/>`||(@quantity @unit left for rubrication)|
 |underlined text|`hi[@rend="underline"]`||underlined|
 |unclear letters or words|`unclear`||word/letter?|
 |undeciphrable words|`orig`||text grey|
-|Words or lines skipped in transcription|`gap`||.....|
+|Words or lines skipped in omitted by the editor in transcription|`gap[@reason='omitted']`||.....|
+|ellipsis of words by author scribe|`gap[@reason='ellipsis']`||(...)|
+|used to indicate a material loss or a portion of text that is to be hypothesized for material reasons ("it was there!"), but which is lost for loss of the material |`gap[@reason='lost']`||[- ca. @quantity @unit -]|
 |text supplied by editor|`supplied[@reason='lost']`||[the supplied text]|
 |text supplied by copist in the manuscript| `supplied[@reason='omitted']` |`ቃል፡ ዘ<add place="inline"><supplied reason="omitted">ማ</supplied></add>ርቆስ፡ ፼ወ፯፻` |<the omitted text> with a tooltip giving info on the position|
 |correction|`choice[sic[@resp] and corr[@resp]]`||this will print the corrected version and a tooltip which reports the original version and the author of it |
