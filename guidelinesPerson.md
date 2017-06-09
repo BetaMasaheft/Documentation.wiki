@@ -121,11 +121,11 @@ also for `faith`you will find a list of values for `@type`
 * Church
 * notSpecified
 
-## VIAF
-please, always add the VIAF id, when known, using a @sameAs in the `person` element
+## Wikidata
+Use @sameAs inside person to declare the authority file. prefer Wikidata if an item is present, otherways use viaf.
 
 ````xml
-<person sex="1" sameAs="http://viaf.org/viaf/44281777">
+<person sex="1" sameAs="Q302">
 <persName xml:lang="gez" xml:id="n1">ኢየሱስ፡ ክርስቶስ፡</persName>
 ````
 
