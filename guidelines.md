@@ -993,6 +993,7 @@ Legends of decorations should be copied in `<desc>` inside the corresponding `<d
 ##### Additions
 Always in physDesc, you can add a `additions` element, which will contain a `list` of additions. Each `item` will have a structure as follows. 
 `additions` should be used only for elements added later to the text!
+A general note on all additions can be added before `list` within a `note` element.
 
 ```xml
 <list>
