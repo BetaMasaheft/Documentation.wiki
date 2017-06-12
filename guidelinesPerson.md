@@ -38,6 +38,9 @@ It can be expanded with much more information, following TEI guidelines for [`pe
       </body>
    </text>
 ```
+
+If you want to add a typical spelling which is used to search a name, like in https://github.com/SChAth/ScAthiop/issues/506, the safest place to add it so that it is indexed without affecting the actual content of the entry is in a new teiHeader//titleStmt/title
+
 ## surname forename
 Use surname and forename only for european names. for other names you can use `addName` `genName` (e.g. for the ordinal in the name of a king) or simply `name`. To `persName` you can give a `@type` with one of the following values:
 
