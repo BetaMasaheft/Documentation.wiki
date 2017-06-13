@@ -179,6 +179,12 @@ Please DO NOT use unknow as a value for any of this attributes. Simply do not en
 
 NOT `<locus from="20r" to="unknown"/>`
 
+A manuscript's existing foliation should not be shifted - it is possible to point to folia not included in the foliation by assigning individual leave numbers. This will lead to the inability to calculate the foliation. 
+
+```xml
+Two folios between <locus target="#66"/> and <locus target="#67"/>, <locus target="#66i"/> and <locus target="#66ii"/>, are so badly mutilated that only small corners - each not containing more than fragments of 4 letters - are preserved which have not been taken into account for the foliation of the manuscript.
+```
+
 ***
 
 ## language
