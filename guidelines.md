@@ -902,7 +902,7 @@ Allowed values of `@subtype` here are
 
 ##### Hands Description
 
-Into `handDesc` you can have as many `handNote` as you wish.
+Into `handDesc` you can have as many `handNote` as you wish. 
 
 ```xml
 <handNote script="Ethiopic" xml:id=“h1” corresp="#p1.2 #p1.3 #a4”>
@@ -944,12 +944,6 @@ Inside `handNote` you can also list abbreviations
        <locus target="#41r"/>
        <desc>wide, coloured (red and black), horizontal ornamental band over col. a-b, at the incipit of text I.-3), with three lateral pendants reaching l.6 whose the central one decorated with a cross; the horizontal band extends to the top of the page(interlaces, crosses).</desc>
   </decoNote>
-<decoNote type="rubrication" xml:id=“d2”>
-       <locus target="#41r"/>
-       <desc>Numbers and incipit of canons;
-       incipit of prayers; incipit of texts; elements of the punctuation
-       signs.</desc>
-  </decoNote>
 ```
 
 Available values of `@types` for decorations are
@@ -971,7 +965,6 @@ Available values of `@types` for decorations are
 * paratext
 * printmark
 * publishmark
-* rubrication (the use of red ink for headings / names etc. )
 * secondary
 * tooling
 * unspecified
