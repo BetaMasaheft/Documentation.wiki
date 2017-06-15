@@ -56,6 +56,8 @@ Use surname and forename only for european names. for other names you can use `a
 * hypocoristic 
 * patronymic  
 
+For international saints and biblical figures, the English name should be used. "Saint" as a title should be spelled with a capital and can be abbreviated St (without dot)
+
 ## Role
 If the name contains a role, please tag it as `roleName` and add a @type from the following list
 
