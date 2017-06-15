@@ -324,6 +324,23 @@ or a corresp pointing to another work
          </div>
 ````
 
+# Languages
+
+within langUsage all languages used in the file should be defined. It is not a problem if one of these statements is not relevant to the current record, but if another language is used, it should be defined.
+
+```xml
+ <langUsage>
+    <language ident="en">English</language>
+    <language ident="it">Italian</language>
+    <language ident="gez">Gəˁəz</language>
+ </langUsage>
+```
+If you add somewhere e.g. `<title xml:lang="am"/>`, there should be a language element in langUsage like the following
+
+`<language ident="am">Amharic</language>`
+the values of @ident here are restricted, so you should not be able to add e.g. amh as value for @ident and consequently use it in the file as value of @xml:lang.
+
 # Narrative Units
 
 The model file for a Narrative Unit is much simpler. Just assign a title to your file and add in the `body` a short description. You can mark up content as in any other entity. Recommended but not compulsory are a bibliography and a `listBibl[@type='relations']`
+
