@@ -508,6 +508,16 @@ Subscriptions stating that the text is completed,  which have not been added lat
  በረከቶሙ፡ ትኲን፡ ምስለ፡ ንጉሥነ፡ ኢያሱ፡ ለዓለመ፡ ዓለም፡፡ አሜን፡፡</explicit>
 ```
 
+###### Musical notation
+
+Information about musical notation can be given in `<notatedMusic>`
+
+   ```xml
+<notatedMusic>
+    <desc>Extensive musical notation.</desc>
+   </notatedMusic>
+```
+
 ##### msItem for contents of a work
 > N.B.: You can nest into a `msItem` also other `msItems` which describe part of a work. If the content is partial, you can use `@defective` with the value true. Default is false and is not encoded.
 
