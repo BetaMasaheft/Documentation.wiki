@@ -1142,7 +1142,7 @@ you can use sealDesc and seal for seals reported in the catologue description. T
 
 #### History
 
-Event in the history of a manuscript part can be described in `history`. These events are grouped in:
+Events in the history of a manuscript part can be described in `history`. These events are grouped in:
  * `acquisition` 
  * `origin` 
  * `provenance` 
