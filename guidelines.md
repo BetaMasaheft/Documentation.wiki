@@ -1130,16 +1130,13 @@ For `decoNote[@type=‘bindingMaterial’]` use `material` with a key equal to o
 
 ##### Seals
 
-you can use sealDesc and seal for seals reported in the catologue description
+you can use sealDesc and seal for seals reported in the catologue description. This should only be used for seals made out of wax and not be confused with stamps and ownership marks, which are encoded under "extras".
 
 ````xml
 <sealDesc>
   <seal xml:id="s1">
-    <p><locus target="#3r"/> Part of the seal of <persName ref="PRS7006Menilek"/> in violet ink.</p>
+    <p><locus target="#3r"/> ....</p>
   </seal>
-  <seal xml:id="s2">
-     <p><locus target="#64v"/> The entire seal of <persName ref="PRS7006Menilek"/> in violet ink.</p>
- </seal>
 </sealDesc>
 ````
 
