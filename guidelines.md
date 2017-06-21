@@ -1301,17 +1301,22 @@ then in `locus` together with the other attributes add again the `@facs` contain
 TEI can express much more precisely where the uncertainty about a certain information provided is using the element certainty.
 
 ````xml
-     <title type="Complete" ref="LIT1716Kidanz"><certainty locus="value" match="../@type" cert="low"></title>
+     <title type="complete" ref="LIT1716Kidanz"><certainty locus="value" match="../@type" cert="low"></title>
 ````
 
 instead of
 
 ````xml
-     <title type="Complete" cert="low" ref="LIT1716Kidanz"/>
+     <title type="complete" cert="low" ref="LIT1716Kidanz"/>
 `````
 
 will express that the uncertainty is about the completeness of the work referenced, not about the work generally.
 Please refer to the TEI guidelines for further guidance and example of how to use this element.
+Note that an alternative for the aspect of the markup in question can be given in `assertedValue`:
+
+````xml
+<persName ref="PRS11436Cyriacus" role="owner"><certainty locus="value" match="../@role" assertedValue="other" cert="low"/>
+`````
 
 ## Text Encoding
 
