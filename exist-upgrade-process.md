@@ -101,6 +101,11 @@ $ sudo tools/yajsw/bin/installDaemon.sh
 ````
 * answer n when prompted
 
+* start deamon to run as a service
+
+````
+$ sudo tools/yajsw/bin/startDaemon.sh
+````
 
 ## then in both cases:
 
