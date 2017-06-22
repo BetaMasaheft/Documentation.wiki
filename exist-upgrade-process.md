@@ -115,14 +115,18 @@ $ sudo tools/yajsw/bin/startDaemon.sh
     * [expath](http://exist-db.org/exist/apps/public-repo/packages/expath-crypto-exist-lib.html?eXist-db-min-version=2.3.0)
 * create new admin account (if not Pietro, you will need to change password where used)
 
+### restore users
+`````
+sudo bin/backup.sh -u admin -p adminPass -r /etc/ExistBackupDATE/db/system/security/__contents__.xml
+`````
 ### import apps from backup
 import one by one. MAKE SURE TO POINT TO THE CORRECT BACKUP!
 `````
-sudo bin/backup.sh -u admin -p admin-pass -r /etc/ExistBackupDATE/db/system/config/__contents__.xml
+sudo bin/backup.sh -u admin -p adminPass -r /etc/ExistBackupDATE/db/system/config/__contents__.xml
 `````
 and then import configuration
 `````
-sudo bin/backup.sh -u admin -p admin-pass -r /etc/ExistBackupDATE/db/system/config/__contents__.xml
+sudo bin/backup.sh -u admin -p adminPass -r /etc/ExistBackupDATE/db/system/config/__contents__.xml
 `````
 
 
