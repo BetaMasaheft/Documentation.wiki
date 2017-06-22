@@ -184,6 +184,13 @@ If the place does not exist any more, then you need to specify when it existed w
 		<certainty locus='value' match="@to" notBefore="0605"/>
 	</state>
 ````
+Also the following is perfectly fine, and perhaps preferable, stating without further precision that the place is attested in one of the main periodizations, in this example Aksumite
+````xml
+<state type="existence" ref="Aks"/>
+````
+the ref points to an Authority list file Aks.xml which contains the permalink to the PeriodO definition, in this case http://n2t.net/ark:/99152/p03tcss4qvv.
+
+
 if this is an attested place only in one source, note down that as well in @source or in `desc`
 
 example: 
