@@ -4,7 +4,7 @@
 * change directory to /webapp/WEB-INF/data/export 
 * unzip the zip backup in /etc/ 
 ````
-unzip THELATESTBACKUP.zip /etc/ExistBackupDATEOFTHEBACKUP
+unzip THELATESTBACKUP.zip -d /etc/ExistBackupDATEOFTHEBACKUP
 ````
 
 ## install JAVA and eXist-db
