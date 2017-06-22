@@ -1,3 +1,11 @@
+## take the occasion to also upgrade the server!
+````
+sudo apt-get update
+sudo apt-get upgrade
+sudo unattended-upgrade
+sudo reboot
+````
+
 ## preparation
 * backup apps and collection.conf
 * trigger a zip backup from dashboard
