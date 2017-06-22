@@ -143,6 +143,20 @@ You can use the attribute `@source` to point to any xml:id within the file, most
 
 example: 
 
+````xml
+<location source="#Smidt">
+                  <geo>14.1666 38.8333</geo>
+                  <height>1975 m</height>
+               </location>
+               <listBibl type="secondary">
+                  
+                  <bibl xml:id="Smidt">
+                     <ptr target="bm:Smidt2010EnAeTegray"/>
+                     
+                  </bibl>
+</listBibl>
+````
+
 ### relative location
 If the location of an ancient place which does not exist any more is known only in relation to another place, you can use `location[@type='relative']` and provide a description, for example "5 days walk from Gondar". You can encode with `measure` also the unit and quantity of the distance if you can and want to.
 
