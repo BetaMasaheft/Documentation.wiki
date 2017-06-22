@@ -191,9 +191,22 @@ Also the following is perfectly fine, and perhaps preferable, stating without fu
 the ref points to an Authority list file Aks.xml which contains the permalink to the PeriodO definition, in this case http://n2t.net/ark:/99152/p03tcss4qvv.
 
 
-if this is an attested place only in one source, note down that as well in @source or in `desc`
+if this is an attested place only in one source, note down that as well in @source or in a `desc` or `note`. In the example below we found in Smith's Dictionary of Greek and Roman Geography the passage in Ptolemy where port of the Adulitae is mentioned and we have added a note about it linking to the bibl element as its source. The note has also a cRef to point to the exact passage in perseus. 
 
 example: 
+
+````xml
+<listBibl>
+...
+<bibl xml:id="Smith">
+               <ptr  target="bm:SmithGreekRomanGeo"/>
+               <citedRange unit="item">s.v. Adu'le or Adu'lis</citedRange>
+            </bibl>
+            </listBibl>
+               <note></note>
+               
+               <note source="#Smith"><ref cRef="http://data.perseus.org/citations/urn:cts:greekLit:tlg0363.tlg007.perseus-grc1:4.7">Ptolemy 4.7.8</ref></note>
+````
 
 ### event
 Any event affecting the definition of the place can be encoded and described in an event element as below. Examples are made up and will be replaced by real one asap.
