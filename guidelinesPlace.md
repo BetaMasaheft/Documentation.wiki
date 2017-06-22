@@ -161,6 +161,18 @@ example:
 If the location of an ancient place which does not exist any more is known only in relation to another place, you can use `location[@type='relative']` and provide a description, for example "5 days walk from Gondar". You can encode with `measure` also the unit and quantity of the distance if you can and want to.
 
 example: 
+````xml
+<place type="port" sameAs="Q378940">
+               <placeName>Adulis</placeName>
+               <location type="relative" source="#FattovichMunro"><desc>20 stades from the actual port</desc></location>
+            <listBibl type="secondary">
+               <bibl xml:id="FattovichMunro">
+                  <ptr target="bm:FattovichMunro2003EnAeAdulis"/>
+               </bibl>
+            </listBibl>
+               <note></note>
+            </place>
+````
 
 ### state and certainty
 
