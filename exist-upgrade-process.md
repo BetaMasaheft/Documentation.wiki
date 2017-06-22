@@ -117,16 +117,16 @@ $ sudo tools/yajsw/bin/startDaemon.sh
 
 ### restore users
 `````
-sudo bin/backup.sh -u admin -p adminPass -r /etc/ExistBackupDATE/db/system/security/__contents__.xml
+sudo bin/backup.sh -u admin -p adminPass -P adminpassofbackup -r /etc/ExistBackupDATE/db/system/security/__contents__.xml
 `````
 ### import apps from backup
 import one by one. MAKE SURE TO POINT TO THE CORRECT BACKUP!
 `````
-sudo bin/backup.sh -u admin -p adminPass -r /etc/ExistBackupDATE/db/system/config/__contents__.xml
+sudo bin/backup.sh -u admin -p adminPass -P adminpassofbackup -r /etc/ExistBackupDATE/db/system/config/__contents__.xml
 `````
 and then import configuration
 `````
-sudo bin/backup.sh -u admin -p adminPass -r /etc/ExistBackupDATE/db/system/config/__contents__.xml
+sudo bin/backup.sh -u admin -p adminPass -P adminpassofbackup -r /etc/ExistBackupDATE/db/system/config/__contents__.xml
 `````
 
 
