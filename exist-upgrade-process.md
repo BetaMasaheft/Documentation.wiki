@@ -1,4 +1,4 @@
-## prepare
+## preparation
 * backup apps and collection.conf
 * trigger a zip backup from dashboard
 * change directory to /webapp/WEB-INF/data/export 
@@ -142,6 +142,7 @@ sudo bin/backup.sh -u admin -p adminPass -P adminpassofbackup -r /etc/ExistBacku
 * index all collections with reindex files in each admin folder
 * set up regular backups, following this instructions: http://exist-db.org/exist/apps/doc/backup.xml
 * use BetMas/admin/users.xql and BetMas/admin/permissions.xql to create accounts and set correct permissions to modules and collections. this sets the users also for dict
+* test git sync
 * open, minor modify and save rest Xquery files to updated restxq.register
 
 ## done?
