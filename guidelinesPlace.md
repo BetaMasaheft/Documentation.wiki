@@ -1,3 +1,7 @@
+please read the content at the following links before starting:
+https://pleiades.stoa.org/help/conceptual-overview
+
+
 This example record contains information about a single place, at whatever granularity. It is thus important to state relationships with other places when possible and typologies.
 
 Coordinates are used to display the place on a map and can be obtained from openstreetmap for example, adding a pointer for a place there.
