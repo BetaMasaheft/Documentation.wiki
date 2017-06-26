@@ -1,4 +1,4 @@
-This record contains information about a single place, at whatever granularity. It is thus important to state relationships with other places when possible and typologies.
+This example record contains information about a single place, at whatever granularity. It is thus important to state relationships with other places when possible and typologies.
 
 Coordinates are used to display the place on a map and can be obtained from openstreetmap for example, adding a pointer for a place there.
 
@@ -27,6 +27,37 @@ It can be expanded with much more information, following TEI guidelines for [`pl
       </body>
    </text>
 ```
+### new records
+Before creating new entities for PLACES like Stuttgart, Paris, London, etc. which unlike all institutions are very much unlikely to receive specific descriptions by this project, use external links to geonames ids as follows.
+
+```xml
+<country ref="gn:2017370"/> 
+<settlement ref="gn:498817"/>
+```
+(same for placeName and region)
+
+to decide whether to create a new place record or not if in doubt, try the following. 
+check if there is a record already in our list
+* if yes, then 
+    1. check if there is also a wikidata item (you can simply google what you are looking for, open the correct wikipedia page you find and hit the wikidata item link on the left.
+        * if yes add a @sameAs attribute with the Q id in the url or at the top of the item. 
+    1. check if there is also a record in geonames.org
+        * if yes add a @sameAs attribute to place linking to such geonames id.
+        * if not leave the record
+    1. add a ref to our record
+* if not, then
+    1. check if there is also a wikidata item
+    1. check if it is in geonames.org
+        * if yes add the uri in the @ref 
+        * if not (but check thoroughly, because it would be an exception) create a new place record 
+
+generally, when possible I would always prefer an external link to an authority file for places out of scope which we are not going to describe or give details about. If there is already a record, no need to delete it or update it. Simply add the geonames ID.
+
+adding references to places not in our db:
+* for ancient places prefere pleiades, with namespace pleiades: e.g.
+* for places related to coptic literary tradition use PAThs paths: 
+
+
 ### alignment
 
 Use @sameAs inside place to declare the authority file. prefer Wikidata if an item is present, otherways use geonames. 
