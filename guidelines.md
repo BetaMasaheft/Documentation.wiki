@@ -62,8 +62,8 @@ The manuscript ID should be composed of:
 BAVet1
 The collection and the numeral should be given as they are in the current/most commonly used official shelfmark of the manuscript.
 
-If the manuscript has not yet been catalogued and/or has no shelfmark, an ID has to created individually, following as much as possible the usual process_
-- The abbreviation of the insitution holding the manuscript, as it is contained in the insitution ID, written in capitals
+If the manuscript has not yet been catalogued and/or has no shelf mark, an ID has to created individually, following as much as possible the usual process_
+- The abbreviation of the institution holding the manuscript, as it is contained in the institution ID, written in capitals
 - If no more information is available, the ID can be created with a work contained in the manuscript and a numeral, such as:
 TMChronicle1
 
@@ -131,7 +131,7 @@ To link to a manuscript in vHMML, please, use the provided permalink in the meta
 
      <ref type="mss" corresp="https://w3id.org/vhmml/readingRoom/view/133001">
 
-For citations, like Matthew 14, 3 use ref with a @cRef containing the urn which you can get from perseus catalogue searching for the passage.
+For citations, like Matthew 14, 3 use ref with a @cRef containing the urn which you can get from Perseus catalogue searching for the passage.
 
      <ref cRef="urn:cts:greekLit:tlg0031.tlg001.perseus-grc1:14.3">Matthew 14, 3</ref> 
 
@@ -230,11 +230,14 @@ Before creating new entities for PLACES like Stuttgart, Paris, London, etc. whic
 to decide whether to create a new place record or not if in doubt, try the following. 
 * check if there is a record already in our list
     * if yes, then 
+          1. check if there is also a wikidata item (you can simply google what you are looking for, open the correct wikipedia page you find and hit the wikidata item link on the left.
+		* if yes add a @sameAs attribute with the Q id in the url or at the top of the item. 
           1. check if there is also a record in geonames.org
                * if yes add a @sameAs attribute to place linking to such geonames id.
                * if not leave the record
           1. add a ref to our record
     * if not, then
+          1. check if there is also a wikidata item
           1. check if it is in geonames.org
                 * if yes add the uri in the @ref 
                 * if not (but check thoroughly, because it would be an exception) create a new place record 
