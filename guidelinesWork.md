@@ -249,12 +249,17 @@ notBefore="1540"
 notAfter="1559">ሼዋ፡</placeName> 
 እመንገለ፡ምድረ፡ 
 <placeName 
-ref="gn:444187" 
+ref="LOC5932Tegray" 
 notBefore="1540" 
 notAfter="1559">ትግራይ፡</placeName>
  ከመ፡ ይርአይ፡ መርዔቶ፡ bእለ፡ ህየ፡ በጽድቅ፡ ወይዋሄ፡ cሕዝቦ፡ በርትዕ። ወበጽሐ፡</ab>
 
 `````
+to choose which id to use consider the following:
+
+- if it is a place of interest for ethiopian studies or attested in ethiopia, then use one of our internal ids or create a new record if none is yet available
+- if it is an ancient place but not in ethiopia, like Jordan, Rome, etc. then search pleaides and use a pleiades id prefixed with pleaides: e.g. for Jordan River use plaeides:687932
+- if it is an ancient place not of our interest and not relevant for pleiades, check in wikidata and enter the item id (starting with Q)
 
 you can also add a @resp with the id of one of our person records or editors and a @source with a list of bm:tags from the Zotero Ethiostudies group library.
 
