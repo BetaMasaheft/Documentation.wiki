@@ -230,11 +230,14 @@ Before creating new entities for PLACES like Stuttgart, Paris, London, etc. whic
 to decide whether to create a new place record or not if in doubt, try the following. 
 * check if there is a record already in our list
     * if yes, then 
+          1. check if there is also a wikidata item (you can simply google what you are looking for, open the correct wikipedia page you find and hit the wikidata item link on the left.
+		* if yes add a @sameAs attribute with the Q id in the url or at the top of the item. 
           1. check if there is also a record in geonames.org
                * if yes add a @sameAs attribute to place linking to such geonames id.
                * if not leave the record
           1. add a ref to our record
     * if not, then
+          1. check if there is also a wikidata item
           1. check if it is in geonames.org
                 * if yes add the uri in the @ref 
                 * if not (but check thoroughly, because it would be an exception) create a new place record 
