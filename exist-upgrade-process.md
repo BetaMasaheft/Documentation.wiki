@@ -7,6 +7,10 @@ sometimes it breaks and needs reindexing.
 `````
 sudo bin/client.sh -i -c /db -u AdminUN -P AdminPassword
 `````
+
+### backup
+there are regular backups triggered from conf.xml which are saved on the server and .xar which are downloaded occasionally (after major changes). full backups in zip are also saved on pietro local computer
+
 ## take the occasion to also upgrade the server!
 ````
 sudo apt-get update
