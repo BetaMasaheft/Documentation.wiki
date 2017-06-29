@@ -16,7 +16,10 @@ sudo reboot
 ````
 
 ## preparation
-* backup apps and collection.conf
+* backup apps and collection.conf. if dashboard does not work but exist is running, use
+`````
+sudo bin/backup.sh -u Admin -p admin-password -b /db -d /etc/nameofdirectory
+`````
 * trigger a zip backup from dashboard
 * change directory to /webapp/WEB-INF/data/export 
 * unzip the zip backup in /etc/ 
