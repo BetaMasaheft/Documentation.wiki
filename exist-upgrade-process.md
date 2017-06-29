@@ -70,6 +70,8 @@ these are set with the following syntax in this file [doc](http://yajsw.sourcefo
 * wrapper.app.env.GIT_SECRETn=VALUE
 
 the token will need to be regenerated and copied here, while it is better to set the new value for the secrets here and before saving the file in nano, make sure you copied them in each repo
+There is a file on pietros computer called wrapper variables with the latest used values
+
 * set java min heap to 512 and max to 4096
 
 * install deamon to run as a service
