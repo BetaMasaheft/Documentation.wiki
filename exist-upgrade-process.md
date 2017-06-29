@@ -1,3 +1,12 @@
+### restarting
+
+to restart exist it might be simply a metter of rebooting the server, becuase the deamon is used as far as I understand.
+
+sometimes it breaks and needs reindexing.
+
+`````
+sudo bin/client.sh -i -c /db -u AdminUN -P AdminPassword
+`````
 ## take the occasion to also upgrade the server!
 ````
 sudo apt-get update
