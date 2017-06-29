@@ -46,7 +46,7 @@ sudo bin/backup.sh -u Admin -p admin-password -b /db -d /etc/nameofdirectory
 * echo the variable `echo JAVA_HOME`
 
 ````
-$ sudo JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/jre" ./build.sh
+$ sudo JAVA_HOME="/usr/local/java/jdk1.8.0_131" ./build.sh
 ````
 
 * set environment variables in /yajsw/conf/wrapper.conf
