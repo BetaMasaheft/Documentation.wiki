@@ -156,7 +156,7 @@ all placeName can take an xml:id if it is needed for referencing, following the 
 
 You can enter into placeName a `note` element where to describe the denomination more in detail, see for example LOC1261Adulis
 
-````
+````xml
 <placeName xml:id="n4" xml:lang="la" type="alt" source="#FattovichMunro">Adulitae
                      <note source="#Smith"><ref
                         cRef="http://data.perseus.org/citations/urn:cts:greekLit:tlg0363.tlg007.perseus-grc1:4.7"
