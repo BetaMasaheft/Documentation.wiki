@@ -154,6 +154,23 @@ a full example of how to encode the various possible placeNames is the following
 
 all placeName can take an xml:id if it is needed for referencing, following the above example. i.e. nothing prevents Mary of Zion to have a @xml:id='n5' AND @corresp='#n2'
 
+You can enter into placeName a `note` element where to describe the denomination more in detail, see for example LOC1261Adulis
+
+````
+<placeName xml:id="n4" xml:lang="la" type="alt" source="#FattovichMunro">Adulitae
+                     <note source="#Smith"><ref
+                        cRef="http://data.perseus.org/citations/urn:cts:greekLit:tlg0363.tlg007.perseus-grc1:4.7"
+                        >Ptolemy 4.7.8</ref></note><note source="#Epiphanius">
+                     Epiphanius (listing nine kingdoms of the 'Indians', he refers to the Adulites
+                     other then to the Aksumites)</note></placeName>
+               <placeName xml:id="n5" type="alt" source="#FattovichMunro">WDTT <note
+                     source="#FattovichMunro">The geographical lists of the Egyptian 18th
+                     dynasty (<date when="-1450" precision="low">ca. 1450
+                  B.C.</date>)</note></placeName>
+               
+````
+use this especially if you need to provide specific sources for this name of the place 
+
 On referring to places, please look carefully for available records. e.g.:
 - LOC6569Tegray (Tǝgrāy historical province) vs LOC5932Tegray (contemporary regional state)
 - LOC6568Amhara (ʾAmhārā historical province) vs LOC1426Amhara (contemporary regional state)
