@@ -573,8 +573,6 @@ saws:isVersionInAnotherLanguageOf
 
 saws:contains
 
-ecrm:P57_has_number_of_parts
-
 ecrm:CLP46i_may_form_part_of
 
 saws:isDifferentTo
@@ -621,6 +619,10 @@ ecrm:P129i_is_subject_of
 
 ###### person-place
 syriaca:has-relation-to-place
+
+
+DEPRECATED, PLEASE DONT USE THIS: 
+* ecrm:P57_has_number_of_parts
 
 
 ##### Colophon
