@@ -1,6 +1,6 @@
 ## modern persons information and wikidata linking 
 
-**improve records about important ethiopian political/social figures **
+**improve records about important ethiopian political - social figures**
 
 ## set up requirements
 you will need to work on the persons repository using oxygen and commit to git. you will need a wikidata account.
