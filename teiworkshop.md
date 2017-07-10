@@ -30,15 +30,15 @@ for each session, with decreasing intensity there will be a brief theory/descrip
 The presentations will slowly go though some of the data to give to all at least some information also on that, even if the task does not touch on that point. 
 
 ## tasks
-|participant|assignment|
-|----|----|
-|Hiruie |[short titles of works](task1)|
-|Magda |[english translations and local fixing in Dillmann](task2)|
-|Nafisa |[Gadla lalibala manuscripts encoding](task3)|
-|Vitagrazia |[Nested divs in Dillmann fixing](task4)|
-| Sisay |[mark placeNames with ids in a text](task5)|
-| Hewan Semon |[modern persons information and wikidata linking](task6)|
-|Alessandro |[Apparatus criticus in the letter of Eusebius to Carpiano](task7)|
+|participant|assignment|tutor|
+|----|----|---|
+|Hiruie |[short titles of works](task1)|Dorothea|
+|Magda |[english translations and local fixing in Dillmann](task2)|Solomon|
+|Nafisa |[Gadla lalibala manuscripts encoding](task3)|Dorothea|
+|Vitagrazia |[Nested divs in Dillmann fixing](task4)|Pietro|
+| Sisay |[mark placeNames with ids in a text](task5)|Solomon|
+| Hewan Semon |[modern persons information and wikidata linking](task6)|Pietro|
+|Alessandro |[Apparatus criticus in the letter of Eusebius to Carpiano](task7)|Pietro|
 
 Assignments might be altered if there is a specific desire to contribute on a different issue among these:
 * https://github.com/SChAth/ScAthiop/issues
