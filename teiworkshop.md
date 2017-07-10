@@ -33,11 +33,11 @@ The presentations will slowly go though some of the data to give to all at least
 |participant|assignment|tutor|
 |----|----|---|
 |Hiruie |[short titles of works](task1)|Dorothea|
-|Magda |[english translations and local fixing in Dillmann](task2)|Solomon|
+|Magda |[english translations and local fixing in Dillmann](task2)|Pietro|
 |Nafisa |[Gadla lalibala manuscripts encoding](task3)|Dorothea|
 |Vitagrazia |[Nested divs in Dillmann fixing](task4)|Pietro|
 | Sisay |[mark placeNames with ids in a text](task5)|Solomon|
-| Hewan Semon |[modern persons information and wikidata linking](task6)|Pietro|
+| Hewan Semon |[modern persons information and wikidata linking](task6)|Solomon|
 |Alessandro |[Apparatus criticus in the letter of Eusebius to Carpiano](task7)|Pietro|
 
 Assignments might be altered if there is a specific desire to contribute on a different issue among these:
