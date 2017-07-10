@@ -1,12 +1,12 @@
 ## Gadla lalibala manuscripts encoding
 
-**complete the structure encoding for the manuscripts of Gadla Lalibala**
+**complete the structure encoding for the manuscripts BL Orient 718 of Gadla Lalibala**
 
 ## set up requirements
 you will need to have the needed metdata at hand
 
 ## workflow
-- create a record for each manuscript with the app function, following carefully the instructions.
+- open the record of the manuscript with the editor, following carefully the instructions.
 - commit the files and check that they are there
 - open in your editor the files you want to work on
 - for each file enter at least the structure of the contents as msPart elements and msItems elements, following the markup guidelines in this wiki
