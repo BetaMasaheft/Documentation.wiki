@@ -1,5 +1,7 @@
 ## modern persons information and wikidata linking 
 
+source: https://github.com/SChAth/ScAthiop/issues/438
+
 **improve records about important ethiopian political - social figures**
 
 ## set up requirements
