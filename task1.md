@@ -10,10 +10,10 @@ keep it open, beside the betamasaheft website.
 
 ## workflow
 for each entry in the abbreviation list, either see the id or search the title in the bm database. 
-open the corresponding file in your editor
-add a title element as required containing the correct abbreviation without spaces, e.g. `<title type="short">1 Esr.</title>` in the file LIT1377Bookof.
-add a change element describing the change made
-validate and save the file
-commit to git repository
+- open the corresponding file in your editor
+- add a title element as required containing the correct abbreviation without spaces, e.g. `<title type="short">1 Esr.</title>` in the file LIT1377Bookof.
+- add a change element describing the change made
+- validate and save the file
+- commit to git repository
 
 [back to workshop page](teiworkshop)
