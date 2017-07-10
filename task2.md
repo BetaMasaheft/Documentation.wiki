@@ -16,5 +16,6 @@ http://betamasaheft.aai.uni-hamburg.de/Dillmann/list
 - set the source to TraCES
 - enter the translation and any other information wanted. a translation would be typically entered as >en>THETRANSLATEDWORD>
 - save
+- if you notice unmarked references, bibliographic entries missing correct encoding, spaces which need change, etc, please, update also the latin sense with source Dillmann
 
 [back to workshop page](teiworkshop)
