@@ -21,7 +21,7 @@ Please, download on your machine
 | 13.7 | 12:30-14:30 |	Introduction to BetaMasaheft and digital lexicon demo by pietro. |
 | 14.7 | 10:00-12:00	|  going through a manuscript record (Dorothea), a work record (Solomon) and an entry in the lexicon (Pietro), going through a place record (Dorothea) and a person record (Solomon). maps, relations, and connection with other projects |
 | 14.7 | 12:30-14:30 |	introduction to xpath, carry out in common room with work on single tasks |
-| 15.7 | 10:00-12:00 |	reports on the work done and revision of the tasks carried out, problems and solutions. Questions |
+| 15.7 | 10:00-12:00 |	reports on the work done and revision of the tasks carried out, problems and solutions. Questions, feedback on workshop |
 
 The workshop is thought to be for you an occasion to learn by doing. Each participant will carry on a task and report about it at the end of the workshop with a brief presentation about what she/he managed to do and how. Tasks should be more or less adequate to each participant.
 
