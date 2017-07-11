@@ -36,7 +36,7 @@ The presentations will slowly go though some of the data to give to all at least
 |Magda |[english translations and local fixing in Dillmann](task2)|Pietro|
 |Nafisa |[Gadla lalibala manuscripts encoding](task3)|Dorothea|
 |Vitagrazia |[Nested divs in Dillmann fixing](task4)|Pietro|
-| Sisay |[mark placeNames with ids in a text](task5)|Solomon|
+| Sisay |[mark placeNames with ids in a text](task5) or [add metadata for History of Gondar](task8)|Solomon|
 | Hewan Semon |[modern persons information and wikidata linking](task6)|Solomon|
 |Alessandro |[Apparatus criticus in the letter of Eusebius to Carpiano](task7)|Pietro|
 
