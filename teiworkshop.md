@@ -32,7 +32,7 @@ The presentations will slowly go though some of the data to give to all at least
 ## tasks
 |participant|assignment|tutor|
 |----|----|---|
-|Hiruie |[short titles of works](task1)|Dorothea|
+|Daria|[short titles of works](task1)|Dorothea|
 |Magda |[english translations and local fixing in Dillmann](task2)|Pietro|
 |Nafisa |[Gadla lalibala manuscripts encoding](task3)|Dorothea|
 |Vitagrazia |[Nested divs in Dillmann fixing](task4)|Pietro|
