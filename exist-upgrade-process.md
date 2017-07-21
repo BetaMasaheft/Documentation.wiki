@@ -32,7 +32,7 @@ there are regular backups triggered from conf.xml which are saved on the server 
 [cron-trigger](http://www.quartz-scheduler.org/documentation/quartz-2.x/tutorials/crontrigger.html)
  is currently set to fire at 5:00 every day and do an incremental backup. 
 Every two incremental it will do a full backup, which means a full backup every 2 days. One day incremental, one day full.
-A full backup takes at the moment more or less 300Mb, which means that the space available on the main disk will be over very quickly.
+A full backup takes at the moment more or less 500Mb (due to the presence of the .xar files in system/repo/), which means that the space available on the main disk will be over very quickly.
 Therefore weekly the /webapp/WEB-INF/data/export directory needs to be cleaned.
 `crontab` has a job as follows to move every week all the files in this directory to the additional hard disk with 100GB space at /media/add
 
