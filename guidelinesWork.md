@@ -128,6 +128,8 @@ containing ids of the work pointing eventually to the title in titleStmt.
 
 ***
 ## Witnesses
+We use `<witness>` for those manuscripts which are **actually used** for the edition we are going to provide in the `div[@type='edition']`. All catalogued manuscripts containing the work are displayed in the app anyway.
+
 ```xml
 <listWit>
      <witness cert="low" corresp="EMML1234"/>
