@@ -1,5 +1,11 @@
 ### restarting
 
+if you reboot, you need at the moment also to restart the iipi image server 
+
+````
+spawn-fcgi -f /usr/lib/iipimage-server/iipsrv.fcgi -a 127.0.0.1 -p 9000
+````
+
 to restart exist it might be simply a metter of rebooting the server, becuase the deamon is used as far as I understand.
 
 sometimes it breaks and needs reindexing.
