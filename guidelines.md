@@ -750,6 +750,15 @@ You can also specify which leaves are blank, adding a `locus` immediately after 
 Give a `@xml:id` to each item in the list to be able to refer to this unit, 
 using “q” and a consecutive number. You can also nest lists, following the same id pattern used for [`msPart`](guidelines#identifiers) for example.
 
+If only general information on the collation is provided and no quire structure is given, this information can be stated in a `<note>` inside `<collation>`:
+```xml
+<collation>
+<note>
+The textual sequence of the manuscript is disturbed, see <ref target="#ms_i1.1"/>.
+</note>
+</collation>
+```
+
 Quires with an uneven dim[@unit] will ALWAYS need clarification of the phenomenon occurring as below. No item view will be loaded if only the following is given
 ````xml
 WRONG ENCODING EXAMPLE
