@@ -9,6 +9,7 @@
 * [Data](spec#data-management)
 * [Dictionary](spec#dictionary-and-lemmatization)
 * [Workflow](spec#workflow)
+* [easy/repetitive tasks](relatively-easy-or-repetitive-tasks-which-could-be-carried-out)
 
 ***
 ## for team members

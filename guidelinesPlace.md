@@ -1,4 +1,8 @@
-This record contains information about a single place, at whatever granularity. It is thus important to state relationships with other places when possible and typologies.
+please read the content at the following links before starting:
+https://pleiades.stoa.org/help/conceptual-overview
+
+
+This example record contains information about a single place, at whatever granularity. It is thus important to state relationships with other places when possible and typologies.
 
 Coordinates are used to display the place on a map and can be obtained from openstreetmap for example, adding a pointer for a place there.
 
@@ -27,6 +31,37 @@ It can be expanded with much more information, following TEI guidelines for [`pl
       </body>
    </text>
 ```
+### new records
+Before creating new entities for PLACES like Stuttgart, Paris, London, etc. which unlike all institutions are very much unlikely to receive specific descriptions by this project, use external links to geonames ids as follows.
+
+```xml
+<country ref="gn:2017370"/> 
+<settlement ref="gn:498817"/>
+```
+(same for placeName and region)
+
+to decide whether to create a new place record or not if in doubt, try the following. 
+check if there is a record already in our list
+* if yes, then 
+    1. check if there is also a wikidata item (you can simply google what you are looking for, open the correct wikipedia page you find and hit the wikidata item link on the left.
+        * if yes add a @sameAs attribute with the Q id in the url or at the top of the item. 
+    1. check if there is also a record in geonames.org
+        * if yes add a @sameAs attribute to place linking to such geonames id.
+        * if not leave the record
+    1. add a ref to our record
+* if not, then
+    1. check if there is also a wikidata item
+    1. check if it is in geonames.org
+        * if yes add the uri in the @ref 
+        * if not (but check thoroughly, because it would be an exception) create a new place record 
+
+generally, when possible I would always prefer an external link to an authority file for places out of scope which we are not going to describe or give details about. If there is already a record, no need to delete it or update it. Simply add the geonames ID.
+
+adding references to places not in our db:
+* for ancient places prefere pleiades, with namespace pleiades: e.g.
+* for places related to coptic literary tradition use PAThs paths: 
+
+
 ### alignment
 
 Use @sameAs inside place to declare the authority file. prefer Wikidata if an item is present, otherways use geonames. 
@@ -119,6 +154,23 @@ a full example of how to encode the various possible placeNames is the following
 
 all placeName can take an xml:id if it is needed for referencing, following the above example. i.e. nothing prevents Mary of Zion to have a @xml:id='n5' AND @corresp='#n2'
 
+You can enter into placeName a `note` element where to describe the denomination more in detail, see for example LOC1261Adulis
+
+````xml
+<placeName xml:id="n4" xml:lang="la" type="alt" source="#FattovichMunro">Adulitae
+                     <note source="#Smith"><ref
+                        cRef="http://data.perseus.org/citations/urn:cts:greekLit:tlg0363.tlg007.perseus-grc1:4.7"
+                        >Ptolemy 4.7.8</ref></note><note source="#Epiphanius">
+                     Epiphanius (listing nine kingdoms of the 'Indians', he refers to the Adulites
+                     other then to the Aksumites)</note></placeName>
+               <placeName xml:id="n5" type="alt" source="#FattovichMunro">WDTT <note
+                     source="#FattovichMunro">The geographical lists of the Egyptian 18th
+                     dynasty (<date when="-1450" precision="low">ca. 1450
+                  B.C.</date>)</note></placeName>
+               
+````
+use this especially if you need to provide specific sources for this name of the place 
+
 On referring to places, please look carefully for available records. e.g.:
 - LOC6569Tegray (Tǝgrāy historical province) vs LOC5932Tegray (contemporary regional state)
 - LOC6568Amhara (ʾAmhārā historical province) vs LOC1426Amhara (contemporary regional state)
@@ -143,10 +195,36 @@ You can use the attribute `@source` to point to any xml:id within the file, most
 
 example: 
 
+````xml
+<location source="#Smidt">
+                  <geo>14.1666 38.8333</geo>
+                  <height>1975 m</height>
+               </location>
+               <listBibl type="secondary">
+                  
+                  <bibl xml:id="Smidt">
+                     <ptr target="bm:Smidt2010EnAeTegray"/>
+                     
+                  </bibl>
+</listBibl>
+````
+
 ### relative location
 If the location of an ancient place which does not exist any more is known only in relation to another place, you can use `location[@type='relative']` and provide a description, for example "5 days walk from Gondar". You can encode with `measure` also the unit and quantity of the distance if you can and want to.
 
 example: 
+````xml
+<place type="port" sameAs="Q378940">
+               <placeName>Adulis</placeName>
+               <location type="relative" source="#FattovichMunro"><desc>20 stades from the actual port</desc></location>
+            <listBibl type="secondary">
+               <bibl xml:id="FattovichMunro">
+                  <ptr target="bm:FattovichMunro2003EnAeAdulis"/>
+               </bibl>
+            </listBibl>
+               <note></note>
+            </place>
+````
 
 ### state and certainty
 
@@ -158,9 +236,29 @@ If the place does not exist any more, then you need to specify when it existed w
 		<certainty locus='value' match="@to" notBefore="0605"/>
 	</state>
 ````
-if this is an attested place only in one source, note down that as well in @source or in `desc`
+Also the following is perfectly fine, and perhaps preferable, stating without further precision that the place is attested in one of the main periodizations, in this example Aksumite
+````xml
+<state type="existence" ref="Aks"/>
+````
+the ref points to an Authority list file Aks.xml which contains the permalink to the PeriodO definition, in this case http://n2t.net/ark:/99152/p03tcss4qvv.
+
+
+if this is an attested place only in one source, note down that as well in @source or in a `desc` or `note`. In the example below we found in Smith's Dictionary of Greek and Roman Geography the passage in Ptolemy where port of the Adulitae is mentioned and we have added a note about it linking to the bibl element as its source. The note has also a cRef to point to the exact passage in perseus. 
 
 example: 
+
+````xml
+<listBibl>
+...
+<bibl xml:id="Smith">
+               <ptr  target="bm:SmithGreekRomanGeo"/>
+               <citedRange unit="item">s.v. Adu'le or Adu'lis</citedRange>
+            </bibl>
+            </listBibl>
+               <note></note>
+               
+               <note source="#Smith"><ref cRef="http://data.perseus.org/citations/urn:cts:greekLit:tlg0363.tlg007.perseus-grc1:4.7">Ptolemy 4.7.8</ref></note>
+````
 
 ### event
 Any event affecting the definition of the place can be encoded and described in an event element as below. Examples are made up and will be replaced by real one asap.

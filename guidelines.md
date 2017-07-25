@@ -601,8 +601,6 @@ saws:isVersionInAnotherLanguageOf
 
 saws:contains
 
-ecrm:P57_has_number_of_parts
-
 ecrm:CLP46i_may_form_part_of
 
 saws:isDifferentTo
@@ -649,6 +647,10 @@ ecrm:P129i_is_subject_of
 
 ###### person-place
 syriaca:has-relation-to-place
+
+
+DEPRECATED, PLEASE DONT USE THIS: 
+* ecrm:P57_has_number_of_parts
 
 
 ##### Colophon
@@ -1432,6 +1434,7 @@ Follow instead for critical edition (i.e. text in a work record) the [inline par
 
 a sample file is the [Chronicle of Galawdewos](http://betamasaheft.aai.uni-hamburg.de/works/LIT3122Galaw.xml)
 
+To separate different types of apparatus notes, use the attribute type.
 
 
 ## Text Transcription

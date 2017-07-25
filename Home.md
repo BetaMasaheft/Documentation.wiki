@@ -19,3 +19,5 @@ Cataloguers will find [Markup guidelines](guidelines) in this wiki which record 
 
 ### [Boilerplate](Ideas)
 Stick here anything you did not find a place for
+
+### [TEI Workshop](teiworkshop)

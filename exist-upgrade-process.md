@@ -1,11 +1,78 @@
-## prepare
-* backup apps and collection.conf
+### restarting
+
+if you reboot, you need at the moment also to restart the iipi image server 
+
+````
+spawn-fcgi -f /usr/lib/iipimage-server/iipsrv.fcgi -a 127.0.0.1 -p 9000
+````
+
+to restart exist it might be simply a metter of rebooting the server, becuase the deamon is used as far as I understand.
+
+sometimes it breaks and needs reindexing.
+
+`````
+sudo bin/client.sh -i -c /db -u AdminUN -P AdminPassword
+`````
+
+### available space
+running `dh -f` will tell you how much space is available.
+on 17.7.2017 a new hard disk with 100GB for backups and test images has been installed. In case this will need to be done again, once the disk has been added by RRZ, partition and format following these instructions
+- https://www.tecmint.com/fdisk-commands-to-manage-linux-disk-partitions/
+- https://help.ubuntu.com/community/InstallingANewHardDrive and https://help.ubuntu.com/community/UsingUUID
+
+### backup
+there are regular backups triggered from conf.xml which are saved on the server and .xar which are downloaded occasionally (after major changes). full backups in zip are also saved on pietro local computer.
+
+   `````xml
+<job type="system" class="org.exist.storage.ConsistencyCheckTask"
+    cron-trigger="0 0 5 * * ?">
+    <!-- the output directory. paths are relative to the data dir -->
+    <parameter name="output" value="export"/>
+    <parameter name="zip" value="yes"/>
+    <parameter name="backup" value="yes"/>
+    <parameter name="incremental" value="yes"/>
+        <parameter name="incremental-check" value="no"/>
+ <parameter name="max" value="2"/>
+</job>
+   `````
+[cron-trigger](http://www.quartz-scheduler.org/documentation/quartz-2.x/tutorials/crontrigger.html)
+ is currently set to fire at 5:00 every day and do an incremental backup. 
+Every two incremental it will do a full backup, which means a full backup every 2 days. One day incremental, one day full.
+A full backup takes at the moment more or less 500Mb (due to the presence of the .xar files in system/repo/), which means that the space available on the main disk will be over very quickly.
+Therefore weekly the /webapp/WEB-INF/data/export directory needs to be cleaned.
+`crontab` has a job as follows to move every week all the files in this directory to the additional hard disk with 100GB space at /media/add
+
+    0 4 * * 1 mv /etc/exist/webapp/WEB-INF/data/export/* /media/add/backups/
+
+running
+
+    crontab -l 
+
+will make sure this job is there. There is [no need for sudo in the cron job](https://askubuntu.com/questions/173924/how-to-run-a-cron-job-using-the-sudo-command). 
+
+
+
+## take the occasion to also upgrade the server!
+````
+sudo apt-get update
+sudo apt-get upgrade
+sudo unattended-upgrade
+sudo reboot
+````
+
+## preparation
+* backup apps and collection.conf. 
 * trigger a zip backup from dashboard
 * change directory to /webapp/WEB-INF/data/export 
 * unzip the zip backup in /etc/ 
 ````
 unzip THELATESTBACKUP.zip -d /etc/ExistBackupDATEOFTHEBACKUP
 ````
+
+if dashboard does not work but exist is running, use
+`````
+sudo bin/backup.sh -u Admin -p admin-password -b /db -d /etc/nameofdirectory
+`````
 
 ## install JAVA and eXist-db
 * upgrade to required JAVA version 
@@ -24,7 +91,7 @@ unzip THELATESTBACKUP.zip -d /etc/ExistBackupDATEOFTHEBACKUP
 * echo the variable `echo JAVA_HOME`
 
 ````
-$ sudo JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/jre" ./build.sh
+$ sudo JAVA_HOME="/usr/local/java/jdk1.8.0_131" ./build.sh
 ````
 
 * set environment variables in /yajsw/conf/wrapper.conf
@@ -44,6 +111,8 @@ these are set with the following syntax in this file [doc](http://yajsw.sourcefo
 * wrapper.app.env.GIT_SECRETn=VALUE
 
 the token will need to be regenerated and copied here, while it is better to set the new value for the secrets here and before saving the file in nano, make sure you copied them in each repo
+There is a file on pietros computer called wrapper variables with the latest used values
+
 * set java min heap to 512 and max to 4096
 
 * install deamon to run as a service
@@ -140,8 +209,9 @@ sudo bin/backup.sh -u admin -p adminPass -P adminpassofbackup -r /etc/ExistBacku
 
 ## setup steps
 * index all collections with reindex files in each admin folder
-* set up regular backups, following this instructions: http://exist-db.org/exist/apps/doc/backup.xml
+* set up regular backups, following this instructions: http://exist-db.org/exist/apps/doc/backup.xml with the instruction as above under backup.
 * use BetMas/admin/users.xql and BetMas/admin/permissions.xql to create accounts and set correct permissions to modules and collections. this sets the users also for dict
+* test git sync
 * open, minor modify and save rest Xquery files to updated restxq.register
 
 ## done?
