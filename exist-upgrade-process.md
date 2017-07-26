@@ -1,17 +1,23 @@
 ### restarting
 
-if you reboot, you need at the moment also to restart the iipi image server 
+if you reboot, 
+````
+sudo reboot
+````
+
+you need at the moment also to restart the iipi image server 
 
 ````
 spawn-fcgi -f /usr/lib/iipimage-server/iipsrv.fcgi -a 127.0.0.1 -p 9000
 ````
 
-to restart exist it might be simply a metter of rebooting the server, becuase the deamon is used as far as I understand.
+to restart exist it might be simply a metter of rebooting the server, because the deamon is used as far as I understand.
 
-sometimes it breaks and needs reindexing.
+Sometimes it breaks and complains it cannot find anymore the template module. This has been fixed in the past by  reindexing all the db as follows.
 
 `````
-sudo bin/client.sh -i -c /db -u AdminUN -P AdminPassword
+cd /etc/exist/bin
+sudo ./client.sh -i -c /db -u AdminUN -P AdminPassword
 `````
 
 ### available space
@@ -20,7 +26,7 @@ on 17.7.2017 a new hard disk with 100GB for backups and test images has been ins
 - https://www.tecmint.com/fdisk-commands-to-manage-linux-disk-partitions/
 - https://help.ubuntu.com/community/InstallingANewHardDrive and https://help.ubuntu.com/community/UsingUUID
 
-### backup
+### backup setup
 there are regular backups triggered from conf.xml which are saved on the server and .xar which are downloaded occasionally (after major changes). full backups in zip are also saved on pietro local computer.
 
    `````xml
@@ -60,16 +66,22 @@ sudo unattended-upgrade
 sudo reboot
 ````
 
+# upgrading to a new release
 ## preparation
 * backup apps and collection.conf. 
 * trigger a zip backup from dashboard
-* change directory to /webapp/WEB-INF/data/export 
-* unzip the zip backup in /etc/ 
+* save this to local machine
+* run 
 ````
-unzip THELATESTBACKUP.zip -d /etc/ExistBackupDATEOFTHEBACKUP
+sudo mv /etc/exist/webapp/WEB-INF/data/export/* /media/add/backups/
+
+`````
+* if you need the content of the latest backup run
+````
+unzip /media/add/backups/THELATESTBACKUP.zip -d /etc/ExistBackupDATEOFTHEBACKUP
 ````
 
-if dashboard does not work but exist is running, use
+if dashboard does not work but exist is running, use to backup the following command
 `````
 sudo bin/backup.sh -u Admin -p admin-password -b /db -d /etc/nameofdirectory
 `````
@@ -83,9 +95,50 @@ sudo bin/backup.sh -u Admin -p admin-password -b /db -d /etc/nameofdirectory
 cd exist
 sudo ./build.sh clean-all
 ````
-* navigate to exist directory and `sudo rm -r exist`
+* navigate to exist directory and run `sudo rm -r exist` to remove all the old exist, data included.
 
-### from git:
+## install the newly released exist-db
+### from bintray:
+* cd to media/add/installs
+* `sudo wget "url to the lateste exist release .jar"`
+* create exist directory /etc/exist
+* run `sudo java -jar NAMEOFTHEDOWNLOADED.jar`
+* select /etc/exist as landing for the install
+* set admin password twice
+* follow instructions here http://exist-db.org/exist/apps/doc/quickstart.xml
+* set environment variables in /yajsw/conf/wrapper.conf
+````
+$ sudo nano tools/yajsw/conf/wrapper.conf
+````
+these are set with the following syntax in this file [doc](http://yajsw.sourceforge.net/Migrating%20from%20JSW.html):
+`wrapper.app.env.path = c:\\temp` you need to set:
+
+* wrapper.app.env.GITTOKEN=VALUE
+* wrapper.app.env.GIT_SECRETi=VALUE
+* wrapper.app.env.GIT_SECRETa=VALUE
+* wrapper.app.env.GIT_SECRETpl=VALUE
+* wrapper.app.env.GIT_SECRETp=VALUE
+* wrapper.app.env.GIT_SECRETw=VALUE
+* wrapper.app.env.GIT_SECRETms=VALUE
+* wrapper.app.env.GIT_SECRETn=VALUE
+
+the token will need to be regenerated and copied here, while it is better to set the new value for the secrets here and before saving the file in nano, make sure you copied them in each repo
+
+
+* install deamon to run as a service
+
+````
+$ sudo tools/yajsw/bin/installDaemon.sh
+````
+* answer n when prompted
+
+* start deamon to run as a service
+
+````
+$ sudo tools/yajsw/bin/startDaemon.sh
+````
+
+### from git (but why with such frequent releases?)
 * clone a new exist master from http 
 ````
   $ git clone https://github.com/eXist-db/exist.git
@@ -126,6 +179,51 @@ There is a file on pietros computer called wrapper variables with the latest use
 $ sudo tools/yajsw/bin/installDaemon.sh
 ````
 * answer n when prompted
+
+
+## then in both cases
+You now have exist running, it just lacks the apps!
+
+* open package manager in dashboard (it might take sometime the first time)
+* import packages
+    * [xqjson](http://exist-db.org/exist/apps/public-repo/packages/xqjson.html) (version 0.1.6)
+    * [expath](http://exist-db.org/exist/apps/public-repo/packages/expath-crypto-exist-lib.html?eXist-db-min-version=2.3.0)
+* create new admin account (if not Pietro, you will need to change password where used)
+
+### restore users
+this has proved quick, but otfen faulty. better to run users.xql and do all account anew. if something goes wrong people who care will complain.
+
+`````
+sudo bin/backup.sh -u admin -p adminPass -P adminpassofbackup -r /etc/ExistBackupDATE/db/system/security/__contents__.xml
+`````
+
+### install apps from .XAR
+* import apps from .XAR 
+   * BetMas (in app backups)
+   * Gez-en (in app backups)
+   * EAGLE ids (on desktop, and emails to trismegistos)
+   * OEDUc (in EpiDoc git repo)
+* import collection.conf files
+
+#### alternatively import apps from backup
+import one by one. MAKE SURE TO POINT TO THE CORRECT BACKUP!
+`````
+sudo bin/backup.sh -u admin -p adminPass -P adminpassofbackup -r /etc/ExistBackupDATE/db/system/config/__contents__.xml
+`````
+and then import configuration
+`````
+sudo bin/backup.sh -u admin -p adminPass -P adminpassofbackup -r /etc/ExistBackupDATE/db/system/config/__contents__.xml
+`````
+
+
+
+## setup steps
+* index all collections with reindex files in each admin folder
+* set up regular backups, following this instructions: http://exist-db.org/exist/apps/doc/backup.xml with the instruction as above under backup.
+* use BetMas/admin/users.xql and BetMas/admin/permissions.xql to create accounts and set correct permissions to modules and collections. this sets the users also for dict
+* test git sync
+* open, minor modify and save rest Xquery files to updated restxq.register
+
 * set conf.xml to use 1024M cache and nodesbuffer -1
 ````
 $ sudo nano conf.xml
@@ -141,83 +239,6 @@ $ sudo nano conf.xml
 ````
 $ sudo tools/yajsw/bin/startDaemon.sh
 ````
-
-### from bintray:
-* `sudo wget "url to the lateste exist release .jar"`
-* create exist directory /etc/exist
-* run `sudo java -jar NAMEOFTHEDOWNLOADED.jar`
-* select /etc/exist as landing for the install
-* set admin password
-* follow instructions here http://exist-db.org/exist/apps/doc/quickstart.xml
-* set environment variables in /yajsw/conf/wrapper.conf
-````
-$ sudo nano tools/yajsw/conf/wrapper.conf
-````
-these are set with the following syntax in this file [doc](http://yajsw.sourceforge.net/Migrating%20from%20JSW.html):
-`wrapper.app.env.path = c:\\temp` you need to set:
-
-* wrapper.app.env.GITTOKEN=VALUE
-* wrapper.app.env.GIT_SECRETi=VALUE
-* wrapper.app.env.GIT_SECRETa=VALUE
-* wrapper.app.env.GIT_SECRETpl=VALUE
-* wrapper.app.env.GIT_SECRETp=VALUE
-* wrapper.app.env.GIT_SECRETw=VALUE
-* wrapper.app.env.GIT_SECRETms=VALUE
-* wrapper.app.env.GIT_SECRETn=VALUE
-
-the token will need to be regenerated and copied here, while it is better to set the new value for the secrets here and before saving the file in nano, make sure you copied them in each repo
-
-
-* install deamon to run as a service
-
-````
-$ sudo tools/yajsw/bin/installDaemon.sh
-````
-* answer n when prompted
-
-* start deamon to run as a service
-
-````
-$ sudo tools/yajsw/bin/startDaemon.sh
-````
-
-## then in both cases:
-
-* open package manager in dashboard
-* import packages
-    * [xqjson](http://exist-db.org/exist/apps/public-repo/packages/xqjson.html) (version 0.1.6)
-    * [expath](http://exist-db.org/exist/apps/public-repo/packages/expath-crypto-exist-lib.html?eXist-db-min-version=2.3.0)
-* create new admin account (if not Pietro, you will need to change password where used)
-
-### restore users
-`````
-sudo bin/backup.sh -u admin -p adminPass -P adminpassofbackup -r /etc/ExistBackupDATE/db/system/security/__contents__.xml
-`````
-### import apps from backup
-import one by one. MAKE SURE TO POINT TO THE CORRECT BACKUP!
-`````
-sudo bin/backup.sh -u admin -p adminPass -P adminpassofbackup -r /etc/ExistBackupDATE/db/system/config/__contents__.xml
-`````
-and then import configuration
-`````
-sudo bin/backup.sh -u admin -p adminPass -P adminpassofbackup -r /etc/ExistBackupDATE/db/system/config/__contents__.xml
-`````
-
-
-### ALTERNATIVELY install apps from .XAR
-* import apps from .XAR 
-   * BetMas (in app backups)
-   * Gez-en (in app backups)
-   * EAGLE ids (on desktop, and emails to trismegistos)
-   * OEDUc (in EpiDoc git repo)
-* import collection.conf files
-
-## setup steps
-* index all collections with reindex files in each admin folder
-* set up regular backups, following this instructions: http://exist-db.org/exist/apps/doc/backup.xml with the instruction as above under backup.
-* use BetMas/admin/users.xql and BetMas/admin/permissions.xql to create accounts and set correct permissions to modules and collections. this sets the users also for dict
-* test git sync
-* open, minor modify and save rest Xquery files to updated restxq.register
 
 ## done?
 * fix problems....
