@@ -77,7 +77,12 @@ sudo bin/backup.sh -u Admin -p admin-password -b /db -d /etc/nameofdirectory
 ## install JAVA and eXist-db
 * upgrade to required JAVA version 
 * stop exist if running
-* run exist/build.sh clean-all
+* run 
+
+````
+cd exist
+sudo ./build.sh clean-all
+````
 * navigate to exist directory and `sudo rm -r exist`
 
 ### from git:
