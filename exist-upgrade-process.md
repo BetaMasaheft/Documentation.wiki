@@ -230,7 +230,7 @@ $ sudo nano conf.xml
 ````
 ````xml
 <db-connection cacheSize="1024M" checkMaxCacheSize="true" collectionCache="64M" database="native"
-        files="webapp/WEB-INF/data" pageSize="4096" nodesBuffer="-1" cacheShrinkThreshold="10000"
+        files="webapp/WEB-INF/data" pageSize="4096" nodesBuffer="1000" cacheShrinkThreshold="10000"
         doc-ids="default" minDiskSpace="1024M">
 ```` 
 
