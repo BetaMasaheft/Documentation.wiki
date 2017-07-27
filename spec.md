@@ -96,7 +96,6 @@
 | [NAV9a](NAV9a)| Person Record View | Generic | 1|done|
 | [NAV10](NAV10)| Images Browsing | Generic | 1|done|
 | [NAV11](NAV11)| Images List View | Generic | 1|done|
-| [NAV12](NAV12)| Image Record View | Generic | 1|Progress|
 | [NAV13](NAV13)| Auth. List Browsing | Generic | 1|done|
 | [NAV14](NAV14)| Auth. List List View | Generic | 1|done|
 | [NAV15](NAV15)| Auth. List Record View | Generic | 1|done|
