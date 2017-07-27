@@ -151,8 +151,8 @@
 | [DAT6](DAT6)| Anchor images to parts of transcription | Team | 5||
 | [DAT7](DAT7)| Anchor images to page numbers | Team | 5||
 | [DAT8](DAT8)| Import data from other catalogues | Team | 5|PROGRESS|
-| [DAT9](DAT9)| Extract data from digitized printed catalogues | Team | 1|PROGRESS|
-| [DAT11](DAT11)| Expose Pelagios places annotations | Team | 5|PROGRESS|
+| [DAT9](DAT9)| Extract data from digitized printed catalogues | Team | 1|done|
+| [DAT11](DAT11)| Expose Pelagios places annotations | Team | 5|done|
 | [DAT12](DAT12)| Expose SNAP:DRNG places annotations | Team | 5||
 | [DAT13](DAT13)| Expose GODOT dates and periods annotations | Team | 5||
 | [DAT14](DAT14)| Expose PROV text reuse annotations | Team | 5||
@@ -161,8 +161,8 @@
 | [DAT17](DAT17)| Align transcriptions from different manuscripts of a work | Team | 5||
 | [DAT18](DAT18)| Expose Images in IIIF | Team | 2|done|
 | [DAT19](DAT19)| Export Mycore data to TEI | Team | 1|DONE|
-| [DAT20](DAT20)| Export Mycore geo data to geoJSON | Team | 1|PROGRESS|
-| [DAT21](DAT21)| Export geo data to geoJSON Pleiades Schema | Team | 1|PROGRESS|
+| [DAT20](DAT20)| Export Mycore geo data to geoJSON | Team | 1|done|
+| [DAT21](DAT21)| Export geo data to geoJSON Pleiades Schema | Team | 1|done|
 | [DAT22](DAT22)| Abbreviations from EAE | Team | 1|DONE|
 | [DAT23](DAT23)| Typologies abbreviations from EAE | Team | 1|DONE|
 | [DAT24](DAT24)| Classical Text Editor TEI export | Team | 1|done|
