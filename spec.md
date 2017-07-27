@@ -51,7 +51,7 @@
 | ------------- | ------------- |------------- |------------- |------------- |
 | [SER1](SER1)| Analyze and find best server for production | Team | 1|DONE|
 | [SER2](SER2)| Setup server for production | Team | 2|DONE|
-| [SER3](SER3)| Make server IIIF ready (LORIS) | Team | 3|Progress|
+| [SER3](SER3)| Make server IIIF ready (IIPImage Server) | Team | 3|DONE|
 
 ## Architecture
 
