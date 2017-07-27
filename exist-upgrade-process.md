@@ -20,6 +20,16 @@ cd /etc/exist/bin
 sudo ./client.sh -i -c /db -u AdminUN -P AdminPassword
 `````
 
+## upgrading, long story made short, more details below
+- make sure you have a recent backup
+- removed the old install
+- reinstal from the .jar exist 
+- instal the daemon and start it
+- use the package manager to install apps
+- restored security and config in /db/system from the command line
+- update permissions to access files and modules 
+- reindexed each collection with the restored configuration
+
 ### available space
 running `dh -f` will tell you how much space is available.
 on 17.7.2017 a new hard disk with 100GB for backups and test images has been installed. In case this will need to be done again, once the disk has been added by RRZ, partition and format following these instructions
