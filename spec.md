@@ -11,7 +11,7 @@
 | [WFL6](WFL6)| Workflow description | Team | 1|DONE|
 | [WFL7](WFL7)| Test Transformation for non XML content check | Team | 1|DONE|
 | [WFL8](WFL8)| Unified combining OpenType Font | Team | 1|PROGRESS|
-| [WFL9](WFL9)| Editing for guest users (collaboration) | Guest | 4||
+| [WFL9](WFL9)| Editing for guest users (collaboration) | Guest | 4|done|
 
 
 # Application requirements
