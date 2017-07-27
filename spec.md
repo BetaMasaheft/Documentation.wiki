@@ -59,10 +59,10 @@
 | ------------- | ------------- |------------- |------------- |------------- |
 | [ARC1](ARC1)| TEI editing schema | Team | 1|DONE|
 | [ARC2](ARC2)| IDs and URIs structure | Team | 1|DONE|
-| [ARC3](ARC3)| Models design | Team | 1|PROGRESS|
-| [ARC4](ARC4)| Validating Forms | Team | 1|Progress|
-| [ARC5](ARC5)| Alignment of Authority lists | Team | 3||
-| [ARC6](ARC6)| TEI schema | Team | 1|PROGRESS|
+| [ARC3](ARC3)| Models design | Team | 1|DONE|
+| [ARC4](ARC4)| Validating Forms | Team | 1|DONE|
+| [ARC5](ARC5)| Alignment of Authority lists | Team | 3|DONE|
+| [ARC6](ARC6)| TEI schema | Team | 1|DONE|
 
 ## Functional requirements
 
@@ -94,12 +94,12 @@
 | [NAV7](NAV7)| People Browsing | Generic | 1|done|
 | [NAV8](NAV8)| People List View (Onomasticon) | Generic | 1|done|
 | [NAV9a](NAV9a)| Person Record View | Generic | 1|done|
-| [NAV10](NAV10)| Images Browsing | Generic | 1||
-| [NAV11](NAV11)| Images List View | Generic | 1||
+| [NAV10](NAV10)| Images Browsing | Generic | 1|done|
+| [NAV11](NAV11)| Images List View | Generic | 1|done|
 | [NAV12](NAV12)| Image Record View | Generic | 1|Progress|
-| [NAV13](NAV13)| Auth. List Browsing | Generic | 1||
-| [NAV14](NAV14)| Auth. List List View | Generic | 1||
-| [NAV15](NAV15)| Auth. List Record View | Generic | 1||
+| [NAV13](NAV13)| Auth. List Browsing | Generic | 1|done|
+| [NAV14](NAV14)| Auth. List List View | Generic | 1|done|
+| [NAV15](NAV15)| Auth. List Record View | Generic | 1|done|
 | [NAV16](NAV16)| Work/Narrative Browsing | Generic | 1|done|
 | [NAV17](NAV17)| Work/Narrative List View (clavis) | Generic | 1|done|
 | [NAV17.1](NAV17.1)| use numeric value in ids as generic value for a text in the CLAVIS view | Generic | 1|done|
@@ -132,7 +132,7 @@
 | [GUI7](GUI7)| Mouse Over Named Entity popups | Generic | 1|PROGRESS|
 | [GUI8](GUI8)| Visualize parallel versions of complex works | Generic | 1||
 | [GUI9](GUI9)| General Timeline | Generic | 1|DONE|
-| [GUI10](GUI10)| Images Viewer | Generic | 1|PROGRESS|
+| [GUI10](GUI10)| Images Viewer | Generic | 1|done|
 | [GUI11](GUI11)| Map Viewer | Generic | 1|DONE|
 | [GUI12](GUI12)| Add Ludulfus and TITUS for use in exist-db css | Team | 3||
 | [GUI13](GUI13)| Use numeric values only for Display of ids and urls | Team | 3|DONE|
@@ -145,8 +145,8 @@
 | ------------- | ------------- |------------- |------------- |------------- |
 | [DAT1](DAT1)| Bibliography | Team | 1|DONE|
 | [DAT2](DAT2)| Authority lists in TEI | Team | 1|DONE|
-| [DAT3](DAT3)| Collections Architecture | Team | 2|PROGRESS|
-| [DAT4](DAT4)| Exports of files in XML, JSON | Team | 3|PROGRESS|
+| [DAT3](DAT3)| Collections Architecture | Team | 2|done|
+| [DAT4](DAT4)| Exports of files in XML, JSON | Team | 3|done|
 | [DAT5](DAT5)| Avoid record duplication with duplicate suggestion tools | Team | 4||
 | [DAT6](DAT6)| Anchor images to parts of transcription | Team | 5||
 | [DAT7](DAT7)| Anchor images to page numbers | Team | 5||
@@ -159,17 +159,17 @@
 | [DAT15](DAT15)| Include data in print publications | Team | 5||
 | [DAT16](DAT16)| Canonical DTS-URN citation scheme for texts | Team | 3|PROGRESS|
 | [DAT17](DAT17)| Align transcriptions from different manuscripts of a work | Team | 5||
-| [DAT18](DAT18)| Expose Images in IIIF | Team | 2||
+| [DAT18](DAT18)| Expose Images in IIIF | Team | 2|done|
 | [DAT19](DAT19)| Export Mycore data to TEI | Team | 1|DONE|
 | [DAT20](DAT20)| Export Mycore geo data to geoJSON | Team | 1|PROGRESS|
 | [DAT21](DAT21)| Export geo data to geoJSON Pleiades Schema | Team | 1|PROGRESS|
 | [DAT22](DAT22)| Abbreviations from EAE | Team | 1|DONE|
 | [DAT23](DAT23)| Typologies abbreviations from EAE | Team | 1|DONE|
-| [DAT24](DAT24)| Classical Text Editor TEI export | Team | 1||
+| [DAT24](DAT24)| Classical Text Editor TEI export | Team | 1|done|
 | [DAT25](DAT25)| Import Taxonomies from myCore | Team | 1|DONE|
 | [DAT26](DAT26)| Automatic update of Translitterations | Team | 5|DONE|
 | [DAT27](DAT27)| CIDOC Serialization | Team | 5||
-| [DAT28](DAT28)| get data from linked resources, as VIAF, GEONAMES, etc. | Team | 5|Progress|
+| [DAT28](DAT28)| get data from linked resources, as VIAF, GEONAMES, etc. | Team | 5|done|
 | [DAT29](DAT29)| IslHornAfr integration | Team | 5|Progress|
 | [DAT30](DAT30)| PAThs Collaboration | Team | 3|Progress|
 | [DAT31](DAT31)| Imports TraCES texts in BM as TEI | Team | 1|Progress|
@@ -179,5 +179,5 @@
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [DIC10](DIC10)| show all occurrences of all the realization of a given lemma in BM corpus | center | |progress|
-| [DIC11](DIC11)| link geez text in Beta Masaheft to dictionary word by word | center | ||
+| [DIC11](DIC11)| link geez text in Beta Masaheft to dictionary word by word | center | |done|
 
