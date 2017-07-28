@@ -89,8 +89,7 @@ Epithet should be recorded as `addName[@type='epithet']` and should have their `
 ````
 
 ## Information about this person
-`occupation` can take  type attribute with one of the following values.
-add @type to occupation with values
+`occupation` can take `@type` attribute with one of the following values.
 
 * ruler
 * military
@@ -101,6 +100,7 @@ add @type to occupation with values
 * medical
 * art
 * other
+you can also use multiple `occupation` elements and add @from and @to attributes to assign the occupation to a period. Also only one of the two is ok.
 
 also for `faith`you will find a list of values for `@type`
 * EOTC
