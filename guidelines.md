@@ -6,6 +6,8 @@ However TEI is not a prescriptive system or a schema, and the present guidelines
 
 The [ODD](https://github.com/SChAth/schema/blob/master/tei-betamesaheft.xml) and the [schema](https://github.com/SChAth/schema/blob/master/tei-betamesaheft.rng) can be found in the schema repo.
 
+If you think something should be automatised, [click here first](https://xkcd.com/1319/).
+
 ***
 
 ##Table of contents
