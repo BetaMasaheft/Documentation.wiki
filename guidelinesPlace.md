@@ -1,6 +1,9 @@
 please read the content at the following links before starting:
 https://pleiades.stoa.org/help/conceptual-overview
 
+an overview of our current work can be found here
+http://commons.pelagios.org/2017/08/report-ancient-places-in-the-chronicle-of-king-galawdewos/
+
 
 This example record contains information about a single place, at whatever granularity. It is thus important to state relationships with other places when possible and typologies.
 
