@@ -213,6 +213,12 @@ Throughout the document `placeName` and `persName` will take a `@ref` containing
      <repository ref="INS0030Addaqaharsi">
 `````
 
+If the manuscript is lost and its current repository is not known, write
+
+````xml
+<repository>Lost</repository>
+`````
+
 `title` takes a `@ref` as well, pointing to the work id, which will contain the standard edition of the text.
 
 ````xml
