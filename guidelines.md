@@ -1265,7 +1265,7 @@ within `langUsage` all languages used in the file should be defined. It is not a
  <langUsage>
     <language ident="en">English</language>
     <language ident="it">Italian</language>
-    <language ident="gez">Gəˁəz</language>
+    <language ident="gez">Gəʿəz</language>
  </langUsage>
 ```
 
@@ -1274,6 +1274,8 @@ If you add somewhere e.g. <title xml:lang="am"/>, there should be a `language` e
     <language ident="am">Amharic</language>
 
 the values of `@ident` here are restricted, so you should not be able to add e.g. amh as value for `@ident` and consequently use it in the file as value of `@xml:lang`.
+
+Regardless of the validity of this transliteration, Gəʿəz is always referred to by "Gəʿəz" to ensure consistency.
 
 ***
 ## Revisions
