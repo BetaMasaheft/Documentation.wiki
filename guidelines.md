@@ -1250,11 +1250,17 @@ You can also be more precise and assign a @corresp to the `persName` if for exam
 ```
 ***
 ### Keywords
-These keywords are used for the whole record. You can point use one or more of the values provided for `@key`.
+These keywords are used for the whole record. You can point use one or more of the values provided for `@key`. 
+You can assign as many keywords as needed. This means that it is not necessary to limit the keywords to the principal text, but keywords for any additional or minor texts contained in the manuscript should also be assigned. 
+Always assign a period keyword, using the keywords referring to Ethiopian literary periods only in records actually belonging to the Ethiopian tradition.
+The keywords "ChristianLiterature", "IslamicLiterature" and "BetaEsraelLiterature" should be assigned to all records belonging to these traditions.
+
 ```xml
 <textClass>
   <keywords>
-    <term key=“Liturgy”/>
+<term key=“ChristianLiterature”/>
+<term key=“Gon”/>
+<term key=“Liturgy”/>
   </keywords>
 </textClass>
 ```
