@@ -296,6 +296,7 @@ These keywords are used for the whole record. You can use one or more of the val
 
 Text is entered in the `body` of a TEI file under into a `div[@type='edition']` . Each text part should be contained into a `div`. `div`s should always be well nested one into the other. These will always take a `@subtype='textpart'` and a `@subtype` with the desired value. There should always be also a @n identifying for example chapter 3 as well as a `@corresp` pointing to the appropriate `msPart` or `msItem` 
 
+
 ````xml
 
 <div type="edition">
@@ -310,6 +311,15 @@ Text is entered in the `body` of a TEI file under into a `div[@type='edition']` 
   </div>
 </div>
 ```` 
+
+Please be careful in always stating the sources for the description of a work, especially for the division of the work into textparts and other structural decisions. Ideally this source should be an edition, but if none exists, state if the description follows for example the EAe or a manuscript.
+
+```` xml
+<div type="edition">
+ <note>This division into textparts follows <ref type="mss" corresp="FSUrueppII2"/>.</note>
+<div type="textpart" subtype="book" n="1" xml:id="Kefl1" xml:lang="gez">
+```` 
+
 Note that after each word there should be a separator or punctuation without space.
 
 If the text contains verses we will use `l` as in the example above. Also `lb` can be used to mark linebreaks, for example in Inscriptions. 
