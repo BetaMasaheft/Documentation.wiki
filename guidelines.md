@@ -959,10 +959,10 @@ Inside `handNote` you can also list abbreviations
 ````xml
  <list type="abbreviations">
      <item>
-       <abbr>ፍ፡</abbr> for <expan>ፍቱሐ፡ </expan> (e.g., <locus target="#36ra #36vb #39ra"/>)
+       <abbr>ፍ፡</abbr> for <expan>ፍቱሐ፡</expan> (e.g., <locus target="#36ra #36vb #39ra"/>)
      </item>
      <item>
-        <abbr>ይ፡ ሕ፡</abbr> for <expan>ይበል፡ ሕዝብ፡ </expan> (fol. <locus target="#40va"/>)
+        <abbr>ይ፡ ሕ፡</abbr> for <expan>ይበል፡ ሕዝብ፡</expan> (e.g., <locus target="#40va"/>)
      </item>
                
 </list>
@@ -972,11 +972,11 @@ Inside `handNote` you can also list abbreviations
 `decoDesc` contains a description of any decorative element. Each is listed in a `decoNote` as follows
 
 ```xml
-  <decoNote type="miniature" xml:id=“d1">
+  <decoNote type="miniature" xml:id="d1">
         <locus target="#1r"/>
         <desc>drawing of a cross; black ink.</desc>
   </decoNote>
-  <decoNote type="frame" xml:id=“d2”>
+  <decoNote type="frame" xml:id="d2">
        <locus target="#41r"/>
        <desc>wide, coloured (red and black), horizontal ornamental band over col. a-b, at the incipit of text I.-3), with three lateral pendants reaching l.6 whose the central one decorated with a cross; the horizontal band extends to the top of the page(interlaces, crosses).</desc>
   </decoNote>
