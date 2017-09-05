@@ -137,6 +137,10 @@ For citations, like Matthew 14, 3 use ref with a @cRef containing the urn which 
 
      <ref cRef="urn:cts:greekLit:tlg0031.tlg001.perseus-grc1:14.3">Matthew 14, 3</ref> 
 
+You can also point to our texts for example to Numbers 21, 8 like this
+
+     <ref cRef="urn:dts:betmas:LIT2075Number:21.8">Numbers 21:8</ref> 
+
 ***
 ## Bibliographic References
 
