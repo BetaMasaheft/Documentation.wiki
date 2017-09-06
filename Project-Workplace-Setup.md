@@ -29,6 +29,23 @@ You will thus want to be always up to date. Here is how to:
 * this will create a folder called schema into your BetMas folder which is identical to that in Git and can be synced with it if you are online.
 * repeat the same operation for the repositories Manuscript, Persons, Places, Institutions and Works.
 
+If you use the new version GitHub beta:
+
+* After you created and verified your account, you will need to be added to the group. email Pietro to get this done.
+* Install Github desktop.
+* prepare in your computer in a location of your choice a folder called BetMas
+* open Gihub desktop
+* login if you aren't automatically logged in
+* click "file" on the top left corner.
+* select "clone repository"
+* in your browser, go to https://github.com/BetaMasaheft
+* click on "Manuscripts"
+* add the URL (https://github.com/BetaMasaheft/Manuscripts) to Github Desktop
+* in "Local path", select the folder BetMas 
+* click CLONE below
+* this will create a folder called schema into your BetMas folder which is identical to that in Git and can be synced with * it if you are online.
+* repeat the same operation for all other BetaMasaheft repositories you might need.
+
 The Schema repository contains model files, templates and most importantly the schema. These templates will be for you to use daily. You will only need to copy the file to your system from the folder. Please, leave those files there.
 
 Let's say you have a new manuscript file to add to the Manuscript folder, where these are kept. 
