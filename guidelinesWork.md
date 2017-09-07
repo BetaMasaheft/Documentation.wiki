@@ -122,6 +122,7 @@ inside sourceDesc, there will be a section like this
                <bibl  type="CAVT"><ptr target="bm:CAVT2"/><citedRange unit="item">123</citedRange></bibl>
                <bibl  type="BHL"><ptr target="bm:BHL"/><citedRange unit="item">123</citedRange></bibl>
                <bibl type="syriaca"><ptr target="bm:syriaca"/><citedRange unit="item">123</citedRange></bibl>
+               <bibl type="krz"><ptr target="bm:KRZ"/><citedRange unit="item">123</citedRange></bibl>
             </listBibl>
 ````
 containing ids of the work pointing eventually to the title in titleStmt.
