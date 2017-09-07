@@ -1323,7 +1323,13 @@ then in `locus` together with the other attributes add again the `@facs` contain
     <locus from="31" facs="f62"/>
 
 ```
+Links to the images of the Vatican Library MSS are now supported, by adding in the `idno/@FACS` the manifest.json uri which can be found in the digivatlib on the left info pane http://digi.vatlib.it/view/MSS_Vat.et.1, e.g. http://digi.vatlib.it/iiif/MSS_Vat.et.1/manifest.json
+to add link to loci, add `@FACS` attributes. Please do not forget that the folio number (in the following example 3r) does not necessarily corresponds to the URL number (here 0006).
 
+`<msItem xml:id="ms_i1.1.1">
+<locus target="#3r" facs="0006"/>
+<title type="complete">Maqdǝma wangel (Introduction to the Gospels)</title>
+</msItem>`
 
 ### `@corresp` and `@ref`
 
