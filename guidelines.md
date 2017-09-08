@@ -1333,6 +1333,13 @@ to add link to loci, add `@FACS` attributes. Please do not forget that the folio
 
 ```
 
+Some Manuscripts have images published which are not accessible via IIIF, please, in these cases add inside TEI, between `teiHeader` and `text` a `facsimile` element
+
+````xml
+    <facsimile>
+        <graphic url="http://dfg-viewer.de/show/?set[mets]=http%3A%2F%2Fsammlungen.ub.uni-frankfurt.de%2Foai%2F%3Fverb%3DGetRecord%26metadataPrefix%3Dmets%26identifier%3D5247786"/>
+    </facsimile>
+````
 
 ### `@corresp` and `@ref`
 
