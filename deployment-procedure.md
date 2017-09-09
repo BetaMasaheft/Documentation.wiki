@@ -11,6 +11,7 @@ The apps can be packaged in two ways
     3. remove the current app from package manager
     4. install the new release of the app from package manager
     5. check that the system/repo contains the xar files. this is needed by xsl-fo transforms to retrive fonts
+    6. open and modify of a space the rest modules to update the rest queries registry
 3. The update happens on Monday morning, but not every monday, only when significant change justifies a new release
    1. After importing the newly updated app, data needs to be synced with git, because the local app does not receive the data, only the live version in the case of BetMas. 
    1. The gez-en lexicon needs the latest data in the live app to be saved. this can be retrived from the latest backup or backed up before substituting the old app.
