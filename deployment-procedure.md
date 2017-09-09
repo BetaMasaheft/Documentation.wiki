@@ -3,6 +3,7 @@ The apps can be packaged in two ways
 - in exide with application/syncronize and then ant on the destination directory in the server [TEI Publisher has a page about it](http://teipublisher.com/exist/apps/tei-publisher/doc/documentation.xml?root=2.4.2.2.14.15&odd=documentation.odd&view=div)
 
 1. Issues are tagged with a release number and are resolved in the local version.
+1. a new release is announced with a week advance and planned in the common calendar
 1. all changes made should be recorded in notes to be published with the release of the code 
 2. changes freeze happens **on a Friday at 12**, so that deployer has the time in the afternoon to update with the latest data the candidate release before loading it to the server 
     1. data is pulled from all the repos
@@ -21,6 +22,6 @@ The apps can be packaged in two ways
     6. open and modify of a space the rest modules to update the rest queries registry
 
 3. The update happens **on Monday morning**, but not every monday, only when significant change justifies a new release
-4. a new release is announced with a week advance and planned in the common calendar
+4. The newly installed app is then uncompressed, the data is removed and the app is copied to the git repository. the commit comment contains the release notes
  
 Changes will not be seen in the live app until the new release happens.
