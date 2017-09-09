@@ -22,6 +22,6 @@ The apps can be packaged in two ways
     6. open and modify of a space the rest modules to update the rest queries registry
 
 3. The update happens **on Monday morning**, but not every monday, only when significant change justifies a new release
-4. The newly installed app is then uncompressed, the data is removed as well as the admin collection and the app is copied to the git repository. the commit comment contains the release notes
+4. The newly installed app is then uncompressed, modules, xslts, templates are copied to the app
  
 Changes will not be seen in the live app until the new release happens.
