@@ -3,6 +3,8 @@ The apps can be packaged in two ways
 - in exide with application/syncronize and then ant on the destination directory in the server [TEI Publisher has a page about it](http://teipublisher.com/exist/apps/tei-publisher/doc/documentation.xml?root=2.4.2.2.14.15&odd=documentation.odd&view=div)
 
 1. Issues are tagged with a release number and are resolved in the local version.
+1. all changes made should be recorded in notes to be published with the release of the code 
+1. Thoroughly test the new app, download it, remove it and reload it in the local version before closing the new candidate release
 2. This version is then uploaded in place of the previous version of the app on the server
     1. save the current online version in the app backups
     2. trigger a backup
