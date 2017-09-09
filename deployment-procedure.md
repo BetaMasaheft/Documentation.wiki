@@ -19,6 +19,7 @@ The apps can be packaged in two ways
     3. remove the current app from package manager
     4. install the new release of the app from package manager
     5. check that the system/repo contains the xar files. this is needed by xsl-fo transforms to retrive fonts
+    5. copy the collection.conf into db/system/config/BetMas and index
     6. open and modify of a space the rest modules to update the rest queries registry
 
 3. The update happens **on Monday morning**, but not every monday, only when significant change justifies a new release
