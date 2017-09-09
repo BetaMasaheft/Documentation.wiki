@@ -4,7 +4,14 @@ The apps can be packaged in two ways
 
 1. Issues are tagged with a release number and are resolved in the local version.
 1. all changes made should be recorded in notes to be published with the release of the code 
-1. Thoroughly test the new app, download it, remove it and reload it in the local version before closing the new candidate release
+2. changes freeze happens **on a Friday at 12**, so that deployer has the time in the afternoon to update with the latest data the candidate release before loading it to the server 
+    1. data is pulled from all the repos
+    2. data is moved to a local directory data which contains the main project data directories
+    3. the repos in git are capitalized, while in the app not. the directories and files and only those from git are copied to the data directory for the new release
+    4. the data temporary directory is uploaded to the candidate release
+
+1. Thoroughly test the new app with the latest data, download it, remove it and reload it in the local version before closing the new candidate release
+
 2. This version is then uploaded in place of the previous version of the app on the server
     1. save the current online version in the app backups
     2. trigger a backup
@@ -12,7 +19,7 @@ The apps can be packaged in two ways
     4. install the new release of the app from package manager
     5. check that the system/repo contains the xar files. this is needed by xsl-fo transforms to retrive fonts
     6. open and modify of a space the rest modules to update the rest queries registry
-2. changes freeze happens **on a Friday at 12**, so that deployer has the time in the afternoon to update with the latest data the candidate release before loading it to the server 
+
 3. The update happens **on Monday morning**, but not every monday, only when significant change justifies a new release
 4. a new release is announced with a week advance and planned in the common calendar
  
