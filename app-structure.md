@@ -3,13 +3,18 @@ Beta Masaheft app works like this
 ## Controller/model/view 
 the parts of the app using this technology use functions in modules which need to be imported by view.xql, the xquery which calls the templates module and matches the data-template attributes in the html with the xquery functions.
 
-### The index page
-
 ### advanced search form
 the initial form in as.html uses the controller template model with the template search.html, which calls 
 a javascirpt filters.js which on click loads with AJAX the selected form*.html file. Each of these contains a call to a function app:NAMEofTHEform which will call app:formcontrol which will call app:selectors
 This allows the form to be flexibly adjusted and load only what is needed.
 The number of parameters needed does not allow to do this (to my current knowledge) with RESTXQ unfortunately
+
+### The index page
+
+### Other static pages
+Search results
+API Documentation
+Team
 
 ### resources/indexes
 The indexes under Resources use the controller/model/view system to load from the called html a single function producing the result. these functions are in resources.xqm
