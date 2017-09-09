@@ -13,3 +13,4 @@ The apps can be packaged in two ways
    1. After importing the newly updated app, data needs to be synced with git, because the local app does not receive the data, only the live version in the case of BetMas. 
    1. The gez-en lexicon needs the latest data in the live app to be saved. this can be retrived from the latest backup or backed up before substituting the old app.
  
+Changes will not be seen in the live app until the new release happens.
