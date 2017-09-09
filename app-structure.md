@@ -3,6 +3,10 @@ Beta Masaheft app works like this
 ## Controller/model/view 
 the parts of the app using this technology use functions in modules which need to be imported by view.xql, the xquery which calls the templates module and matches the data-template attributes in the html with the xquery functions.
 
+templates
+- templates/search.html is used by the advanced search, as.html
+- templates/searchR.html is used by search.html
+
 ### advanced search form
 the initial form in as.html uses the controller template model with the template search.html, which calls 
 a javascirpt filters.js which on click loads with AJAX the selected form*.html file. Each of these contains a call to a function app:NAMEofTHEform which will call app:formcontrol which will call app:selectors
