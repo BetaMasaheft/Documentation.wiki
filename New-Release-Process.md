@@ -1,4 +1,5 @@
 The release is planned in advance and noted in the project calendar. 
+
 A notification email will be sent to known users on the Monday before the release or at least a week before.
 
 
@@ -15,6 +16,7 @@ The apps can be packaged in two ways
     2. data is moved to a local directory data which contains the main project data directories
     3. the repos in git are capitalized, while in the app not. the directories and files and only those from git are copied to the data directory for the new release
     4. the data temporary directory is uploaded to the candidate release
+If it includes an upgrade of exist-db to a new stable version, this will require probably one extra day and will begin on Thursday at noon, rather than Friday.
 
 1. Thoroughly test the new app with the latest data, download it, remove it and reload it in the local version before closing the new candidate release
 
