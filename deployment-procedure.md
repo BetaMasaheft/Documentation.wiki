@@ -25,4 +25,5 @@ The apps can be packaged in two ways
 3. The update happens **on Monday morning**, but not every monday, only when significant change justifies a new release
 4. The newly installed app is then uncompressed, modules, xslts, templates are copied to the app repository and the commit will contain a release note detailing all changes.
  
-Changes will not be seen in the live app until the new release happens.
+**Changes will not be seen in the live app until the new release happens.**
+**Your data uploads instead will be immediately visible, if the syncing goes well**
