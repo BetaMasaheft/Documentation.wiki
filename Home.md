@@ -15,6 +15,8 @@ If you want to report an issue of any kind, please [update or open a ticket/issu
 ### Guidelines
 Cataloguers will find [Markup guidelines](guidelines) in this wiki which record project decisions on encoding within TEI guidelines. The [current workflow](workflow) while development of data entry takes place is described [here](workflow) and subject to changes.
 
+Please before you do anything have a look at this: http://www.wwp.northeastern.edu/outreach/seminars/uvic_advanced_2015/venue/XML_rectitude.pdf
+
 ### [CALENDAR](https://calendar.google.com/calendar/embed?src=umkrldas5ktnif8uvdl7l39uio%40group.calendar.google.com&ctz=Europe/Berlin)
 
 ### [Boilerplate](Ideas)
