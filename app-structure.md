@@ -53,3 +53,8 @@ is used to view images from the iiif manifests
 
 ### Openseedragon
 is used to view images in the catalogue entry view
+
+### Awdl
+this does the small popups on links to perseus, geonames, wikipedia
+
+ 
