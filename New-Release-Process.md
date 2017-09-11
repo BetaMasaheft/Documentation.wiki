@@ -1,3 +1,7 @@
+The release is planned in advance and noted in the project calendar. 
+A notification email will be sent to known users on the Monday before the release or at least a week before.
+
+
 The apps can be packaged in two ways
 - in exide with application/download
 - in exide with application/syncronize and then ant on the destination directory in the server [TEI Publisher has a page about it](http://teipublisher.com/exist/apps/tei-publisher/doc/documentation.xml?root=2.4.2.2.14.15&odd=documentation.odd&view=div)
@@ -5,6 +9,7 @@ The apps can be packaged in two ways
 1. Issues which are resolved in the candidate release are tagged with a release number in the issues.
 1. a new release is announced with a week advance and planned in the common calendar
 1. all changes made should be recorded in notes to be published with the release of the code 
+1. an email annonuncing the freeze will be sent Friday morning
 2. changes freeze happens **on a Friday at 12**, so that deployer has the time in the afternoon to update with the latest data the candidate release before loading it to the server 
     1. data is pulled from all the repos
     2. data is moved to a local directory data which contains the main project data directories
@@ -24,6 +29,7 @@ The apps can be packaged in two ways
 
 3. The update happens **on Monday morning**, but not every monday, only when significant change justifies a new release
 4. The newly installed app is then uncompressed, modules, xslts, templates are copied to the app repository and the commit will contain a release note detailing all changes.
+4. An email is sent to known users notifying the release, with a link to the release notes and a link to the tagged issues to trigger the following and last testing phase) 
 5. Users will have to check the tagged issues and close them if they are happy with the results (testing phase) on the Monday morning.
  
 **Changes will not be seen in the live app until the new release happens.**
