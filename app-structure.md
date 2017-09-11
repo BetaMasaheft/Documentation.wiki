@@ -36,3 +36,20 @@ this is different from calling simply resource.xml which will return the source 
 ### Gazetteer (Pelagios Interconnection format)
 ### Pelagios Annotations
 ### relations
+
+## Javascript usage
+### general
+jquery
+bootstrap
+
+### bootstrap-slider
+is used for the date and other sliders in search filters
+
+### slick
+is used for the comparison of manuscripts for the carousel
+
+### Mirador
+is used to view images from the iiif manifests
+
+### Openseedragon
+is used to view images in the catalogue entry view
