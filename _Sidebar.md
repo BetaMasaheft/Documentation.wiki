@@ -2,7 +2,6 @@
 ## [Project requirements and specifications](spec)
 * [Exist upgrade and reboot](exist-upgrade-process)
 * [New Release process](new-release-process)
-* [App structure](app-structure)
 * [Application Req & Func](spec#application-requirements)
 * [Server](spec#server)
 * [Architecture](spec#architecture)
