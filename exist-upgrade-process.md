@@ -213,6 +213,7 @@ You now have exist running, it just lacks the apps!
         <!--deny collection="/db/apps/eXide"/-->
     </restrictions>
 </configuration>
+`````
 
 ### restore users
 this has proved quick, but otfen faulty. better to run users.xql and do all account anew. if something goes wrong people who care will complain.
