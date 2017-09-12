@@ -21,16 +21,16 @@
 * [easy/repetitive tasks](relatively-easy-or-repetitive-tasks-which-could-be-carried-out)
 
 ***
-## for team members
-* [Getting Started](Project-Workplace-Setup)
-* [Workflow](workflow)
-* [Test Transformation](transform)
-
-***
 ## Upgrades and Releases
 * [Exist upgrade and reboot](exist-upgrade-process)
 * [New Release process](new-release-process)
 * [Next Release notes](next-release-notes)
 * [Application Req & Func](spec#application-requirements)
 * [Offline Installation](offline-installation)
+
+***
+## for team members
+* [Getting Started](Project-Workplace-Setup)
+* [Workflow](workflow)
+* [Test Transformation](transform)
 
