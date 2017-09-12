@@ -4,6 +4,7 @@
 * [New Release process](new-release-process)
 * [Next Release notes](next-release-notes)
 * [Application Req & Func](spec#application-requirements)
+* [Offline Installation](offline-installation)
 * [Server](spec#server)
 * [Architecture](spec#architecture)
 * [Search](spec#search)
