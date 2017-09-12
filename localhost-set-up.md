@@ -1,3 +1,4 @@
+## webserver proxy
 Beta Masaheft works behind a webserver. on the server this is Nginx, but locally, you might want another server. Mac OS for example is shipped with apache httpd.
 for both cases you find here basic instructions
 
@@ -35,3 +36,17 @@ one thing which is in the tutorial but not on the exist documentation page is th
 #exist local proxyed
 127.0.0.1       bet.mas
 ````
+
+## environment variables
+
+before starting exist-db you will have to set some environment variables on the system, which will be used to run the app, especially ExistAdmin and ExistAdminPw
+
+assuming you have set, as you should have, your admin account in exist-db,
+
+in your Terminal run
+```
+$ export ExistAdmin=YOURADMINNAME
+$ launchctl setenv ExistAdmin $ExistAdmin
+$ export ExistAdminPw=YOURADMINPassword
+$ launchctl setenv ExistAdminPw $ExistAdminPw
+```
