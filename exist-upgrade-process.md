@@ -200,6 +200,19 @@ You now have exist running, it just lacks the apps!
     * [xqjson](http://exist-db.org/exist/apps/public-repo/packages/xqjson.html) (version 0.1.6)
     * [expath](http://exist-db.org/exist/apps/public-repo/packages/expath-crypto-exist-lib.html?eXist-db-min-version=2.3.0)
 * create new admin account (if not Pietro, you will need to change password where used)
+* open eXide and the eXide app, modify configuration.xml to disallow any other user from running code there
+````xml
+<configuration>
+    <restrictions execute-query="no" guest="no">
+        <!-- 
+            Documentation: http://exist-db.org/exist/apps/eXide/docs/doc.html
+            Disallow access to certain collections. When using this,
+            you always (!) want to deny access to the eXide collection as
+            well.
+        -->
+        <!--deny collection="/db/apps/eXide"/-->
+    </restrictions>
+</configuration>
 
 ### restore users
 this has proved quick, but otfen faulty. better to run users.xql and do all account anew. if something goes wrong people who care will complain.
