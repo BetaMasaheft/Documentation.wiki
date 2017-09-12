@@ -233,7 +233,7 @@ sudo bin/backup.sh -u admin -p adminPass -P adminpassofbackup -r /etc/ExistBacku
 * set up regular backups, following this instructions: http://exist-db.org/exist/apps/doc/backup.xml with the instruction as above under backup.
 * use BetMas/admin/users.xql and BetMas/admin/permissions.xql to create accounts and set correct permissions to modules and collections. this sets the users also for dict
 * test git sync
-* open, minor modify and save rest Xquery files to updated restxq.register
+* update restxq.register either by running the admin/registerRESTXQ.xql or opening, modify and store the modules. check that they have been registered with `rest:resource-functions` which will list all available RESTXQ functions.
 
 * set conf.xml to use 1024M cache and nodesbuffer -1
 ````
