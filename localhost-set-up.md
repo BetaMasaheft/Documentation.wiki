@@ -50,3 +50,4 @@ $ launchctl setenv ExistAdmin $ExistAdmin
 $ export ExistAdminPw=YOURADMINPassword
 $ launchctl setenv ExistAdminPw $ExistAdminPw
 ```
+restart exist and running available-environment-variables you will see the names of the variables which are now available to exist-db
