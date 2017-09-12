@@ -1,10 +1,15 @@
+## Guidelines
+* [Markup guidelines](guidelines)
+    * [Place/Institution](guidelinesPlace)
+    * [Person/groups](guidelinesPerson)
+    * [Work/Narrative](guidelinesWork)
+    * [miniMSS](minimss)
+    * [Authority files](taxonomies)
+* [Boilerplate](Ideas)
+* [Bibliography principles](zoteroguidelines)
 
+***
 ## [Project requirements and specifications](spec)
-* [Exist upgrade and reboot](exist-upgrade-process)
-* [New Release process](new-release-process)
-* [Next Release notes](next-release-notes)
-* [Application Req & Func](spec#application-requirements)
-* [Offline Installation](offline-installation)
 * [Server](spec#server)
 * [Architecture](spec#architecture)
 * [Search](spec#search)
@@ -22,12 +27,10 @@
 * [Test Transformation](transform)
 
 ***
-## Guidelines
-* [Markup guidelines](guidelines)
-    * [Place/Institution](guidelinesPlace)
-    * [Person/groups](guidelinesPerson)
-    * [Work/Narrative](guidelinesWork)
-    * [miniMSS](minimss)
-    * [Authority files](taxonomies)
-* [Boilerplate](Ideas)
-* [Bibliography principles](zoteroguidelines)
+## Upgrades and Releases
+* [Exist upgrade and reboot](exist-upgrade-process)
+* [New Release process](new-release-process)
+* [Next Release notes](next-release-notes)
+* [Application Req & Func](spec#application-requirements)
+* [Offline Installation](offline-installation)
+
