@@ -9,4 +9,4 @@ for the release process
 - updated all functions needing admin login to use environment variables.
 - #610 : a module apidocumentation.xql uses rest:resource-function and provides the list of available patterns. without examples. apidoc.html has been updated to include this and call the function apidoc:iiif to show this result. The module has been added to view.xql
 - #609 closed
-- 
+- #608 closed. required editing divEdition.xsl and resp.xsl to update list of cataloguers, and especially resp.js This script adds in the content of the tooltip on gaps and other edition phenomena names which are collected in a separate hidden div and populated with a query to the api. the resp.js queries need to wait for those to have finished. thus now the script uses the event ajaxStop. in resp.js also the other *Resp classes handling has been made better and the code has been optimized and commented to explain what is happening.
