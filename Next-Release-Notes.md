@@ -11,7 +11,9 @@ for the release process
 - #609 closed
 - #608 closed. required editing divEdition.xsl and resp.xsl to update list of cataloguers, and especially resp.js This script adds in the content of the tooltip on gaps and other edition phenomena names which are collected in a separate hidden div and populated with a query to the api. the resp.js queries need to wait for those to have finished. thus now the script uses the event ajaxStop. in resp.js also the other *Resp classes handling has been made better and the code has been optimized and commented to explain what is happening.
 - added fonts ludolfus, titus and coranica in preparation for pdf print (APP7, APP8)
-- #607 added to controller.xql the redirection to tei2fo, added to itemRestViewOptions the link to the pdf, added app:pdflink to app.xql added to config.xql the functions to call fonts requeired by tei2fo.xsl
+- #607 added to controller.xql the redirection to tei2fo, added to itemRestViewOptions the link to the pdf, added app:pdflink to app.xql added to config.xql the functions to call fonts requiered by tei2fo.xql. 
+- #607 now tei2fo.xql produces an initial draft print out with TOC of the msItems, full bibliography in all citations, citation, revision. no further development will be done until proper specification is provided.
 - post.xsl, producing the expanded TEI has been fixed after a report from Dorothea via skype. the template matching t:editor/@key has been modified to act generally on t:editor, copy, apply templates and then populate the element with the previous logic. I also added a universal copy to the template working on material, which was missing universal copy
 - updated apidoc.html to specify the usage of white space and AND after email from Cristina.
 - item:RestTabot and item:RestAdditions have been modified to show nothing if no related results are shown
+- 
