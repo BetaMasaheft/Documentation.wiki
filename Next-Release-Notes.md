@@ -14,3 +14,4 @@ for the release process
 - #607 added to controller.xql the redirection to tei2fo, added to itemRestViewOptions the link to the pdf, added app:pdflink to app.xql added to config.xql the functions to call fonts requeired by tei2fo.xsl
 - post.xsl, producing the expanded TEI has been fixed after a report from Dorothea via skype. the template matching t:editor/@key has been modified to act generally on t:editor, copy, apply templates and then populate the element with the previous logic. I also added a universal copy to the template working on material, which was missing universal copy
 - updated apidoc.html to specify the usage of white space and AND after email from Cristina.
+- item:RestTabot and item:RestAdditions have been modified to show nothing if no related results are shown
