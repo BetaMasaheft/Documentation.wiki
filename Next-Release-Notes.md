@@ -17,4 +17,4 @@ for the release process
 - updated apidoc.html to specify the usage of white space and AND after email from Cristina.
 - item:RestTabot and item:RestAdditions have been modified to show nothing if no related results are shown
 - added Bootstrap flatly theme
-- deleted BetMas:Map and BetMas:entityMap
+- deleted BetMas:Map and BetMas:entityMap and fixed coord:getCoord to invert coordinates entered in our data
