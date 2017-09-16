@@ -16,4 +16,5 @@ for the release process
 - post.xsl, producing the expanded TEI has been fixed after a report from Dorothea via skype. the template matching t:editor/@key has been modified to act generally on t:editor, copy, apply templates and then populate the element with the previous logic. I also added a universal copy to the template working on material, which was missing universal copy
 - updated apidoc.html to specify the usage of white space and AND after email from Cristina.
 - item:RestTabot and item:RestAdditions have been modified to show nothing if no related results are shown
+- added Bootstrap flatly theme
 - 
