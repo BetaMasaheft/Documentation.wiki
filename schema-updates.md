@@ -8,7 +8,7 @@ Please, remember to update _**both**_ the standard and the expanded schema if ne
 
 once you edited the ODD, you can use [Roma tool](http://www.tei-c.org/Roma/) or the ODD to RNG transformation shipped with the TEI package in oXygen XML. 
 
-_**Please, before submitting the new schema, check that it works. **_
+**_Please, before submitting the new schema, check that it works._**
 
 The oXygen method works just as a transformation, but will produce a directory "out" inside the schema repo.  
 You need to copy the result .rng file to the schema directory and possibly remove the empty out directory. 
