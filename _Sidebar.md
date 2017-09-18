@@ -5,6 +5,7 @@
     * [Work/Narrative](guidelinesWork)
     * [miniMSS](minimss)
     * [Authority files](taxonomies)
+    * [Schema updates](schema-updates) 
 * [Boilerplate](Ideas)
 * [Bibliography principles](zoteroguidelines)
 
