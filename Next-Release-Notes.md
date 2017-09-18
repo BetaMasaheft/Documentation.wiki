@@ -19,4 +19,6 @@ for the release process
 - added Bootstrap flatly theme
 - deleted BetMas:entityMap and fixed coord:getCoord to invert coordinates entered in our data
 - #611, #612 removed transliteration directory and betterzotero.html from BetMas. removed from resources zoterobetter.js, transliterator.js, transcribe.js and moved to separate repositories. created github pages mini websites renaming the html index and fixing the links to the script and css
+- created https://betamasaheft.github.io/bibliography/
+- created https://betamasaheft.github.io/transliteration/
 - added page to guidelines with some notes on schema updates
