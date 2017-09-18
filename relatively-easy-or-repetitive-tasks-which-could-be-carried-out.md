@@ -3,5 +3,3 @@
 - add period keywords to places
 - add wikidata item ids to places
 - add coordinates in wikidata
-- add clavis ids
-- 
