@@ -3,6 +3,5 @@
 - add period keywords to places
 - add wikidata item ids to places
 - add coordinates in wikidata
-- fix ethiopic in dillmann lexicon prolegomena
 - add clavis ids
 - 
