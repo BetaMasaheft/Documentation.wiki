@@ -1,5 +1,4 @@
-- add short titles to works
-- fix div nesting in Dillmann lemmas
-- add period keywords to places
+- [add short titles to works](https://github.com/BetaMasaheft/Documentation/issues/364)
+- [fix div nesting in Dillmann lemmas](https://github.com/BetaMasaheft/Documentation/wiki/task4)
 - add wikidata item ids to places
-- add coordinates in wikidata
+- add coordinates in wikidata for places
