@@ -1,4 +1,3 @@
-- [add short titles to works](https://github.com/BetaMasaheft/Documentation/issues/364)
 - [fix div nesting in Dillmann lemmas](https://github.com/BetaMasaheft/Documentation/wiki/task4)
 - [add root to Dillmann lemmas](https://github.com/BetaMasaheft/Dillmann/issues/125)
 - add wikidata item ids to places, especially those which are commonly referred to but are out of scope for the ethiopic gazetter
