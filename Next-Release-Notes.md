@@ -22,3 +22,4 @@ for the release process
 - created https://betamasaheft.github.io/bibliography/
 - created https://betamasaheft.github.io/transliteration/
 - added page to guidelines with some notes on schema updates
+- #605 closed 
