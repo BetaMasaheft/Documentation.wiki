@@ -24,3 +24,4 @@ for the release process
 - added page to guidelines with some notes on schema updates
 - #605 closed 
 - #604 closed 
+- placeInstit.xsl, the main XSL template producing the body of the item view for places and institutions was changed to omit in most of the possible cases the print out of "other information". This section was for sure added at some point for element `note`s present somewhere and not visualized. it would be good to check...
