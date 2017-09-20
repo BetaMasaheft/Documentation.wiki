@@ -9,7 +9,7 @@ a) For titles in Ethiopic provide the original in fidäl AND the scientific tran
 b) For titles in other scripts other than Ethiopic, provide the scientific transcription only.
 c) Journal names are quoted using only the 'main' name, i.e. Aethiopica, not Aethiopica. International Journal of Ethiopian and Eritrean Studies. 
 
-3. The names of all authors, editors and translators must be provided - in full and as they appear on the book. Make sure that you enter editors as editors and authors as authors, not e.g. editors as authors in the mask.
+3. The names of all authors, editors and translators must be provided - in full and as they appear on the book. Make sure that you enter editors as editors and authors as authors, not e.g. editors as authors in the mask. If the same person is editor, author and translator you need to repeat the name for each role.
  
 4. For the names of the authors/editors, Zotero has the option to choose between the “Surname, First name” and simply “Name” (one field) form. Make sure that you use 2 fields for occidental names, and the 1-field mode for oriental (Ethiopian) names. You can switch between the options clicking on the field to the right of the name.
 a) If the name of the authors is not given and not known, use Anon. instead of the author's name.
