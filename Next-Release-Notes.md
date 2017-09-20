@@ -25,3 +25,4 @@ for the release process
 - #605 closed 
 - #604 closed 
 - #586 closed placeInstit.xsl, the main XSL template producing the body of the item view for places and institutions was changed to omit in most of the possible cases the print out of "other information". This section was for sure added at some point for element `note`s present somewhere and not visualized. it would be good to check...
+- #617 closed. added a function in app.xqm which enters the input element and replaced the element in as.html. in this way the url parameter can be used to sets the value of the input and thus the input element is empty when initially no query has been made, but then takes its value from the url parameter
