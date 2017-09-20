@@ -101,6 +101,7 @@ Epithet should be recorded as `addName[@type='epithet']` and should have their `
 * art
 * other
 you can also use multiple `occupation` elements and add @from and @to attributes to assign the occupation to a period. Also only one of the two is ok.
+The use of `<occupation type="academic">` should be restricted to scholars involved in the study of Ethiopian manuscripts. All persons whose records contain `<occupation type="academic">` are displayed on the homepage.
 
 also for `faith`you will find a list of values for `@type`
 * EOTC
