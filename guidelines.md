@@ -1125,15 +1125,12 @@ Under _Varia_, Ethio-SPaRe used to list the following phenomena, which simply co
 ```xml
 <bindingDesc>
    <binding contemporary="false" xml:id="binding">
-     <decoNote>Wooden boards (recently) covered with
+     <decoNote xml:id='b1'>Wooden boards (recently) covered with
                 reddish-brown tooled leather. </decoNote>
-     <decoNote>Four pairs of sewing stations.</decoNote>
-     <decoNote type="bindingMaterial"><material key=“wood”/></decoNote>
-     <decoNote type="Endbands">
-       <desc type="Headband"></desc>
-       <desc type="Tailband"></desc>
-     </decoNote>
-      <decoNote type="Other">
+     <decoNote xml:id='b2'>Four pairs of sewing stations.</decoNote>
+     <decoNote xml:id='b3' type="bindingMaterial"><material key=“wood”/></decoNote>
+     <decoNote  xml:id='b4' type="Endbands">...</decoNote>
+      <decoNote xml:id='b5' type="Other">
           Parchment guards (possibly of the same
                 origin as <locus target="#183"/>) were used to sew together <locus from="1" to="2"/>.
       </decoNote>
@@ -1151,10 +1148,21 @@ Under _Varia_, Ethio-SPaRe used to list the following phenomena, which simply co
 
 oXygen should prompt the values from the schema.
 
-`decoNote` elements in Binding  Description MUST have a `@xml:id` starting with the letter 'b' followed by a progressive number, e.g. b1, b2, b3.
+`decoNote` elements in Binding  Description MUST have a `@xml:id` starting with the letter 'b' followed by a progressive number, e.g. b1, b2, b3. 
+
+Some of these decoNote can take a special form (which was established to host the data coming out of EthioSpaRE).
+
+- The first decoNote, with `@xml:id='b1'` should be a general note and remain untyped.
+- Inside the special `decoNote[@type=‘bindingMaterial’]` you can add the element `material` with a `@key` equal to one of the values of the corresponding taxonomy from the schema. oXygen should prompt the values from the schema.
+
+Other defined types for decoNote are
+
+* Headbands
+* Tailbands
+* Other
 
 You can always further specify this information within one of the `decoNote` elements within `binding`.
-For `decoNote[@type=‘bindingMaterial’]` use `material` with a key equal to one of the values of the corresponding taxonomy from the schema. oXygen should prompt the values from the schema.
+
 
 ##### Seals
 
