@@ -38,3 +38,4 @@ for the release process
 - the keywords view, was useless since there is the authority-files/list view. At the same time the link to the authority-files list view was hidden. now under keywords  in resources a list to the authority-files/view list is provided. this closes #580 . in resources.xql list:keywords has been deleted also the controller.xql has been updated
 - closed #574
 - closed #572. updated guidelines. added a template in VARIAsmall.xsl to transform cit in "text"
+- closed #532. Style.css has been updated with a rule for .contentItem 
