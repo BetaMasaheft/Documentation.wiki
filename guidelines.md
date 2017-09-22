@@ -131,7 +131,7 @@ Please specify the `@type` for each reference. The values of type are
 
 To link to a manuscript in vHMML, please, use the provided permalink in the metadata.
 
-     <ref type="mss" corresp="https://w3id.org/vhmml/readingRoom/view/133001">
+     <ref type="mss" target="https://w3id.org/vhmml/readingRoom/view/133001">
 
 For citations, like Matthew 14, 3 use ref with a @cRef containing the urn which you can get from Perseus catalogue searching for the passage.
 
