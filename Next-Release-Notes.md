@@ -33,3 +33,4 @@ for the release process
 - #432 closed. the new function local:validateAndconfirm() in each gitsync*.xql module will be called on storing of a new file or update of an existing file. if the file is not stored it will be validate anyway, but additionally an email will be sent to the committer with the error report
 - #593 closed
 - #591 closed
+- closed some other minute issues as per mileston
