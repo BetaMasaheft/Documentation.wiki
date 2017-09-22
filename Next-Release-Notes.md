@@ -32,3 +32,4 @@ for the release process
 - testin #602 I realized also that the see also section was not working for places. I then changed the selector generated in item.xqm item:RestSeeAlso() to split each administrative position and corrected rest.xql to search the correct element.
 - #432 closed. the new function local:validateAndconfirm() in each gitsync*.xql module will be called on storing of a new file or update of an existing file. if the file is not stored it will be validate anyway, but additionally an email will be sent to the committer with the error report
 - #593 closed
+- #591 closed
