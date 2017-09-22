@@ -1151,6 +1151,8 @@ Under _Varia_, Ethio-SPaRe used to list the following phenomena, which simply co
 
 oXygen should prompt the values from the schema.
 
+`decoNote` elements in Binding  Description MUST have a `@xml:id` starting with the letter 'b' followed by a progressive number, e.g. b1, b2, b3.
+
 You can always further specify this information within one of the `decoNote` elements within `binding`.
 For `decoNote[@type=‘bindingMaterial’]` use `material` with a key equal to one of the values of the corresponding taxonomy from the schema. oXygen should prompt the values from the schema.
 
