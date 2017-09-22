@@ -141,6 +141,17 @@ You can also point to our texts for example to Numbers 21, 8 like this
 
      <ref cRef="urn:dts:betmas:LIT2075Number:21.8">Numbers 21:8</ref> 
 
+To mark up a passage in the text which is a literal quotation of another text you might use `cit`
+
+````xml
+<cit>
+    <quote xml:lang="gez">
+         ለሙሴ᎓ ግበር᎓ ለከ᎓ አርዌ᎓ ምድር᎓ ዘብረት᎓ ኵሉ᎓ ዘነሰኮ᎓ ይርአይ᎓ ኪያሁ᎓ ወይሕየው᎓ ኪዮስ᎓
+    </quote>
+    <ref cRef="urn:dts:betmas:LIT2075Number:21.8">Numbers 21:8</ref>
+</cit>
+`````
+
 ***
 ## Bibliographic References
 
