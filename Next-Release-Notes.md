@@ -34,3 +34,4 @@ for the release process
 - #593 closed
 - #591 closed
 - closed some other minute issues as per mileston
+- added a second function titles:printTitleMainID($id, $c) dove si puo specificare di cercare solo in una delle collections. In questo si evita nell'usare la funzione con Authority files di incorrere in errori dovuti al fatto che gli stessi termini sono utilizzati come id di parti di testi (e.g. Homily, Prayers)
