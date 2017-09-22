@@ -35,4 +35,4 @@ for the release process
 - #591 closed
 - closed some other minute issues as per mileston
 - added a second function titles:printTitleMainID($id, $c) dove si puo specificare di cercare solo in una delle collections. In questo si evita nell'usare la funzione con Authority files di incorrere in errori dovuti al fatto che gli stessi termini sono utilizzati come id di parti di testi (e.g. Homily, Prayers)
-- the keywords view, was useless since there is the authority-files/list view. At the same time the link to the authority-files list view was hidden. now under keywords  in resources a list to the authority-files/view list is provided. this closes #580 . in resources.xql list:keywords has been deleted
+- the keywords view, was useless since there is the authority-files/list view. At the same time the link to the authority-files list view was hidden. now under keywords  in resources a list to the authority-files/view list is provided. this closes #580 . in resources.xql list:keywords has been deleted also the controller.xql has been updated
