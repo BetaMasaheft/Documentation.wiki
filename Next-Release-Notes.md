@@ -31,3 +31,4 @@ for the release process
 - testing #602 I realized that no relations where shown by apprest:namedentities relations for any of the administrative places. I have edited apprest:WhatPointsHere to look also into settlement, region and country and I have fixed apprest:AnyReferences which was passing a single resource instead of a collection to the query function (which was therefore finding nothing) 
 - testin #602 I realized also that the see also section was not working for places. I then changed the selector generated in item.xqm item:RestSeeAlso() to split each administrative position and corrected rest.xql to search the correct element.
 - #432 closed. the new function local:validateAndconfirm() in each gitsync*.xql module will be called on storing of a new file or update of an existing file. if the file is not stored it will be validate anyway, but additionally an email will be sent to the committer with the error report
+- #593 closed
