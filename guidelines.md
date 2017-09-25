@@ -1365,6 +1365,7 @@ Some Manuscripts have images published which are not accessible via IIIF, please
         <graphic url="http://dfg-viewer.de/show/?set[mets]=http%3A%2F%2Fsammlungen.ub.uni-frankfurt.de%2Foai%2F%3Fverb%3DGetRecord%26metadataPrefix%3Dmets%26identifier%3D5247786"/>
     </facsimile>
 ````
+You can also add the exact link to a page in a `@facs` in each `pb` inside the transcription of the manuscript.
 
 ### `@corresp` and `@ref`
 
