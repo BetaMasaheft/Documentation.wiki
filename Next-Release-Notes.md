@@ -42,3 +42,4 @@ for the release process
 - close #384. The calendar template uses now the generated-id(node()) function instead of mere generate-id and can thus be called in a separate named template. in this way the hidden divs used for the popup are kept at the bottom of the page but also correctly called on click on the calendar icon.
 - closed #420 now the as does not use lookup.js anymore. the app:query function accepts a new parameter xmlid which will add to the query an optimized [contains(@xml:id, $xmlid)] query part
 - cardo font added for greek in pdf output
+- analytics.js added to templates using the controller.xql
