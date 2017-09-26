@@ -43,3 +43,4 @@ for the release process
 - closed #420 now the as does not use lookup.js anymore. the app:query function accepts a new parameter xmlid which will add to the query an optimized [contains(@xml:id, $xmlid)] query part
 - cardo font added for greek in pdf output
 - analytics.js added to templates using the controller.xql
+- support for polygons added to coordinates.xql and maps.xql
