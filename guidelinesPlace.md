@@ -87,7 +87,23 @@ in `relation` allowed values of `@name` are
 
 Please, refer to Institution below for geo location and administrative location. Also place records can be enriched with this information.
 
-coordinates must be provided latitude longitude and separated only by one white space.
+Coordinates must be provided latitude longitude and separated only by one white space.
+
+````xml
+ <geo>14.308833 39.378683</geo>
+````
+
+for regions, areas, and all polygons, use geo[@rend='polygon'] using one line for each point. please do not add spaces at the beginning and end of the series
+````xml
+
+<geo rend="polygon">12.6162171 37.7174377
+                    12.6162066 37.7174377
+                    12.5760099 37.9028320
+                    12.6081761 38.0676270
+                    12.6564179 38.2104492
+                    12.6162171 37.7174377</geo>
+
+````
 
 ***
 ### specific encoding for repositories/institutions
