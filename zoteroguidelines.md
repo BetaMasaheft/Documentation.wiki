@@ -61,12 +61,14 @@ Vercelli, Biblioteca Capitolare, MS 117
 
 22. If more publishers and more places of publication are involved, these are separated by , (comma). E.g. 'London: James Currey, Athens: Ohio University Press, Addis Ababa: Addis Ababa University Press'.
 
-23. When the printing year on the book is expressed in a non-Common Era calendar, then both years should be recorded: for instance, for a book published in Ethiopia in 1982 EC = 1989/1990 CE write in the field '1982EC_1989/1990CE'
-a) Please note that Zotero extraction of this type of records is not perfect, so it is advisable to include a note in Zotero to warn the user.
-b) The abbreviations to be used are CE for Common Era and EC for Ethiopian Calendar, not others.
+23. When the printing year on the book is expressed in a non-Common Era calendar, then both years should be recorded: for instance, for a book published in Ethiopia in 1982 EC = 1989/1990 CE write in the field date '1989/1990' and in extra '1982 EC'
+a) Please note that Zotero extraction of this type of records is not perfect, but the bibliography tool will fix this for you.
+b) The abbreviations to be used are EC for Ethiopian Calendar and H for Hegira.
 
 24. For bibliographic records in which the editorial and publishing years are different, the editorial year is used as the point of reference, as easier to define. E.g. Chojnacki, S. 1976–1978. ‘The Four Living Creatures of the Apocalypse and the Imagery of the Ascension in Ethiopia’, Bulletin de la Société d’archéologie Copte, 23 (1976–1978, pub. 1981), 159–181. Both sets of information need to be input in Zotero, with the editorial year (1976-1978) given under 'Date' and the publishing year given under 'Extra' as 'pub. 1981'.
 
-25. Do not forget to test via the "export" function that the titles appear the way you would want to see them in a publishable bibliography. For quoting in publications of the HLCES: use the Hiob Ludolf Centre for Ethiopian Studies style provided in Zotero repository (https://www.zotero.org/styles?q=hiob%20) – when you export your bibliography with this style make sure it corresponds to the appearance foreseen by the guidelines (e.g. here: https://www.aai.uni-hamburg.de/en/comst/publications/bulletin.html) - if not, maybe something is entered wrongly. 
+25. If you have a data across two years like 2011-2012, please enter it both in the date filed as is and in extra with the following synthax: "issued: 2011/2012" This will ensure that both results printed with the HLZ styles from standalone and API will be correct. 
 
-26. NB: when creating tags note that these may be only ASCII alphanumeric combinations, do not use diacritical symbols (umlauts etc.)
+26. Do not forget to test via the "export" function that the titles appear the way you would want to see them in a publishable bibliography. For quoting in publications of the HLCES: use the Hiob Ludolf Centre for Ethiopian Studies style provided in Zotero repository (https://www.zotero.org/styles?q=hiob%20) – when you export your bibliography with this style make sure it corresponds to the appearance foreseen by the guidelines (e.g. here: https://www.aai.uni-hamburg.de/en/comst/publications/bulletin.html) - if not, maybe something is entered wrongly. 
+
+27. NB: when creating tags note that these may be only ASCII alphanumeric combinations, do not use diacritical symbols (umlauts etc.)
