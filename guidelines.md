@@ -1348,6 +1348,9 @@ then in `locus` together with the other attributes add again the `@facs` contain
     <locus from="31" facs="f62"/>
 
 ```
+Links to images hosted on our server in the additional hard drive, should use the relevant part of the path, i.e.
+BMQ/003/BMQM-003 for example. if the number of the photos are separated with two underscores, then KAE/011/KAE-011_
+
 Links to the images of the Vatican Library MSS are now supported, by adding in the `idno/@FACS` the manifest.json url which can be found in the digivatlib on the left info page http://digi.vatlib.it/view/MSS_Vat.et.1, e.g. http://digi.vatlib.it/iiif/MSS_Vat.et.1/manifest.json
 to add link to loci, add `@FACS` attributes. Please do not forget that the folio number (in the following example 3r) does not necessarily corresponds to the URL number (here 0006).
 
