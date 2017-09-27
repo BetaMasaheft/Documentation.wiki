@@ -33,9 +33,21 @@ one test manuscript is now in the new 100 GB hard disk.
 - test file is BMQ-003 (ESbmq003)
 - files have been copied from UHHDisk 5 to local machine
 - files have been uploaded to betamasaheft server on /home/liuzzo and then sudo mv to /media/add/images
+
+`````
+scp -r /Users/Pietro/Desktop/011 liuzzo@betamasaheft.aai.uni-hamburg.de:/home/liuzzo
+`````
+then navigate to /home/liuzzo and 
+`````
+sudo mv 011 /media/add/images/KAE
+`````
+
 - folder for institution is BMQ (should be the institution id...) and the progressive number is a subfolder. files are JPG. 
 - files have been converted following  http://iipimage.sourceforge.net/documentation/images/
 using the ad hoc script jpg2tif.sh in /media/add/images with BMQ/003 as argument. This takes some time.
+`````
+sudo ./jpg2tif.sh KAE/011
+`````
 - JPG files have been removed so that only .tif are in the folder.
 - the folder size is 1.4 G. This is a MINIMAL improvement compared to the original 1.6G of the BMQM-003 User folder from the server containing NEF, JPG and resized JPG. but we do not really need to spare space... the point here is that they will need to be moved and converted to tif
 
