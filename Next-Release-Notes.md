@@ -45,3 +45,4 @@ for the release process
 - analytics.js added to templates using the controller.xql
 - support for polygons added to coordinates.xql and maps.xql
 - locus.xsl has been updated to support entering idno/@facs as in ESkae011.xml and formatting the links to tiles accordingly
+- changes to person.xsl and origin.xsl where a template has been added with mode noP to print the dates in the main person view
