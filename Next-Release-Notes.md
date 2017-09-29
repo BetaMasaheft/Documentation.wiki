@@ -50,3 +50,4 @@ for the release process
 - added indexable documentation for the function, so that they can be indexed and searched by the Xquery function documentation module 
 - added rule in schema to prevent use of locus inside desc for items in additions list
 - modified post.xsl to output expanded versions of @facs
+- places.xql should now return correct KML
