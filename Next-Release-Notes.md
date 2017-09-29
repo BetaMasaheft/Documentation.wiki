@@ -48,3 +48,5 @@ for the release process
 - locus.xsl has been updated to support entering idno/@facs as in ESkae011.xml and formatting the links to tiles accordingly
 - changes to person.xsl and origin.xsl where a template has been added with mode noP to print the dates in the main person view
 - added indexable documentation for the function, so that they can be indexed and searched by the Xquery function documentation module 
+- added rule in schema to prevent use of locus inside desc for items in additions list
+- modified post.xsl to output expanded versions of @facs
