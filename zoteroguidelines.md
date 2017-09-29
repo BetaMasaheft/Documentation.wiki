@@ -16,6 +16,8 @@ a) If the name of the authors is not given and not known, use Anon. instead of t
 b) If the name of the authors is not given on the publication but is known through other sources, the name may be given in square brackets. 
 c) Author's names in Zotero should be given in full as they appear on the publication, but if the full first name is not available please provide the initials as given on the book with full points AND divided by a space (e.g. 'Mudimbe, V. Y.' and NOT 'Mudimbe, V Y' OR 'Mudimbe, V.Y.'
 
+NOTE: The name of the person(s) appearing on the book should be treated consistently with what was the author and publisher intention: a person should be marked as an editor or a translator only if this is explicitly written on the book cover and not because the text is in our opinion an edition.
+
 5. In a multi-volume publication, each volume is a separate entry, DO NOT merge volumes in one entry. Same is valid for article series. Each separately printed piece is a separate Zotero entry. Each volume gets a SEPARATE TAG.
 
 6. Each discrete printed entity that potentially may be quotable separately is a separate Zotero entry. Meaning a collection (Festschrift, Conference proceedings etc etc) get separate entries as "Books", and each article in the collection gets its own entry as "Book section". In electronic publications, both the book and each chapter get independent DOIs.
