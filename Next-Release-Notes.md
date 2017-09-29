@@ -2,6 +2,7 @@
 **To Do** during release of 2.3
 for the release process
 - restart exist and add new variables in yajws
+- update to exist db 3.5.0. The update in the same location where exist sits now should ask at the install if data should be preserved. given all the backing up described, the install should also behave like that in haedless system. Try not deleting the directory or making a copy of the data directory somewhere else and point the exist installation to that, so that apps, indexes, updates need not to be done (unless for the new releases of the apps)
 
 ## release notes
 
