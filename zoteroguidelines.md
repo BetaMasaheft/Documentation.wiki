@@ -76,3 +76,5 @@ b) The abbreviations to be used are EC for Ethiopian Calendar and H for Hegira.
 27. NB: when creating tags note that these may be only ASCII alphanumeric combinations, do not use diacritical symbols (umlauts etc.)
 
 28. superscripts and subscripts should use `<sup>` and `<sub>`, as described here. https://www.zotero.org/support/kb/rich_text_bibliography these can be used also for cases in which the title contains formatting
+
+29. EACH Encyclopaedia entry must have volume and short title indicated if you want to get the correct citation style for Aethiopica. eg. ‘Mikaʾel Sǝḥul’, EAe, III (2007), 962b–964b (J. Abbink)
