@@ -74,3 +74,5 @@ b) The abbreviations to be used are EC for Ethiopian Calendar and H for Hegira.
 26. Do not forget to test via the "export" function that the titles appear the way you would want to see them in a publishable bibliography. For quoting in publications of the HLCES: use the Hiob Ludolf Centre for Ethiopian Studies style provided in Zotero repository (https://www.zotero.org/styles?q=hiob%20) – when you export your bibliography with this style make sure it corresponds to the appearance foreseen by the guidelines (e.g. here: https://www.aai.uni-hamburg.de/en/comst/publications/bulletin.html) - if not, maybe something is entered wrongly. 
 
 27. NB: when creating tags note that these may be only ASCII alphanumeric combinations, do not use diacritical symbols (umlauts etc.)
+
+28. superscripts and subscripts should use <sup> and <sub>, as described here. https://www.zotero.org/support/kb/rich_text_bibliography these can be used also for cases in which the title contains formatting
