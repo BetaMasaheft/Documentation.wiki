@@ -67,7 +67,7 @@ adding references to places not in our db:
 
 ### alignment
 
-Use @sameAs inside place to declare the authority file. prefer Wikidata if an item is present, otherways use geonames. 
+Use @sameAs inside `<place>` to declare the authority file. prefer Wikidata if an item is present, otherways use geonames. 
 
 `````xml
 <place type="region" sameAs="Q2894614">
