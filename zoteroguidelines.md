@@ -16,7 +16,7 @@ a) If the name of the authors is not given and not known, use Anon. instead of t
 b) If the name of the authors is not given on the publication but is known through other sources, the name may be given in square brackets. 
 c) Author's names in Zotero should be given in full as they appear on the publication, but if the full first name is not available please provide the initials as given on the book with full points AND divided by a space (e.g. 'Mudimbe, V. Y.' and NOT 'Mudimbe, V Y' OR 'Mudimbe, V.Y.'
 
-NOTE: The name of the person(s) appearing on the book should be treated consistently with what was the author and publisher intention: a person should be marked as an editor or a translator only if this is explicitly written on the book cover and not because the text is in our opinion an edition.
+NOTE: The name of the person(s) appearing on the book should be treated consistently with what was the author's and publisher's intention: a person should be marked as an editor or a translator only if this is explicitly written on the book cover and not because the text is in our opinion an edition.
 
 5. In a multi-volume publication, each volume is a separate entry, DO NOT merge volumes in one entry. Same is valid for article series. Each separately printed piece is a separate Zotero entry. Each volume gets a SEPARATE TAG.
 
@@ -32,7 +32,7 @@ NOTE: The name of the person(s) appearing on the book should be treated consiste
 
 11. Always provide the place of the publisher – in the FORM THEY APPEAR ON THE COVER – i.e. for old books e.g. “Lugduni Batavorum” and NOT “Leiden”
 a) When no place of publication is given, use n.p. instead (it means 'no place')
-b) Abbreviations in city’s and states name are written without full point and without space in british English, e.g. 
+b) Abbreviations in city’s and states name are written without full point and without space in British English, e.g. 
         Washington DC not Washington D.C. or Washington D. C. or Washington, DC
         USA not U.S.A or U. S. A. 
 
@@ -69,7 +69,7 @@ b) The abbreviations to be used are EC for Ethiopian Calendar and H for Hegira.
 
 24. For bibliographic records in which the editorial and publishing years are different, the editorial year is used as the point of reference, as easier to define. E.g. Chojnacki, S. 1976–1978. ‘The Four Living Creatures of the Apocalypse and the Imagery of the Ascension in Ethiopia’, Bulletin de la Société d’archéologie Copte, 23 (1976–1978, pub. 1981), 159–181. Both sets of information need to be input in Zotero, with the editorial year (1976-1978) given under 'Date' and the publishing year given under 'Extra' as 'pub. 1981'.
 
-25. If you have a data across two years like 2011-2012, please enter it both in the date filed as is and in extra with the following synthax: "issued: 2011/2012" This will ensure that both results printed with the HLZ styles from standalone and API will be correct. 
+25. If you have a date across two years like 2011-2012, please enter it both in the date filed as is and in extra with the following syntax: "issued: 2011/2012" This will ensure that both results printed with the HLZ styles from standalone and API will be correct. 
 
 26. Do not forget to test via the "export" function that the titles appear the way you would want to see them in a publishable bibliography. For quoting in publications of the HLCES: use the Hiob Ludolf Centre for Ethiopian Studies style provided in Zotero repository (https://www.zotero.org/styles?q=hiob%20) – when you export your bibliography with this style make sure it corresponds to the appearance foreseen by the guidelines (e.g. here: https://www.aai.uni-hamburg.de/en/comst/publications/bulletin.html) - if not, maybe something is entered wrongly. 
 
