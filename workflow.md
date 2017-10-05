@@ -21,6 +21,19 @@ The file will also have the correct type and  a change element with your initial
 5. Before upload files are transformed to add publication time data e.g. the exact date and time of publication
 6. Files needing editing after publication will be edited in the server directly. The server will contain only published and updated files.
 
+## batch editing files
+You can find and replace strings or regex patterns thourough the data in Oxygen for example. 
+Please, make sure you 
+- untick the option to create .bak files
+- in case you forget, and such files are created, please DO NOT commit them
+- before replacing all, you will be asked if you want to preview. this is always wise and gives you one more occasion to spot check your changes before performing the action
+
+In case you have anyway made a mistake remember that
+- before committing data you can review in Git desktop the changes and discard them if they are wrong.
+- if you have committed, pushed and you realize it was a big mistake, you can still revert your own commit
+
+
+
 ## keeping track
 To keep track of the workflow we use the google drive file linked above.
 PLEASE, note the guidelines for color coding.
