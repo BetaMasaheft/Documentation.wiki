@@ -51,4 +51,4 @@ for the release process
 - added rule in schema to prevent use of locus inside desc for items in additions list
 - modified post.xsl to output expanded versions of @facs
 - places.xql should now return correct KML
-- persons.xslt changed to print also content of note inside person directly
+- #632 closed. persons.xslt changed to print also content of note inside person directly
