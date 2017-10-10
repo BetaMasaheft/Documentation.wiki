@@ -52,3 +52,5 @@ for the release process
 - modified post.xsl to output expanded versions of @facs
 - places.xql should now return correct KML
 - #632 closed. persons.xslt changed to print also content of note inside person directly
+- in rest.xql three functions have been added which will be of general usefulness, inspired on the processing logic of tei2fo.xql. api:teipart() retrives in a `fragment` element a part of the tei file, e.g. a single node. api:teiNode2string() transforms into string text a single part of a tei file, e.g. a single node which contains many references to persons, places etc. api:tei2string() takes a node as argument and loops through each element it contains. if it matches one of the definitions it does that, otherways checkes inside it. This actually reproduces the logic of the apply-templates function in  xslt.
+- places.xql geojson file production has been updated both for FeatureCollections and Features, validating with http://geojsonlint.com/. Descriptions will use now the above to have consistent text 
