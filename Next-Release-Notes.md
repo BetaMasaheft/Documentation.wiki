@@ -55,3 +55,6 @@ for the release process
 - in rest.xql two functions have been added which will be of general usefulness, inspired on the processing logic of tei2fo.xql. api:teipart() retrives in a `fragment` element a part of the tei file, e.g. a single node. api:teiNode2string() transforms into string text a single part of a tei file, e.g. a single node which contains many references to persons, places etc. 
 - in a new module tei2string.xqm a new function string:tei2string() is defined. it takes a node as argument and loops through each element it contains. if it matches one of the definitions it does that, otherways checkes inside it. This actually reproduces the logic of the apply-templates function in  xslt.
 - places.xql geojson file production has been updated both for FeatureCollections and Features, validating with http://geojsonlint.com/. Descriptions will use now the above to have consistent text 
+- changed map to use only geojson from static files generated from api call. there
+- style updated for new map
+- header of page.html template updated
