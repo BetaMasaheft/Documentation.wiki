@@ -60,3 +60,4 @@ for the release process
 - style updated for new map
 - header of page.html template updated
 - https://github.com/BetaMasaheft/Documentation/issues/621 this means in concrete that the places map is now static. this should have a good impact on the load time of the home page
+- fixed http:request call like suggested here http://markmail.org/message/opgeimypgcauyckg
