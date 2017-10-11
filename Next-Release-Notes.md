@@ -3,6 +3,7 @@
 for the release process
 - restart exist and add new variables in yajws
 - update to exist db 3.5.0. The update in the same location where exist sits now should ask at the install if data should be preserved. given all the backing up described, the install should also behave like that in haedless system. Try not deleting the directory or making a copy of the data directory somewhere else and point the exist installation to that, so that apps, indexes, updates need not to be done (unless for the new releases of the apps, which perhaps could also be uploaded without data)
+- dump data from places and institutions json files
 
 ## release notes
 
@@ -58,4 +59,4 @@ for the release process
 - changed map to use only geojson from static files generated from api call. there
 - style updated for new map
 - header of page.html template updated
-- https://github.com/BetaMasaheft/Documentation/issues/621
+- https://github.com/BetaMasaheft/Documentation/issues/621 this means in concrete that the places map is now static. this should have a good impact on the load time of the home page
