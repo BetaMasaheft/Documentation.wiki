@@ -87,6 +87,7 @@ in `relation` allowed values of `@name` are
 
 Please, refer to Institution below for geo location and administrative location. Also place records can be enriched with this information.
 
+### Coordinates
 Coordinates must be provided latitude longitude and separated only by one white space.
 
 ````xml
