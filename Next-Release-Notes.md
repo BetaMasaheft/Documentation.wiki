@@ -58,3 +58,4 @@ for the release process
 - changed map to use only geojson from static files generated from api call. there
 - style updated for new map
 - header of page.html template updated
+- https://github.com/BetaMasaheft/Documentation/issues/621
