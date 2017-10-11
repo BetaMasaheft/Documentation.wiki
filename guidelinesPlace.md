@@ -93,15 +93,32 @@ Coordinates must be provided latitude longitude and separated only by one white 
  <geo>14.308833 39.378683</geo>
 ````
 
-for regions, areas, and all polygons, use geo[@rend='polygon'] using one line for each point. please do not add spaces at the beginning and end of the series
+for regions, areas, and all polygons, use geo[@rend='polygon'] using one line for each point. please do not add spaces at the beginning and end of the series. You can draw your polygon with (this tool)[https://www.keene.edu/campus/maps/tool/] and copy past directly from there. take care, please to remove the commas.
 ````xml
 
-<geo rend="polygon">12.6162171 37.7174377
-                    12.6162066 37.7174377
-                    12.5760099 37.9028320
-                    12.6081761 38.0676270
-                    12.6564179 38.2104492
-                    12.6162171 37.7174377</geo>
+<location>  
+<!--polygon coordinates designed with https://www.keene.edu/campus/maps/tool/ after 
+    suggestions on http://commons.pelagios.org/groups/linked-pasts/forum/topic/historical-region/-->
+                  <geo rend="polygon">38.40271 12.9804713 
+                     38.2626343 13.0580747
+                     38.1170654 13.1463524
+                     37.9138184 13.1543761 
+                     37.7737427 13.0901794 
+                     37.7160645 12.9885004 
+                     37.6858521 12.8707149 
+                     37.5979614 12.7421585 
+                     37.6446533 12.6483782 
+                     37.6693726 12.5438397 
+                     37.7380371 12.3909763 
+                     37.8506470 12.3426849 
+                     37.9934692 12.2460756 
+                     38.1692505 12.2111802 
+                     38.4439087 12.2809664 
+                     38.4521484 12.6162171 
+                     38.4851074 12.7796608
+                     38.4082031 12.9831477 
+                     38.40271 12.9804713</geo>
+                  </location>
 
 ````
 
