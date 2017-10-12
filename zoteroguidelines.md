@@ -78,3 +78,5 @@ b) The abbreviations to be used are EC for Ethiopian Calendar and H for Hegira.
 28. superscripts and subscripts should use `<sup>` and `<sub>`, as described here. https://www.zotero.org/support/kb/rich_text_bibliography these can be used also for cases in which the title contains formatting
 
 29. EACH Encyclopaedia entry must have volume and short title indicated if you want to get the correct citation style for Aethiopica. eg. ‘Mikaʾel Sǝḥul’, EAe, III (2007), 962b–964b (J. Abbink)
+
+30. do not upload PDFs in the group bibliography unless they are necessary to substantiate your bibliographic entry. Then please also add a note to explain why the pdf is important in the record to keep it tidy for the future. For example you can upload a PDF for an article which is not to be found online and that presents issues in terms both of the journal title and the article title. This will provide future evidence for the decisions taken in entering the data in the record.
