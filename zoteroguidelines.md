@@ -79,4 +79,4 @@ b) The abbreviations to be used are EC for Ethiopian Calendar and H for Hegira.
 
 29. EACH Encyclopaedia entry must have volume and short title indicated if you want to get the correct citation style for Aethiopica. eg. ‘Mikaʾel Sǝḥul’, EAe, III (2007), 962b–964b (J. Abbink)
 
-30. do not upload PDFs in the group bibliography. If they are necessary to substantiate your bibliographic entry, then please add a note to explain what is in the pdf which that provides evidence for the decisions taken in entering the data in the record and perhaps inform on the PDF availability.
+30. do not upload PDFs in the group bibliography. If they are necessary to substantiate your bibliographic entry, then please add a note to explain what is in the pdf which provides evidence for the decisions taken in entering the data in the record and perhaps inform on the PDF availability.
