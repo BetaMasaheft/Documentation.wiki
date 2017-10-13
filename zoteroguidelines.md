@@ -67,7 +67,7 @@ Vercelli, Biblioteca Capitolare, MS 117
 a) Please note that Zotero extraction of this type of records is not perfect, but the bibliography tool will fix this for you.
 b) The abbreviations to be used are EC for Ethiopian Calendar and H for Hegira.
 
-24. For bibliographic records in which the editorial and publishing years are different, the editorial year is used as the point of reference, as easier to define. E.g. Chojnacki, S. 1976–1978. ‘The Four Living Creatures of the Apocalypse and the Imagery of the Ascension in Ethiopia’, Bulletin de la Société d’archéologie Copte, 23 (1976–1978, pub. 1981), 159–181. Both sets of information need to be input in Zotero, with the editorial year (1976-1978) given under 'Date' and the publishing year given under 'Extra' as 'pub. 1981'.
+24. For bibliographic records in which the editorial and publishing years are different, the editorial year is used as the point of reference, as easier to define. E.g. Löfgren, O. 1962. ‘Äthiopische Wandamulette’, Orientalia Suecana, 11 (1962, pub. 1963), 95–120. Both sets of information need to be input in Zotero, with the editorial year (1962) given under 'Date' and the publishing year given under 'Extra' as 'pub. 1963'.
 
 25. If you have a date across two years like 2011-2012, please enter it both in the date filed as is and in extra with the following syntax: "issued: 2011/2012" This will ensure that both results printed with the HLZ styles from standalone and API will be correct. 
 
