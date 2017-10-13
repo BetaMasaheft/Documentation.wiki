@@ -18,7 +18,7 @@ The apps can be packaged in two ways
 
 2. If the release includes an upgrade of exist-db to a new stable version, this will require probably one extra day and will begin on Thursday at noon, rather than Friday.
 
-1. Thoroughly test the new app with the latest data, download it, remove it and reload it in the local version before closing the new candidate release
+1. Thoroughly test the new app with the latest data, download it, remove it and reload it in the local version before closing the new candidate release. on release of 2.3. this encountered a problem with the creation of the .xar package which cannot actually be added or removed. 
 
 2. This version is then uploaded in place of the previous version of the app on the server
     1. save the current online version in the app backups
@@ -28,6 +28,8 @@ The apps can be packaged in two ways
     5. check that the system/repo contains the xar files. this is needed by xsl-fo transforms to retrive fonts
     5. copy the collection.conf into db/system/config/BetMas and index
     6. run registerRESTXQ.xql to register all the RESTXQ modules to the restxq.registry
+
+2. alternatively, if the packaging does not work, the files can be updated one by one, importing them in the app already running online. this will create problems with the fonts which are called from the repo collection and will have to be done for all the files.
 
 3. The update happens **on Monday morning**, but not every monday, only when significant change justifies a new release
 4. The newly installed app is then uncompressed, modules, xslts, templates are copied to the app repository and the commit will contain a release note detailing all changes.
