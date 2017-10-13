@@ -61,3 +61,5 @@ for the release process
 - header of page.html template updated
 - https://github.com/BetaMasaheft/Documentation/issues/621 this means in concrete that the places map is now static. this should have a good impact on the load time of the home page
 - fixed http:request call like suggested here http://markmail.org/message/opgeimypgcauyckg
+- during the release process I had to move the fonts to a separate library. This is now a app called 'fonts' and both config.xqm of BetMas and gez-en call the actual fonts from there.
+- viewer.xql was modified to replace remaining http:// for digi.vatlib, so that now the manuscript images are all displayed
