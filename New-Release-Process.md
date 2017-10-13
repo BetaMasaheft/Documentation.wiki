@@ -4,7 +4,7 @@ A notification email will be sent to known users on the Monday before the releas
 
 The apps can be packaged in two ways
 - in exide with application/download
-- in exide with application/syncronize and then ant on the destination directory in the server [TEI Publisher has a page about it](http://teipublisher.com/exist/apps/tei-publisher/doc/documentation.xml?root=2.4.2.2.14.15&odd=documentation.odd&view=div)
+- MUCH MORE RELIABLE, but [still problematic](https://github.com/eXist-db/exist/issues/1587) in exide with application/syncronize and then ant on the destination directory in the server [TEI Publisher has a page about it](http://teipublisher.com/exist/apps/tei-publisher/doc/documentation.xml?root=2.4.2.2.14.15&odd=documentation.odd&view=div)
 
 1. Issues which are resolved in the candidate release are added to a milestone with a release number. [To set up the local copy of the app read here](localhost-set-up)
 1. a new release is announced with a week advance and planned in the common calendar
