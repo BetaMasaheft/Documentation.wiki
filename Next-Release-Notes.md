@@ -7,7 +7,7 @@ for the release process
 
 ## release notes
 
-- updated gitsyncschema.xql tu use the environment variable
+- updated gitsyncschema.xql tu use the environment variable. This is only possible for a logged user. and since the login variable are also stored in config and called by environment-variable() which requires high privileges, the code as it is in this backup does not work. the actual user name and password need to be entered instead of the config variables. so it is now in the live app.
 - updated all functions needing admin login to use environment variables.
 - #610 : a module apidocumentation.xql uses rest:resource-function and provides the list of available patterns. without examples. apidoc.html has been updated to include this and call the function apidoc:iiif to show this result. The module has been added to view.xql
 - #609 closed
