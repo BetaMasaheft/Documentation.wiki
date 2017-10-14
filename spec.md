@@ -27,8 +27,7 @@
 | [APP4](APP4)| Lookup ids and Authority files of items in edit mode | Team | 3||
 | [APP5](APP5)| Compare draft and published status | Team | 4||
 | [APP6](APP6)| Public API | Team, Extra | 5|PROGRESS|
-| [APP7](APP7)| Print PDF | Generic | 5||
-| [APP8](APP8)| Print EPUB | Generic | 5||
+| [APP7](APP7)| Print PDF | Generic | 5|DONE|
 | [APP9](APP9)| Cite record as publication | Generic | 4|PROGRESS|
 | [APP10](APP10)| Register Account | Generic | 5||
 | [APP11](APP11)| Save results to personal account | Generic | 5||
@@ -37,10 +36,10 @@
 | [APP14](APP14)| Treebanking annotation | Team | 5||
 | [APP15](APP15)| Align Transcription and Translation Text | Team | 5||
 | [APP16](APP16)| Edit Text Critical Edition from Manuscript Transcription | Team | 5||
-| [APP17](APP17)| Annotate images and align portions to text | Team | 5||
-| [APP18](APP18)| Review and vet submitted contents before publication | Team | 3||
+| [APP17](APP17)| Annotate images and align portions to text | Team | 5|progress|
+| [APP18](APP18)| Review and vet submitted contents before publication | Team | 3|done|
 | [APP19](APP19)| Report bugs | Team | 1|Done|
-| [APP20](APP20)| Report uncatalogued data | Generic | 2||
+| [APP20](APP20)| Report uncatalogued data | Generic | 2|done|
 | [APP21](APP21)| Data Languages | Team | 1|Done|
 | [APP22](APP22)| View/Download source file for record | General | 1|Done|
 | [APP23](APP23)| Connection to other catalogues | General | 1|Progress|
@@ -123,19 +122,19 @@
 | ID   | Name | [Users](users) | [Priority](priority) | [Status](status) |
 | ------------- | ------------- |------------- |------------- |------------- |
 | [GUI1](GUI1)| CSS definition | Generic | 1|PROGRESS|
-| [GUI2](GUI2)| Interaction | Generic | 3||
-| [GUI3](GUI3)| Index | Generic | 1||
-| [GUI4](GUI4)| Navigation | Generic | 1||
-| [GUI5](GUI5)| Data Entry | Team | 1||
+| [GUI2](GUI2)| Interaction | Generic | 3|done|
+| [GUI3](GUI3)| Index | Generic | 1|done|
+| [GUI4](GUI4)| Navigation | Generic | 1|progress|
+| [GUI5](GUI5)| Data Entry | Team | 1|done|
 | [GUI6](GUI6)| Project specific Map Layers | Generic | 5|progress|
 | [GUI7](GUI7)| Mouse Over Named Entity popups | Generic | 1|PROGRESS|
-| [GUI8](GUI8)| Visualize parallel versions of complex works | Generic | 1||
+| [GUI8](GUI8)| Visualize parallel versions of complex works | Generic | 1|done|
 | [GUI9](GUI9)| General Timeline | Generic | 1|DONE|
 | [GUI10](GUI10)| Images Viewer | Generic | 1|done|
 | [GUI11](GUI11)| Map Viewer | Generic | 1|DONE|
-| [GUI12](GUI12)| Add Ludulfus and TITUS for use in exist-db css | Team | 3||
+| [GUI12](GUI12)| Add Ludulfus and TITUS for use in exist-db css | Team | 3|done|
 | [GUI13](GUI13)| Use numeric values only for Display of ids and urls | Team | 3|DONE|
-| [GUI14](GUI14)| Manuscript Viewer | Generic | 1|PROGRESS|
+| [GUI14](GUI14)| Manuscript Viewer | Generic | 1|done|
 | [GUI15](GUI15)| Collation Viewer | Generic | 1|DONE|
 
 ## Data Management
@@ -147,8 +146,8 @@
 | [DAT3](DAT3)| Collections Architecture | Team | 2|done|
 | [DAT4](DAT4)| Exports of files in XML, JSON | Team | 3|done|
 | [DAT5](DAT5)| Avoid record duplication with duplicate suggestion tools | Team | 4||
-| [DAT6](DAT6)| Anchor images to parts of transcription | Team | 5||
-| [DAT7](DAT7)| Anchor images to page numbers | Team | 5||
+| [DAT6](DAT6)| Anchor images to parts of transcription | Team | 5|done|
+| [DAT7](DAT7)| Anchor images to page numbers | Team | 5|done|
 | [DAT8](DAT8)| Import data from other catalogues | Team | 5|PROGRESS|
 | [DAT9](DAT9)| Extract data from digitized printed catalogues | Team | 1|done|
 | [DAT11](DAT11)| Expose Pelagios places annotations | Team | 5|done|
