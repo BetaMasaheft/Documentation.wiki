@@ -7,17 +7,7 @@
     * [Schema updates](schema-updates) 
 * [Boilerplate](Ideas)
 * [Bibliography principles](zoteroguidelines)
-
-***
-## [Project requirements and specifications](spec)
-* [Server](spec#server)
-* [Architecture](spec#architecture)
-* [Search](spec#search)
-* [Browse](spec#browse-views)
-* [Design](spec#design-gui)
-* [Data](spec#data-management)
-* [Dictionary](spec#dictionary-and-lemmatization)
-* [Workflow](spec#workflow)
+* [Project requirements and specifications](spec)
 * [easy/repetitive tasks](relatively-easy-or-repetitive-tasks-which-could-be-carried-out)
 
 ***
