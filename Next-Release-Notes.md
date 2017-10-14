@@ -1,3 +1,9 @@
+Freeze starts: **16 November 2017 at 12.00**
+App down: Thursday Afternoon and Friday Morning.
+Official Release date: (after testing complete): **20 November**.
+
+***
+
 ## notes for the process
 **To Do** during release of 2.4
 for the release process
