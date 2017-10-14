@@ -1,4 +1,4 @@
-- Freeze starts: **16 November 2017 at 12.00**
+- Freeze starts: Thursday **16 November 2017 at 12.00**
 - Apps down: Thursday Afternoon and Friday Morning.
 - Official Release date: (after testing complete): **20 November**.
 
