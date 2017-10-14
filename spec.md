@@ -24,8 +24,6 @@
 | [APP1](APP1)| Login | Team | 1|PROGRESS|
 | [APP2](APP2)| Create and save Data | Team | 1|DONE|
 | [APP3](APP3)| Update and save existing Data | Team | 1|DONE|
-| [APP4](APP4)| Lookup ids and Authority files of items in edit mode | Team | 3||
-| [APP5](APP5)| Compare draft and published status | Team | 4||
 | [APP6](APP6)| Public API | Team, Extra | 5|PROGRESS|
 | [APP7](APP7)| Print PDF | Generic | 5|DONE|
 | [APP9](APP9)| Cite record as publication | Generic | 4|PROGRESS|
