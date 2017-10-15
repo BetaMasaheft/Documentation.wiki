@@ -77,7 +77,7 @@ For Saints you might wish to record the commemoration dates. Please follow this 
 
 
 ## Epithet
-Epithet should be recorded as `addName[@type='epithet']` and should have their `@xml:id` with a chosen value. Please, if there is a likelihood that such epithet, e.g. "Saviour of the World" is used as such, do copy the id also in the google spreadsheet for quick reference. The assuming the xml:id is in this case "SaviourOfTheWorld" id to be copied there will be the like PRS5684JesusCh#SaviourOfTheWorld 
+Epithet should be recorded as `addName[@type='epithet']` and should have their `@xml:id` with a chosen value. The assuming the xml:id is in this case "SaviourOfTheWorld" id to be copied there will be the like PRS5684JesusCh#SaviourOfTheWorld 
 
 ````xml
 <persName xml:lang="gez" xml:id="n1">ኢየሱስ፡ ክርስቶስ፡</persName>
