@@ -14,4 +14,4 @@ for the release process
 
 ## release notes 
 [release 2.4 milestone](https://github.com/BetaMasaheft/Documentation/milestone/11)
-
+- new module added with the three commands used to create an account
