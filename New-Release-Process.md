@@ -38,3 +38,4 @@ The apps can be packaged in two ways
 6. if they are not happy with the result they should reopen the issue and assign it to the next release milestone
 **Changes will not be seen in the live app until the new release happens.**
 **Your data uploads instead will be immediately visible, if the syncing goes well**
+7. run documentation app to produce documentation of all the available functions and modules
