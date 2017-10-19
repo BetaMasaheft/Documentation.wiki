@@ -19,3 +19,13 @@ for the release process
 - the keyword index in the as.html page using the template search.html was still pointing to keywords, now it goes to the authority list. hot fixed on live app
 - removed index.xql rest module, unused.
 - removed map.xql module, now unused.
+- the new module log.xqm contains at the moment two functions which add log entries in the collection log file bm-log.xml. Each of these log records registers the users, the type of the log and the url or relevant path.
+    - users are always obtained with xmldb:get-current-user()
+    - types are: 
+         - **page** for all pages using templates.xql, and actually use the function stored in app.xqm app:logging() 
+         - **error** for requests landing on the error.xqm module
+         - **query** for queries regardless if they come from simple or advanced search
+         - **Xpath** for the xpath function built by the app:query() function
+         - **Xpath query** for the xpath function built by the app:xquerypath() function
+         - the restxq module name (REST, iiif, item, list, viewer, dts)
+    - no error logging as yet been added.
