@@ -16,4 +16,4 @@ for the release process
 [release 2.4 milestone](https://github.com/BetaMasaheft/Documentation/milestone/11)
 - new module added with the three commands used to create an account
 - gitsync*.xql had a bug in the email selector. it should be now fixed, by changing `let $committerEmail := $commits/descendant::*/*:pair[@name = "committer"]/*:pair[@name = "email"]/text()` to `let $committerEmail := $commits/descendant::*/*:pair[@name = "committer"]/*:pair[@name = "email"][1]/text()` in all occurrences. This was hot fixed already in the live app.
-- the keyword index in the as.html page using the template search.html was still pointing to keywords, now it goes to the authority list
+- the keyword index in the as.html page using the template search.html was still pointing to keywords, now it goes to the authority list. hot fixed on authority file
