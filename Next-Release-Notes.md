@@ -19,4 +19,4 @@ for the release process
 - the keyword index in the as.html page using the template search.html was still pointing to keywords, now it goes to the authority list. hot fixed on live app
 - removed index.xql rest module, unused.
 - removed map.xql module, now unused.
-- 
+- while working on #622 Sybilla has found a bug in the git-sync institution xql, which caused the files to be added by the script into the main folder ignoring the new collection. this has been hot fixed and copied to the dev app.
