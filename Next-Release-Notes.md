@@ -20,3 +20,5 @@ for the release process
 - removed index.xql rest module, unused.
 - removed map.xql module, now unused.
 - while working on #622 Sybilla has found a bug in the git-sync institution xql, which caused the files to be added by the script into the main folder ignoring the new collection. this has been hot fixed and copied to the dev app.
+- added style for .userpanel
+- new restxq view user.xql displays data from change element and logentrys in bm-log.xml
