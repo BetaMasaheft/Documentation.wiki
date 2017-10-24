@@ -37,6 +37,42 @@ Then to mount one of the disks (only those with *-user) I used the following com
 ````
 sudo mount -t cifs //VSHLZ3.nds.uni-hamburg.de/HLZ3 /media/HLZ3 -o username=fonv565,uid=1000,gid=1000,file_mode=0600,dir_mode=0700,noperm,vers=2.0,sec=ntlmv2i
 ````
+
+to prepare images on UHH Disk
+
+move the files from the "* User Resized"folder to /media/HLZ3/Ethio-Spare3/TIFF/REPOID/MSID
+````
+mkdir REPOID/MSID
+````
+or only MSID
+
+example on MR001
+copy the JPG to the TIFF/REPO/MS directory
+`````
+sudo cp /media/HLZ3/Ethio-Spare3/"MR-Medre Ruba Qeddest Sellase - User"/"MR-001 User"/"MR-001 User Resized"/*.JPG /media/HLZ3/Ethio-Spare3/TIFF/MR/001
+`````
+
+run the following script for each directory to produce the tiled tif files
+`````
+sudo /media/add/images/jpg2tif.sh /media/HLZ3/Ethio-Spare3/TIFF/MR/001
+`````
+
+this will produce the tiffs in that folder
+`````
+cd /media/HLZ3/Ethio-Spare3/TIFF/MR/001
+`````
+
+delete the copied JPG
+`````
+/media/HLZ3/Ethio-Spare3/TIFF/MR/001
+`````
+
+add in the TEI record eg
+
+````xml
+<idno facs="HLZ3/Ethio-Spare3/TIFF/MR/001/MR-001" n="106">MR-001</idno>
+``````
+
 ## progress
 
 one test manuscript is now in the new 100 GB hard disk.
