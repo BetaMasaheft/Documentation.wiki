@@ -310,7 +310,7 @@ date expressing a duration rather than a point in time, might use the `@dur` [fo
 
 All information related to places or people should be stored in the respective place or person record. If a long description needs to be provided, then the name of the place might not be omitted.
 
-   > The manuscript was perhaps found in `<placeName ref="LOC2969Ensala"> Ǝnsälale </placeName>` but there is no agreement about this.
+   > The manuscript was perhaps found in `<placeName ref="LOC2969Ensala">ʾƎnsalāle</placeName>` but there is no agreement about this.
 
 
 There are some standard [typologies of persons](guidelines#people) identified in the record description which can be used.
@@ -331,6 +331,11 @@ If possible, persNames should take a `@role` where relevant in the description, 
 If there is no sensible place within the description, then the information on the role can also be encoded in `<listPers>` in `particDesc`.
 
    > IF YOU CHANGE AN ID, YOU SHOULD ALSO MAKE SURE TO UPDATE ANY REFERENCE IN ANY FILE WHICH ALREADY CONTAINS IT    
+
+The title of a person, such as ʾabbā, wayzaro, makʷannǝn etc., should be encoded separately from the `<persName>` with `<roleName>`:
+```xml
+It lists the books belonging to <roleName>ʾabbā</roleName> <persName ref="PRS10796Tasfo"/>
+```
 
 ***
 Filenames and IDs should correspond EXACTLY and as always they are case sensitive. The main xml:id of a record is directly into the `TEI` root element.
