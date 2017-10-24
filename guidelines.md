@@ -286,6 +286,9 @@ Dates anywhere in the text quoted can be tagged with precision
 
 `@when` always carries the standard ISO date in the gregorian calendar, while the `@when-custom` (or notBefore-custom, notAfter-custom) can hold the value in the calendar specified by `@calendar`.
 
+BCE dates are therefore expressed with -:
+`<death when="-0931"/>`
+
 date expressing a duration rather than a point in time, might use the `@dur` [following w3c recommendations ](https://www.w3.org/TR/xmlschema-2/#duration). A period of 10 years and 5 months would be encoded as 
 
 ````xml
