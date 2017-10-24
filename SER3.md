@@ -30,7 +30,9 @@ https://www.rrz.uni-hamburg.de/services/datenhaltung/uhhdisk/cifs.html
 
 I installed cifs-utils and samba
 
-then to mount one of the disks (only those with *-user) I used the following command as per instructions
+I created a directory HLZ3 in /media
+
+Then to mount one of the disks (only those with *-user) I used the following command as per instructions
 
 ````
 sudo mount -t cifs //VSHLZ3.nds.uni-hamburg.de/HLZ3 /media/HLZ3 -o username=fonv565,uid=1000,gid=1000,file_mode=0600,dir_mode=0700,noperm,vers=2.0,sec=ntlmv2i
