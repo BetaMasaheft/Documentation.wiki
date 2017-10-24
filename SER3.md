@@ -25,7 +25,16 @@ Initial downloads of dependencies started
 ## Prerequisites
 image server, image metadata serialization for presentation api 2.1
 
+### mounting the UHH disks to the server
+https://www.rrz.uni-hamburg.de/services/datenhaltung/uhhdisk/cifs.html
 
+I installed cifs-utils and samba
+
+then to mount one of the disks (only those with *-user) I used the following command as per instructions
+
+````
+sudo mount -t cifs //VSHLZ3.nds.uni-hamburg.de/HLZ3 /media/HLZ3 -o username=fonv565,uid=1000,gid=1000,file_mode=0600,dir_mode=0700,noperm,vers=2.0,sec=ntlmv2i
+````
 ## progress
 
 one test manuscript is now in the new 100 GB hard disk.
