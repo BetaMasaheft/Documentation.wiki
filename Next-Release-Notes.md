@@ -25,3 +25,4 @@ for the release process
 - iiif.xql and viewer.xql updated to include hotfix on live app for collection manifest and digivat lib manuscript viewer
 - nginx.conf updated for mapping iipsrv/iipsrv.fcgi?IIIF=/media/ ONLY to iiif not /media/add/images as previously.]
 - images moved from media/add/images to the /media/HLZ3/TIFF folder
+- hot fixed  #646
