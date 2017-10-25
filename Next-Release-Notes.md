@@ -27,4 +27,4 @@ for the release process
 - images moved from media/add/images to the /media/HLZ3/TIFF folder
 - see https://github.com/BetaMasaheft/Documentation/wiki/SER3
 - hot fixed  #646
-- right click on images in the mirador viewer has been prevented entirely by disallawing the event in the mirador.js script. 
+- right click on images in the mirador viewer has been prevented entirely by disallawing the event in the mirador.js script. This is already live
