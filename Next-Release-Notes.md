@@ -28,3 +28,4 @@ for the release process
 - see https://github.com/BetaMasaheft/Documentation/wiki/SER3
 - hot fixed  #646
 - right click on images in the mirador viewer has been prevented entirely by disallawing the event in the mirador.js script. This is already live
+- as noted by Andreas for the Lexicon app, the homophone substitutions were performed once for all. a new functions performs the substitutions one by one, returning a huge list of all possible combinations. all:repl()
