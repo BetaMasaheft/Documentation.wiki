@@ -11,6 +11,7 @@ for the release process
 - on reboot, before spawn fcgi for IIPI server: 
 > You can set the server parameters by setting them as environment variables before starting the above command. For example:
 > export WATERMARK=/media/add/images/watermark.tif
+> export WATERMARK_PROBABILITY=1
 > export WATERMARK_OPACITY=0.5
 ## previous releases
 - [notes for 2.2](https://github.com/BetaMasaheft/BetMas/commit/55eb31f56acebc25cecad6e7e99bf59d783ccc5b)
