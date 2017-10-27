@@ -10,8 +10,8 @@ for the release process
 - [update to exist db 3.5.0.](https://github.com/BetaMasaheft/Documentation/wiki/exist-upgrade-process)
 - on reboot, before spawn fcgi for IIPI server: 
 > You can set the server parameters by setting them as environment variables before starting the above command. For example:
-> export LOGFILE=/tmp/iipsrv.log
-> export VERBOSITY=5
+> export WATERMARK=/media/add/images/watermark.tif
+> export WATERMARK_OPACITY=0.5
 ## previous releases
 - [notes for 2.2](https://github.com/BetaMasaheft/BetMas/commit/55eb31f56acebc25cecad6e7e99bf59d783ccc5b)
 - [notes for 2.3](https://github.com/BetaMasaheft/BetMas/commit/a8df70ed2ddb9a60deb2c209123485ddc4abab0f) |  [release 2.3 milestone](https://github.com/BetaMasaheft/Documentation/milestone/10)
