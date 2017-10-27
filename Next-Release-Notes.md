@@ -26,6 +26,8 @@ for the release process
 - nginx.conf updated for mapping iipsrv/iipsrv.fcgi?IIIF=/media/ ONLY to iiif not /media/add/images as previously.]
 - images moved from media/add/images to the /media/HLZ3/TIFF folder
 - see https://github.com/BetaMasaheft/Documentation/wiki/SER3
+- all files mentioned in #600 have been copied to TIFF folder
 - hot fixed  #646
 - right click on images in the mirador viewer has been prevented entirely by disallawing the event in the mirador.js script. This is already live
 - as noted by Andreas for the Lexicon app, the homophone substitutions were performed once for all. a new functions performs the substitutions one by one, returning a huge list of all possible combinations. [all:repl()]( https://github.com/BetaMasaheft/Dillmann/issues/171)
+- fixed tei2fo.xql not getting to TEI/@type for the collection url in the citation on title page
