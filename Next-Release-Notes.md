@@ -8,11 +8,7 @@
 **To Do** during release of 2.4
 for the release process
 - [update to exist db 3.5.0.](https://github.com/BetaMasaheft/Documentation/wiki/exist-upgrade-process)
-- on reboot, before spawn fcgi for IIPI server: 
-> You can set the server parameters by setting them as environment variables before starting the above command. For example:
-> export WATERMARK=/media/add/images/watermark.tif
-> export WATERMARK_PROBABILITY=1
-> export WATERMARK_OPACITY=0.5
+
 ## previous releases
 - [notes for 2.2](https://github.com/BetaMasaheft/BetMas/commit/55eb31f56acebc25cecad6e7e99bf59d783ccc5b)
 - [notes for 2.3](https://github.com/BetaMasaheft/BetMas/commit/a8df70ed2ddb9a60deb2c209123485ddc4abab0f) |  [release 2.3 milestone](https://github.com/BetaMasaheft/Documentation/milestone/10)
@@ -36,3 +32,5 @@ for the release process
 - right click on images in the mirador viewer has been prevented entirely by disallawing the event in the mirador.js script. This is already live
 - as noted by Andreas for the Lexicon app, the homophone substitutions were performed once for all. a new functions performs the substitutions one by one, returning a huge list of all possible combinations. [all:repl()]( https://github.com/BetaMasaheft/Dillmann/issues/171)
 - fixed tei2fo.xql not getting to TEI/@type for the collection url in the citation on title page
+- nginx.conf has been modified has documented [here](http://iipimage.sourceforge.net/documentation/images/#watermarking) with the following variables for watermarking of images
+ WATERMARKTIFF '/media/add/images/watermark.tif' where this file is the BM logo reduced to 256 px length, WATERMARK_PROBABILITY 0.5 and WATERMARK_OPACITY 0.5
