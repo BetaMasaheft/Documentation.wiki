@@ -34,3 +34,6 @@ for the release process
 - fixed tei2fo.xql not getting to TEI/@type for the collection url in the citation on title page
 - nginx.conf has been modified has documented [here](http://iipimage.sourceforge.net/documentation/images/#watermarking) with the following variables for watermarking of images
  WATERMARKTIFF '/media/add/images/watermark.tif' where this file is the BM logo reduced to 256 px length, WATERMARK_PROBABILITY 0.5 and WATERMARK_OPACITY 0.5
+- while adding test to xql and adding more documentation for functions, two functions have been moved to the dts module which still await implementation.
+- save-new-entry now also changes mode and group attribution to the newly created file
+- schema, app.xqm, editorKeys.xsl, save-new-entry.xql updated to 
