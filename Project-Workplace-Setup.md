@@ -7,54 +7,55 @@ You will need:
 
 # GITHUB
 Git is a shared repo, public on the web, where we keep our project files and code.
-It contains several repositorires, which are just like folders. Here are the files we work on and the documentation, such as guidelines and issue tracking. You will use this to
+It contains several repositorires, which are just like folders. Here are the files we work on and the documentation, such as guidelines and issue tracking. You will use this to:
 
  1. Keep your files in sync with others
  2. Read the guidelines 
- 3. point out issues, problems requests
+ 3. Point out issues, problems requests
 
 
-You will thus want to be always up to date. Here is how to:
+You will thus want to be always up to date. Here is what to do:
 
-* After you created and verified your account, you will need to be added to the group. email Pietro to get this done. 
-* Install [Github desktop](https://desktop.github.com/). 
-* prepare in your computer in a location of your choice a folder called `BetMas`
-* open Gihub desktop 
-* login 
-* click the plus on the top left corner.
-* select the group SchAth
-* select the schema repository
-* click CLONE below
-* select the folder BetMas and say ok.
-* this will create a folder called schema into your BetMas folder which is identical to that in Git and can be synced with it if you are online.
-* repeat the same operation for the repositories Manuscript, Persons, Places, Institutions and Works.
+* After you created and verified your account, you will need to be added to the group; email Pietro to get this done. 
+* Install [Github desktop](https://desktop.github.com/)
+* Prepare in your computer, in a location of your choice, a folder called `BetMas`
+* Open Gihub desktop 
+* Login 
+* Click the plus on the top left corner
+* Select the group SchAth
+* Select the schema repository
+* Click CLONE below
+* Select the folder BetMas and say ok
+* This will create a folder called schema into your BetMas folder which is identical to that in Git and can be synced    with it if you are online
+* Repeat the same operation for the repositories called Manuscript, Persons, Places, Institutions and Works
 
 If you use the new version GitHub beta:
 
 * After you created and verified your account, you will need to be added to the group. email Pietro to get this done.
-* Install Github desktop.
-* prepare in your computer in a location of your choice a folder called BetMas
-* open Gihub desktop
-* login if you aren't automatically logged in
-* click "file" on the top left corner.
-* select "clone repository"
-* in your browser, go to https://github.com/BetaMasaheft
-* click on "Manuscripts"
-* add the URL (https://github.com/BetaMasaheft/Manuscripts) to Github Desktop
-* in "Local path", select the folder BetMas 
-* click CLONE below
-* this will create a folder called schema into your BetMas folder which is identical to that in Git and can be synced with * it if you are online.
-* repeat the same operation for all other BetaMasaheft repositories you might need.
+* Install Github desktop
+* Prepare in your computer in a location of your choice a folder called BetMas
+* Ppen Gihub desktop
+* Login if you aren't automatically logged in
+* Click "file" on the top left corner
+* Select "clone repository"
+* In your browser, go to https://github.com/BetaMasaheft
+* Click on "Manuscripts"
+* Add the URL (https://github.com/BetaMasaheft/Manuscripts) to Github Desktop
+* In "Local path", select the folder BetMas 
+* Click CLONE below
+* This will create a folder called schema into your BetMas folder which is identical to that in Git and can be synced with it if you are online.
+* repeat the same operation for all other BetaMasaheft repositories you might need
 
 The Schema repository contains model files, templates and most importantly the schema. These templates will be for you to use daily. You will only need to copy the file to your system from the folder. Please, leave those files there.
 
-Let's say you have a new manuscript file to add to the Manuscript folder, where these are kept. 
+Let's say you have a new manuscript file to add to the Manuscript folder, where these are kept:
+
 * Simply put it in the manuscript folder which you have in BetMas.
-* open Gihub Desktop and select Manuscript
-* click the CHANGE tab and you will see that it has recorded the fact that you have added such file to the folder (or modified it)
-* below the list of changes there is a Commit field enter a name such as "new manuscript ready for review" and a description about what you have done e.g. "entered catalogue entry 1234 from Catalogue X" 
-* click commit
-* once it has committed the changes on the top right corner click SYNC. This will look for anything that has changed online and update your files locally, then will upload your file or update the online version from yours.
+* Open Gihub Desktop and select Manuscript
+* Click the CHANGE tab and you will see that it has recorded the fact that you have added such file to the folder (or modified it)
+* Below the list of changes there is a Commit field enter a name such as "new manuscript ready for review" and a description about what you have done e.g. "entered catalogue entry 1234 from Catalogue X" 
+* Click commit
+* Once it has committed the changes on the top right corner click SYNC. This will look for anything that has changed online and update your files locally, then will upload your file or update the online version from yours.
 * N.B. THERE IS NO RISK of data to be overwritten or lost.
 
 If you have not updated in the last two or three days, it is advisable to Sync all your repo before you begin a work session.
