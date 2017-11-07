@@ -36,4 +36,5 @@ for the release process
  WATERMARKTIFF '/media/add/images/watermark.tif' where this file is the BM logo reduced to 256 px length, WATERMARK_PROBABILITY 0.5 and WATERMARK_OPACITY 0.5
 - while adding test to xql and adding more documentation for functions, two functions have been moved to the dts module which still await implementation.
 - save-new-entry now also changes mode and group attribution to the newly created file
-- schema, app.xqm, editorKeys.xsl, save-new-entry.xql updated to 
+- schema, app.xqm, editorKeys.xsl, save-new-entry.xql updated to include Jacopo and Sibylla
+- authority file auth.xsl and list.xql option for authority-files have also both been updated following discussion with Jacopo
