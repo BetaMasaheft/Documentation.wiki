@@ -136,7 +136,14 @@ Use @sameAs inside person to declare the authority file. prefer Wikidata if an i
 ````
 
 ## Dates
-If you want to give extremes of the date also in `@when` `@notBefore` `@notAfter` please follow [TEI guidelines for date](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/CO.html#CONADA). It is not necessary to give the dating in the content of the element. 
+If you want to give extremes of the date also in `@when` `@notBefore` `@notAfter` please follow [TEI guidelines for date](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/CO.html#CONADA). When the date is given as a value and no further information is provided, it is not necessary to repeat the dating in the content of the element:
+ `<death when="1636" evidence="internal"/> ` is sufficient.
+However, if the element contains text, the value will not be visualized. The date should therefore be included explicitly in the content:
+`<floruit when="1605" evidence="internal">He  refused to side with his brother <roleName type="title">ʾaṣe</roleName> `
+                  `<persName ref="PRS9038Susenyos">Susǝnyos</persName>`
+                  `in a struggle against the young <roleName type="title">ʾaṣe</roleName> `
+                  `<persName ref="PRS10198Yaeqob">Yāʿǝqob</persName> in <date>1605</date>.  `
+               `</floruit>`
 
 ## Relationships
 Each relationship should be listed separately in a `relation`. 
