@@ -39,3 +39,4 @@ for the release process
 - schema, app.xqm, editorKeys.xsl, save-new-entry.xql updated to include Jacopo and Sibylla
 - authority file auth.xsl and list.xql option for authority-files have also both been updated following discussion with Jacopo
 - titles.js and titles.xsl have been changed to use the clavis API call in the rest module and print beside the title also the clavis id of each text.
+- resources.xql and decoration.html have been radically modified to support the specification requested by @gnisci . There is now a filter by type and one can select persons, titles, keywords occuring within the decoNote element
