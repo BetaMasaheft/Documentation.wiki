@@ -1047,6 +1047,7 @@ Legends of decorations should be copied in `<desc>` inside the corresponding `<d
                        </decoNote>
 ```
 
+Manuscripts that contain exclusively miniatures and no text receive the keyword miniatureCollection. Any other keywords relevant to these miniatures, such as for example Hagiography, can be assigned freely.
 
 ##### Additions
 Always in physDesc, you can add a `additions` element, which will contain a `list` of additions. Each `item` will have a structure as follows. 
