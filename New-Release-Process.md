@@ -1,5 +1,7 @@
 The release is planned in advance and noted in the project calendar. 
 
+Warning are added to the homepages of affected apps.
+
 A notification email will be sent to known users on the Monday before the release or at least a week before.
 
 The apps can be packaged in two ways
