@@ -32,7 +32,7 @@ The apps can be packaged in two ways
     6. run registerRESTXQ.xql to register all the RESTXQ modules to the restxq.registry
 
 2. alternatively, if the packaging does not work, the files can be updated one by one, importing them in the app already running online. this will create problems with the fonts which are called from the repo collection and will have to be done for all the files.
-
+2. the warning are removed from the homepages of the apps
 3. The update happens **on Monday morning**, but not every monday, only when significant change justifies a new release
 4. The newly installed app is then uncompressed, modules, xslts, templates are copied to the app repository and the commit will contain a release note detailing all changes.
 4. An email is sent to known users notifying the release, with a link to the release notes and a link to the tagged issues to trigger the following and last testing phase) 
