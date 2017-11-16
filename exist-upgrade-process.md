@@ -28,7 +28,7 @@ sudo ./client.sh -i -c /db -u AdminUN -P AdminPassword
 
 ## upgrading, long story made short, more details below
 - make sure you have a recent backup
-- removed the old install
+- remove the old install
 - reinstal from the .jar exist 
 - instal the daemon and start it
 - use the package manager to install apps
