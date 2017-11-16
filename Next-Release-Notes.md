@@ -7,10 +7,13 @@
 
 ## notes for the process
 
-## previous releases
+## previous BM releases
 - [notes for 2.2](https://github.com/BetaMasaheft/BetMas/commit/55eb31f56acebc25cecad6e7e99bf59d783ccc5b)
 - [notes for 2.3](https://github.com/BetaMasaheft/BetMas/commit/a8df70ed2ddb9a60deb2c209123485ddc4abab0f) |  [release 2.3 milestone](https://github.com/BetaMasaheft/Documentation/milestone/10)
 - [notes for 2.4](https://github.com/BetaMasaheft/BetMas/commit/ad55a6303e5c907a897d911fa23b39f531b5ef0e) | [release 2.4 milestone](https://github.com/BetaMasaheft/Documentation/milestone/11)
 
-## release notes 
+## release notes Dillmann
+[release 2.6 milestone](https://github.com/BetaMasaheft/Dillmann/milestone/1)
+
+## release notes BM
 [release 2.5 milestone](https://github.com/BetaMasaheft/Documentation/milestone/12)
