@@ -40,3 +40,6 @@ for the release process
 - authority file auth.xsl and list.xql option for authority-files have also both been updated following discussion with Jacopo
 - titles.js and titles.xsl have been changed to use the clavis API call in the rest module and print beside the title also the clavis id of each text.
 - resources.xql and decoration.html have been radically modified to support the specification requested by @gnisci . There is now a filter by type and one can select persons, titles, keywords occuring within the decoNote element
+- app:keywords has been changed to print the list as in the taxonomy with optgroups
+- the direct filter in as.html for specific manuscripts has been removed. selecting an institutions will produce the manuscripts selector for those manuscripts only. more than one institution can be called. 
+- a rest function for a simplified list based on collection has been made which returns only id and titles.
