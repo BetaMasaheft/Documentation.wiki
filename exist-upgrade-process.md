@@ -11,6 +11,12 @@ you need at the moment also to restart the iipi image server
 spawn-fcgi -f /usr/lib/iipimage-server/iipsrv.fcgi -a 127.0.0.1 -p 9000
 ````
 
+Then to mount the disk where the images actually are
+
+````
+sudo mount -t cifs //VSHLZ3.nds.uni-hamburg.de/HLZ3 /media/HLZ3 -o username=fonv565,uid=1000,gid=1000,file_mode=0600,dir_mode=0700,noperm,vers=2.0,sec=ntlmv2i
+````
+
 to restart exist it might be simply a metter of rebooting the server, because the deamon is used as far as I understand.
 
 Sometimes it breaks and complains it cannot find anymore the template module. This has been fixed in the past by  reindexing all the db as follows.
