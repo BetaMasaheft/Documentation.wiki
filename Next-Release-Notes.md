@@ -22,5 +22,5 @@
 
 - added back the tick as option for aleph and ayn
 - fixed some missing http version specifications
-- updated place.xql and app.xqm moving all places functions to places.xql and changing the response content type to text/turtle
-- updated geJson
+- updated place.xql and app.xqm moving all places functions to places.xql and changing the response content type to text/turtle validated with http://peripleo.no5.at/validator
+- updated geoJson for places and institutions. not to impact on the live app I have done this on the local version but with the latest data. the places had to be done in eXide because the proxy did not allow for that much data probably. 
