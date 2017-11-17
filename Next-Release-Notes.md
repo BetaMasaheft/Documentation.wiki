@@ -23,3 +23,4 @@
 - added back the tick as option for aleph and ayn
 - fixed some missing http version specifications
 - updated place.xql and app.xqm moving all places functions to places.xql and changing the response content type to text/turtle
+- updated geJson
