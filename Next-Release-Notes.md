@@ -15,6 +15,8 @@
 ## release notes Dillmann
 [release 2.6 milestone](https://github.com/BetaMasaheft/Dillmann/milestone/1)
 
+-fixed config.xql with missing http version specification
+
 ## release notes BM
 [release 2.5 milestone](https://github.com/BetaMasaheft/Documentation/milestone/12)
 
