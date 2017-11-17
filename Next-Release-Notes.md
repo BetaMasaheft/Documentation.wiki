@@ -1,7 +1,7 @@
 - next release: 2.5
 - Freeze starts: Thursday **15 December 2017 at 12.00**
 - Apps down: Thursday Afternoon and Friday Morning.
-- Official Release date: (after testing complete): **18 December**.
+- Official Release date: (after testing complete): **18 December 2017**.
 
 ***
 
