@@ -24,4 +24,6 @@
 - fixed some missing http version specifications
 - updated place.xql and app.xqm moving all places functions to places.xql and changing the response content type to text/turtle validated with http://peripleo.no5.at/validator
 - updated geoJson for places and institutions. not to impact on the live app I have done this on the local version but with the latest data. the places had to be done in eXide because the proxy did not allow for that much data probably. 
-- all.xql has been hotfixed for #678. a function has been added that limits the number of options passed to the lucene query to the maximum fitting the total string length of 4000 charachter
+- all.xql has been hotfixed for #678. a function has been added that limits the number of options passed to the lucene query to the maximum fitting the total string length of 4000 
+- indexes have been added to collection.xconf for decoNote and for the main TEI record to speed up list views
+- a function has been added to show the terms inside a specific decoNote[@type='miniature'] which is also an Art Theme (AT)
