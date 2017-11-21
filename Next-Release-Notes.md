@@ -15,7 +15,11 @@
 ## release notes Dillmann
 [release 2.6 milestone](https://github.com/BetaMasaheft/Dillmann/milestone/1)
 
--fixed config.xql with missing http version specification
+- fixed config.xql with missing http version specification
+- updated tutorial
+- updated guidelines with list of pos values and templates for new
+- fixed susanne name where it was sususanne
+- fixed highlighing function to replace also " when used for a phrase search
 
 ## release notes BM
 [release 2.5 milestone](https://github.com/BetaMasaheft/Documentation/milestone/12)
