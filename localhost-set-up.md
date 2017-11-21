@@ -28,7 +28,15 @@ in /etc/apache2/extra/httpd-vhosts.conf
 checking with `apachectl -S` will hint at what modules you are missing.
 I had to uncomment in /etc/apache2/httpd.conf 
 - mod_proxy
+- mod_proxy_http
 - mod_rewrite
+- mod_authz_host.so
+- mod_authz_core.so
+- mod_userdir.so
+- mod_vhost_alias.so
+ and below in the same configuration, also uncomment the following lines
+- Include /private/etc/apache2/extra/httpd-userdir.conf
+- Include /private/etc/apache2/extra/httpd-vhosts.conf
 
 one thing which is in the tutorial but not on the exist documentation page is that you need to register also in /etc/hosts your new local domain. I have added there
 
