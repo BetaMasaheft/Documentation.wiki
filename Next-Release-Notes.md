@@ -33,3 +33,5 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - all.xql has been hotfixed for #678. a function has been added that limits the number of options passed to the lucene query to the maximum fitting the total string length of 4000 
 - indexes have been added to collection.xconf for decoNote and for the main TEI record to speed up list views
 - a function has been added to show the terms inside a specific decoNote[@type='miniature'] which is also an Art Theme (AT)
+- added range index index for faith type
+- updated query in authority file list view (list.xql) to use range indexes and search also in ref[@type='authFile']
