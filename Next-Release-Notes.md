@@ -22,6 +22,8 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - updated guidelines with list of pos values and templates for new
 - fixed susanne name where it was sususanne
 - fixed highlighing function to replace also " when used for a phrase search
+- a bug introduces when adding the functions to change permissions to newly created files has been fixed in save-new-entry.xql
+ 
 
 ## release notes BM
 [release 2.5 milestone](https://github.com/BetaMasaheft/Documentation/milestone/12)
