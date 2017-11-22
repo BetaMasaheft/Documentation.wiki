@@ -35,3 +35,4 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - a function has been added to show the terms inside a specific decoNote[@type='miniature'] which is also an Art Theme (AT)
 - added range index index for faith type
 - updated query in authority file list view (list.xql) to use range indexes and search also in ref[@type='authFile']
+- moved miniture keys to side navbar in main rel box
