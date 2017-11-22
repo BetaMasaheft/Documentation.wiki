@@ -26,6 +26,7 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - permissions.xql updated to set correct permissions on next-id.xml. this should be run just after installing the package
 - closed #173 
 - a new function fo:zoteroCit() has been added to tei2fo.xql to call the API and get a json response including the formatted citation according to the HLCES style.
+- added log, logging functions, user view and function to call the logging, the user view and the lists of items 
 
 ## release notes BM
 [release 2.5 milestone](https://github.com/BetaMasaheft/Documentation/milestone/12)
