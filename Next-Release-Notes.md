@@ -25,6 +25,7 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - a bug introduces when adding the functions to change permissions to newly created files has been fixed in save-new-entry.xql
 - permissions.xql updated to set correct permissions on next-id.xml. this should be run just after installing the package
 - closed #173 
+- a new function fo:zoteroCit() has been added to tei2fo.xql to call the API and get a json response including the formatted citation according to the HLCES style.
 
 ## release notes BM
 [release 2.5 milestone](https://github.com/BetaMasaheft/Documentation/milestone/12)
@@ -40,3 +41,5 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - updated query in authority file list view (list.xql) to use range indexes and search also in ref[@type='authFile']
 - moved miniture keys to side navbar in main rel box
 - tei2fo now prints also the main contents of authority files, including art themes
+- tei2fo indents the bibliography
+- a new function fo:zoteroCit() has been added to tei2fo.xql to call the API and get a json response including the formatted citation according to the HLCES style.
