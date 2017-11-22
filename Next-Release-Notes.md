@@ -23,7 +23,8 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - fixed susanne name where it was sususanne
 - fixed highlighing function to replace also " when used for a phrase search
 - a bug introduces when adding the functions to change permissions to newly created files has been fixed in save-new-entry.xql
- 
+- permissions.xql updated to set correct permissions on next-id.xml. this should be run just after installing the package
+- closed #173 
 
 ## release notes BM
 [release 2.5 milestone](https://github.com/BetaMasaheft/Documentation/milestone/12)
