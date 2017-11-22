@@ -7,6 +7,8 @@
 
 ## notes for the process
 
+The release of the new Dillmann app version must recover DATA an new-id.xml FROM the current online version on data freeze. 
+
 ## previous BM releases
 - [notes for 2.2](https://github.com/BetaMasaheft/BetMas/commit/55eb31f56acebc25cecad6e7e99bf59d783ccc5b)
 - [notes for 2.3](https://github.com/BetaMasaheft/BetMas/commit/a8df70ed2ddb9a60deb2c209123485ddc4abab0f) |  [release 2.3 milestone](https://github.com/BetaMasaheft/Documentation/milestone/10)
