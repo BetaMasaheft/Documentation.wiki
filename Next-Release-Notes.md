@@ -36,3 +36,4 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - added range index index for faith type
 - updated query in authority file list view (list.xql) to use range indexes and search also in ref[@type='authFile']
 - moved miniture keys to side navbar in main rel box
+- tei2fo now prints also the main contents of authority files, including art themes
