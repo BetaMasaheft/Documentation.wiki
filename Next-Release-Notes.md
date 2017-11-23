@@ -27,6 +27,7 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - closed #173 
 - a new function fo:zoteroCit() has been added to tei2fo.xql to call the API and get a json response including the formatted citation according to the HLCES style.
 - added log, logging functions, user view and function to call the logging, the user view and the lists of items 
+- new biblio.js now using query to citation on zotero api instead of inner logic
 
 ## release notes BM
 [release 2.5 milestone](https://github.com/BetaMasaheft/Documentation/milestone/12)
@@ -44,3 +45,4 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - tei2fo now prints also the main contents of authority files, including art themes
 - tei2fo indents the bibliography
 - a new function fo:zoteroCit() has been added to tei2fo.xql to call the API and get a json response including the formatted citation according to the HLCES style.
+- new biblio.js now using query to citation on zotero api instead of inner logic
