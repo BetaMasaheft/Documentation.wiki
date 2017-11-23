@@ -46,3 +46,4 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - tei2fo indents the bibliography
 - a new function fo:zoteroCit() has been added to tei2fo.xql to call the API and get a json response including the formatted citation according to the HLCES style.
 - new biblio.js now using query to citation on zotero api instead of inner logic
+- resources.xql updated to offer in the decoration list also a filter for ArtThemes distinct from that of keywords
