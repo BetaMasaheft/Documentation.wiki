@@ -532,7 +532,7 @@ you can use `@type` to give information about the completeness of the text. Allo
 `rubric` contains the text of any rubric (heading or subheading) attached to a particular manuscript item.
 
 ###### Incipit and Explicit
-`incipit` and `explicit` will contain a `locus` and the original text directly within the element. their language will be assumed to be the one given in `textLang` if not otherway specified. Translations of the text will have to be into a `foreign` specifying the language of the translation. More than one translation can be added. 
+`incipit` and `explicit` will contain a `locus` and the original text directly within the element. their language will be assumed to be the one given in `textLang` if not otherwise specified. Translations of the text will have to be into a `foreign` specifying the language of the translation. More than one translation can be added. 
 
 Within the text all TEI markup can be used to indicate mistakes, lacunas, editorial interventions, etc.
 
