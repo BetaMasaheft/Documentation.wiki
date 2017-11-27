@@ -355,6 +355,7 @@ Filenames and IDs should correspond EXACTLY and as always they are case sensitiv
  * Places =  LOC2969Ensala (LOC + incremental number + first word of place name)
  * People =  PRS1001AbbaTam (PRS + incremental number + first word of name) 
  * Institutions =  INS0030Addaqaharsi (INS + 4 digit number + initials) 
+ * Art Themes =  AT1005Crucifixion (AT +  incremental number + title of art theme) 
 
 To create a minimal manuscript record for referencing [follow these simple guidance](minimss). For Places, Institutions, Works and People, look at the dedicated page in the side bar.
 ***
@@ -992,7 +993,25 @@ Inside `handNote` you can also list abbreviations
 ```` 
 
 ##### Decoration Description
-`decoDesc` contains a description of any decorative element. Each is listed in a `decoNote` as follows
+`decoDesc` contains a description of the various decorative elements found in a manuscript. If multiple elements are present you can provide general observation in `summary` using it directly into `decoDesc`. Within this text simply use `ref` to refer to each `decoNote`. If there is a note about all miniatures and a note about all drawings of a certain type, then the sentence in description will point to the decoNotes involved.
+
+```xml
+<decoDesc>
+                        <summary>
+                           The manuscript’s decorative features are typical of the period. 
+                           It includes the Eusebian Apparatus (3+7 arrangement) set under coloured stylized 
+                           arches and followed  by a Tempietto. As the pages before the beginning of 
+                           the Gospel of Mark <ref target="#82v"/>, Luke <ref target="#127v"/>, and
+                           John <ref target="#203v"/> contain inventories and notes it is possible that they 
+                           were originally intended to receive Evangelists Portraits. The miniatures are painted  
+                           in the <term key="FirstSolomonicStyle"/> and recall examples produced  between
+                           <date notBefore="1300" notAfter="1450"/>. The decorations appear to have been painted
+                           by the same artist.
+                        </summary>
+</decoDesc>
+```
+
+Each decorative element in the manuscript is listed in a `decoNote` as follows:
 
 ```xml
   <decoNote type="miniature" xml:id="d1">
@@ -1033,8 +1052,7 @@ Available values of `@types` for decorations are
 
 Include always a `locus[@target]` to identify the position of the drawing.
 
-If you have notes about decorations in general, use a `summary` directly into `decoDesc`.
-Within this text simply use `ref` to refer to each `decoNote`. If there is a note about all miniatures and a note about all drawings of a certain type, then the sentence in description will point to the decoNotes involved.
+
 
 Legends of decorations should be copied in `<desc>` inside the corresponding `<decoNote>` and use `<q>`:
 ```xml
