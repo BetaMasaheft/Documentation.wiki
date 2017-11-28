@@ -1066,7 +1066,7 @@ Miniatures may include: a) legends that illustrate the general subject matter of
    At the sides of the cross are the Two Thieves, identified by captions as 
    <foreign xml:lang="gez">ፈያታይ፡ ዘየማን፡</foreign> and 
    <foreign xml:lang="gez">ፈያታይ፡ ፀጋም፡</foreign>. The legend at the top of the
-   folio reads
+   folio presents the
    <q xml:lang="gez">ነዋ፡ በግዑ፡ ለእግዚአብሔር፡ ዘያአትት፡ ኀጢአተ፡ ዓለም።</q>
   </desc>
 </decoNote>
