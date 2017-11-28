@@ -997,19 +997,18 @@ Inside `handNote` you can also list abbreviations
 
 ```xml
 <decoDesc>
-                        <summary>
-                           The manuscript’s decorative features are typical of the period. 
-                           It includes the Eusebian Apparatus (3+7 arrangement) set under coloured stylized 
-                           arches and followed  by a Tempietto. As the pages before the beginning of 
-                           the Gospel of Mark <ref target="#82v"/>, Luke <ref target="#127v"/>, and
-                           John <ref target="#203v"/> contain inventories and notes it is possible that they 
-                           were originally intended to receive Evangelists Portraits. The miniatures are painted  
-                           in the <term key="FirstSolomonicStyle"/> and recall examples produced  between
-                           <date notBefore="1300" notAfter="1450"/>. The decorations appear to have been painted
-                           by the same artist.
-                        </summary>
+          <summary>
+            The manuscript’s decorative features are typical of the period. It includes the Eusebian Apparatus 
+            (3+7 arrangement) set under colourful stylized arches and followed by a Tempietto. As the pages 
+            before the beginning of the Gospel of Mark <ref target="#82v"/>, Luke <ref target="#127v"/>, 
+            and John <ref target="#203v"/> contain inventories and notes it is possible that they were originally 
+            intended to receive <ref type="authFile" corresp="AT1013EvaPortrait"/>. The miniatures are painted in 
+            the <term key="FirstSolomonicStyle"/> and recall examples produced between  
+            <date notBefore="1300" notAfter="1450"/>. The decorations appear to have been paintedby the same artist.
+           </summary>
 </decoDesc>
 ```
+**N.B.** `summary` _can also be used to provide information about the decorative features of the manuscript that cannot be given elsewhere. In the above example, the editor of the decoDesc believes that the manuscripts offers evidence that is relevant to the Art Theme AT1013EvaPortrait even though the theme is not included in the work in question._
 
 Each decorative element in the manuscript is listed in a `decoNote` as follows:
 
