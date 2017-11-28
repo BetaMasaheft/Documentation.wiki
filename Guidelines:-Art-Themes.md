@@ -4,7 +4,7 @@ if you create the file on the app make sure you: **a)** add the ID to the taxono
 
 The ID Should be concise, and should ideally allow identification of Theme/Object:
 
-       Art Theme ID (ATID) = AT1005Crucifixion (AT + incremental number + first word of Art Theme)
+  Art Theme ID (ATID) = AT1005Crucifixion (AT + incremental number + first word of Art Theme)
 
 ## Title
 For the title of the work, when possible: a) include most common definition in British English; b) include Ge'ez title; c) consider including alternative titles used in principal art projects (e.g. ICONCLASS, Artstor, Index of Christian Art).
@@ -35,8 +35,10 @@ in the Ethiopian tradition are:
   <list>
     <item>Type 1 <desc>There is an <term>Empty Cross</term> and there are figures associated 
     with it (i.e. it is not just an interlaced cross).</desc></item>
-    <item>Type 2 <desc>The body of <term>Living Jesus</term> is nailed to the cross.</desc></item>
-    <item>Type 3 <desc>The body of the <term>Dead Jesus</term> is nailed to the cross .</desc></item>
+    <item>Type 2 <desc>The body of <term>Living Jesus</term> is nailed to the 
+    cross.</desc></item>
+    <item>Type 3 <desc>The body of the <term>Dead Jesus</term> is nailed to 
+    the cross .</desc></item>
   </list>
 </p>
 ```
