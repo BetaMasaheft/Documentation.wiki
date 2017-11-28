@@ -4,7 +4,7 @@
     * [Person/groups](guidelinesPerson)
     * [Work/Narrative](guidelinesWork)
     * [Authority files](taxonomies)
-    * [Art Themes](Guidelines:-Art-Themes)
+    * [Art Themes](https://github.com/BetaMasaheft/Documentation/wiki/Art-Themes)
     * [Schema updates](schema-updates) 
 * [Boilerplate](Ideas)
 * [Bibliography principles](zoteroguidelines)
