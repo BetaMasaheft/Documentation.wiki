@@ -1013,18 +1013,18 @@ Inside `handNote` you can also list abbreviations
 Each decorative element in the manuscript is listed in a `decoNote` as follows:
 
 ```xml
-  <decoNote type="miniature" xml:id="d1">
-        <locus target="#1r"/>
-        <desc>drawing of a cross; black ink.</desc>
-  </decoNote>
-  <decoNote type="frame" xml:id="d2">
+<decoNote type="miniature" xml:id="d1">
+     <locus target="#1r"/>
+     <desc>drawing of a cross; black ink.</desc>
+</decoNote>
+<decoNote type="frame" xml:id="d2">
      <locus target="#41r"/>
-     <desc>wide, coloured (red and black), horizontal ornamental band over col. 
+  <desc>wide, coloured (red and black), horizontal ornamental band over col. 
        a-b, at the incipit of text I.-3), with three lateral pendants reaching l.6 
        whose the central one decorated with a cross; the horizontal band extends to 
       the top of the page(interlaces, crosses).
-    </desc>
-  </decoNote>
+  </desc>
+</decoNote>
 ```
 
 Available values of `@types` for decorations are
@@ -1055,7 +1055,7 @@ Available values of `@types` for decorations are
 
 Include always a `locus[@target]` to identify the position of the drawing.
 
-There should be a `ATID` for each subject represented as miniature/drawing in the manuscript/item when possible (there should also be specific `ATIDs` for subjects that cannot be confidently identified (e.g. Saints on Horseback, Holy Men, Group of Figures). These latter IDs are to be used only when identification is not possible by means of attributes and/or captions and/or iconography and/or context. For consistency, when editing miniature and drawing `@types` in `<desc>` the please try to follow, when possible, the following principles. **1.** Order: main subject and related iconographic elements; main iconographic features from left to right and from top to bottom; and secondary elements and background. **2.** Generic `References` and `Bibliographic References` are given in the `ATID`, include only references to: works referring directly to this particular set of miniatures; or works relevant to a particular feature of the specific Art Theme that are not included in the general `ATID` bibliography. **3.**	Images depicting groups of individuals/saints will have a specific `ATID` but, when possible, each individual should be identified with the appropriate `PersName` or `persongrp` record. **4.** Images depicting generical geographical features (e.g. trees; mountains) can be encoded using keywords in the Place types section. Towns, areas, etc. can use `PlaceName`. If a geographical reference is consistently present in a Theme, then consider including it in the `ATID` rather than in the `DecoNote`. `5.` Keywords are valuable tools that you can use to provide further information about such features as the style and iconographic elements of a theme (see relevant Wiki section).
+There should be a `ATID` for each subject represented as miniature/drawing in the manuscript/item when possible (there should also be specific `ATIDs` for subjects that cannot be confidently identified (e.g. Saints on Horseback, Holy Men, Group of Figures). These latter IDs are to be used only when identification is not possible by means of attributes and/or captions and/or iconography and/or context. For consistency, when editing miniature and drawing `@types` in `<desc>` the please try to follow, when possible, the following principles. **1.** Order: main subject and related iconographic elements; main iconographic features from left to right and from top to bottom; and secondary elements and background. **2.** Generic `References` and `Bibliographic References` are given in the `ATID`, include only references to: works referring directly to this particular set of miniatures; or works relevant to a particular feature of the specific Art Theme that are not included in the general `ATID` bibliography. **3.**	Images depicting groups of individuals/saints will have a specific `ATID` but, when possible, each individual should be identified with the appropriate `PersName` or `persongrp` record. **4.** Images depicting generical geographical features (e.g. trees; mountains) can be encoded using keywords in the Place types section. Towns, areas, etc. can use `PlaceName`. If a geographical reference is consistently present in a Theme, then consider including it in the `ATID` rather than in the `DecoNote`. **5.** Keywords are valuable tools that you can use to provide further information about such features as the style and iconographic elements of a theme (_see relevant Wiki section_).
 
 Miniatures may include: a) legends that illustrate the general subject matter of the miniature; b) shorter captions, a short sentence or a word, that identify some of the Persons/Objects/Actions in the miniature. Legends should be provided at the end of `<desc>` inside the corresponding `<decoNote>` and use `<q>` captions should be associated to the relevant iconographic element using `<foreign>`:
 
