@@ -69,8 +69,9 @@ Lastly, please include at least a couple of references to the relevant bibliogra
 Ex. 4
 ```xml
 <listBibl type="secondary">
-<bibl>
-<ptr target="bm:1997BalickaCrucifixion"/>
-</bibl>
+  <bibl>
+   <ptr target="bm:1997BalickaCrucifixion"/>
+  </bibl>
+</listBibl>
 ```
 That is all, you are good to go!
