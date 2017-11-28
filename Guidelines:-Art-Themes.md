@@ -1,6 +1,6 @@
 ## Getting Started
 Each Art Theme gets a file with an ID assigned (= `ATID`). Before creating a new `ATID` make sure it does not already exist, 
-if you create the file on the app make sure you: **a)** add the ID to the taxonomy in the Art Themes section;** b)** create a new file and save it in new; **c)** commit the newly created file.
+if you create the file on the app make sure you: **a)** add the ID to the taxonomy in the Art Themes section; **b)** create a new file and save it in new; **c)** commit the newly created file.
 
 The ID Should be concise, and should ideally allow identification of Theme/Object:
 
