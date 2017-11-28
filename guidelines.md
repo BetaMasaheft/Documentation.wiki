@@ -993,15 +993,15 @@ Inside `handNote` you can also list abbreviations
 ```` 
 
 ##### Decoration Description
-`decoDesc` contains a description of the various decorative elements found in a manuscript. If multiple elements are present you can provide general observation in `summary` using it directly into `decoDesc`. Within this text simply use `ref` to refer to each `decoNote`. If there is a note about all miniatures and a note about all drawings of a certain type, then the sentence in description will point to the decoNotes involved.
+`decoDesc` contains a description of the various decorative elements found in a manuscript. If multiple elements are present you can provide general observation in `summary` using it directly into `decoDesc`. Within this text simply use `ref` to refer to each `decoNote` or `locus` to refer to a folio. If there is a note about all miniatures and a note about all drawings of a certain type, then the sentence in description will point to the decoNotes involved.
 
 ```xml
 <decoDesc>
           <summary>
             The manuscript’s decorative features are typical of the period. It includes the Eusebian Apparatus 
             (3+7 arrangement) set under colourful stylized arches and followed by a Tempietto. As the pages 
-            before the beginning of the Gospel of Mark <ref target="#82v"/>, Luke <ref target="#127v"/>, 
-            and John <ref target="#203v"/> contain inventories and notes it is possible that they were originally 
+            before the beginning of the Gospel of Mark <locus target="#82v"/>, Luke <locus target="#127v"/>, 
+            and John <locus target="#203v"/> contain inventories and notes it is possible that they were originally 
             intended to receive <ref type="authFile" corresp="AT1013EvaPortrait"/>. The miniatures are painted in 
             the <term key="FirstSolomonicStyle"/> and recall examples produced between  
             <date notBefore="1300" notAfter="1450"/>. The decorations appear to have been paintedby the same artist.
