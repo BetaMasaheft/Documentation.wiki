@@ -34,6 +34,7 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - new permission.xql with all frequently failing permissions sets.
 - NewBiblio.js changed to not print unit for bibliographic citations and to take correct data-range
 - app:item and app:showitem updated to have as a main sense title the source and the language only in the info box
+-blocked permissions to use alldillmann.xql
 
 ## release notes BM
 [release 2.5 milestone](https://github.com/BetaMasaheft/Documentation/milestone/12)
