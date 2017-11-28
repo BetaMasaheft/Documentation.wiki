@@ -7,6 +7,8 @@
 
 ## notes for the process
 
+upgrade to exist 3.6 following new upgrade guidelines on the exist website
+
 The release of the new Dillmann app version must recover DATA an new-id.xml FROM the current online version on data freeze. 
 
 ## previous BM releases
@@ -49,3 +51,4 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - a new function fo:zoteroCit() has been added to tei2fo.xql to call the API and get a json response including the formatted citation according to the HLCES style.
 - new biblio.js now using query to citation on zotero api instead of inner logic
 - resources.xql updated to offer in the decoration list also a filter for ArtThemes distinct from that of keywords the path also updated later to include the variable
+- variasmall.xsl has been updated to add a paragraph inside the list items and render the 
