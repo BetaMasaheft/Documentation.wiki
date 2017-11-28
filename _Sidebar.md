@@ -4,6 +4,7 @@
     * [Person/groups](guidelinesPerson)
     * [Work/Narrative](guidelinesWork)
     * [Authority files](taxonomies)
+    * [Art Themes](artThemes)
     * [Schema updates](schema-updates) 
 * [Boilerplate](Ideas)
 * [Bibliography principles](zoteroguidelines)
