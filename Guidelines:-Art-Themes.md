@@ -7,7 +7,7 @@ The ID Should be concise, and should ideally allow identification of Theme/Objec
   Art Theme ID (ATID) = AT1005Crucifixion (AT + incremental number + first word of Art Theme)
 
 ## Title
-For the title of the work, when possible: a) include most common definition in British English; b) include Ge'ez title; c) consider including alternative titles used in principal art projects (e.g. ICONCLASS, Artstor, Index of Christian Art).
+For the title of the work, when possible: **a)** include most common definition in British English; **b)** include Ge'ez title; **c)** consider including alternative titles used in principal art projects (e.g. ICONCLASS, Artstor, Index of Christian Art).
 
 Ex. 1
 ```xml
