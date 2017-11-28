@@ -58,4 +58,5 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - the controller has been updated to deal with AT* files as well and the local:prefix function has been changed to consider only the first two letters ( in facts they are enough)
 - ref.xsl has been updated to print a / in the href before the id
 - added template to match lists of types to auth.xsl
-- resources.xql updated to include in the results a thumbnail of the decoration (if marked and if images are available)
+- resources.xql updated to include in the results a thumbnail of the decoration (if marked and if images are available) also added two input boxes and updated the search to search into text of legends and other text in gez into the descriptions
+- added lucene text index on foreign
