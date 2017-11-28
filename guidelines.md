@@ -1008,7 +1008,7 @@ Inside `handNote` you can also list abbreviations
            </summary>
 </decoDesc>
 ```
-**N.B.** `summary` _can also be used to provide information about the decorative features of the manuscript that cannot be given elsewhere. In the above example, the editor of the decoDesc believes that the manuscripts offers evidence that is relevant to the Art Theme AT1013EvaPortrait even though the theme is not included in the work in question._
+**N.B.** `summary` _can also be used to provide information about the decorative features of the manuscript that cannot be given elsewhere. In the above example, the editor of the_ `decoDesc` believes _that the manuscripts offers evidence that is relevant to the Art Theme AT1013EvaPortrait even though the theme is not included in the work in question._
 
 Each decorative element in the manuscript is listed in a `decoNote` as follows:
 
