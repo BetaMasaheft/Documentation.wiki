@@ -4,7 +4,7 @@ if you create the file on the app make sure you: **a)** add the ID to the taxono
 
 The ID Should be concise, and should ideally allow identification of Theme/Object:
 
-  Art Theme ID (ATID) = AT1005Crucifixion (AT + incremental number + first word of Art Theme)
+  * Art Theme ID (ATID) = AT1005Crucifixion (AT + incremental number + first word of Art Theme)
 
 
 ## Title
@@ -38,12 +38,13 @@ Ex. 2
  <title ref="LIT1560Gospel">Gospels</title>. The three main typologies attested 
  in the Ethiopian tradition are:
   <list>
-    <item>Type 1 <desc>There is an <term key="emptycross">Empty Cross</term> and there are figures 
-    associated with it (i.e. it is not just an interlaced cross).</desc></item>
-    <item>Type 2 <desc>The body of <term key="livingjesus">Living Jesus</term> is nailed to the 
-    cross.</desc></item>
-    <item>Type 3 <desc>The body of the <term key="deadjesus">Dead Jesus</term> is nailed to 
-    the cross.</desc></item>
+    <item>Type 1 <desc>There is an <term key="emptycross">Empty Cross</term> and 
+    there are figures associated with it (i.e. it is not just an interlaced cross).
+    </desc></item>
+    <item>Type 2 <desc>The body of <term key="livingjesus">Living Jesus</term> is 
+    nailed to the cross.</desc></item>
+    <item>Type 3 <desc>The body of the <term key="deadjesus">Dead Jesus</term> is 
+    nailed to the cross.</desc></item>
   </list>
  </p>
 </abstract>
