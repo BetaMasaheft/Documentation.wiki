@@ -56,3 +56,4 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - VARIAsmall.xsl has been updated to add a paragraph inside the list items and render the 
 - the controller has been updated to deal with AT* files as well and the local:prefix function has been changed to consider only the first two letters ( in facts they are enough)
 - ref.xsl has been updated to print a / in the href before the id
+- added template to match lists of types to auth.xsl
