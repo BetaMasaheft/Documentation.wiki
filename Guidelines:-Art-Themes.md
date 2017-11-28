@@ -33,8 +33,8 @@ The scene may include a number of additional figures, such as the
 <title ref="LIT1560Gospel">Gospels</title>. The three main typologies attested 
 in the Ethiopian tradition are:
   <list>
-    <item>Type 1 <desc>There is an <term>Empty Cross</term> and there are figures associated 
-    with it (i.e. it is not just an interlaced cross).</desc></item>
+    <item>Type 1 <desc>There is an <term>Empty Cross</term> and there are figures 
+    associated with it (i.e. it is not just an interlaced cross).</desc></item>
     <item>Type 2 <desc>The body of <term>Living Jesus</term> is nailed to the 
     cross.</desc></item>
     <item>Type 3 <desc>The body of the <term>Dead Jesus</term> is nailed to 
