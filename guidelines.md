@@ -1646,7 +1646,7 @@ Ambiguities:
 
 ## Arabic transcriptions
 
-In general, the same transcription system as that of the EAe is applied. However, Hamzat qaṭʿ is always to be transcribed:
-- Šarḥ sabab intiqāl mamlakat Sulaymān malik ʾIsrāʾīl ʾilā bilād an-naǧāšīya allatī hiya al-ḥabaša
-Titles and names are transcribed without case endings.
+In general, the same transcription system as that of the EAe is applied. However, Hamzat qaṭʿ is always to be transcribed.
+Titles and names are transcribed without case endings:
+_Šarḥ sabab intiqāl mamlakat Sulaymān malik ʾIsrāʾīl ʾilā bilād an-naǧāšīya allatī hiya al-ḥabaša_
 
