@@ -1644,4 +1644,9 @@ Ambiguities:
 * Ḥa (or ḥa) > Ḥa / Ḥā (or ḥa / ḥā) depending on the order
 * Ḫa (or ḫa) > Ḫa / Ḫā (or ḫa / ḫā) depending on the order
 
+## Arabic transcriptions
+
+In general, the same transcription system as that of the EAe is applied. However, Hamzat qaṭʿ is always to be transcribed:
+- Šarḥ sabab intiqāl mamlakat Sulaymān malik ʾIsrāʾīl ʾilā bilād an-naǧāšīya allatī hiya al-ḥabaša
+Titles and names are transcribed without case endings.
 
