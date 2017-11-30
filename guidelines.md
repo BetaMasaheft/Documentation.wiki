@@ -1548,6 +1548,8 @@ To separate different types of apparatus notes, use the attribute type.
 
 ## Text Transcription
 
+For any questions regarding transliteration that should arise after reading the guidelines, individual issues should be opened.
+
 You can use [this tool](http://betamasaheft.aai.uni-hamburg.de/transcription.html) to update text transcribed according to the old convention to these or to enter fidal or correctly transcribed text and get the other of the two.
 
  1| 2| 3| 4| 5| 6| 7
@@ -1648,5 +1650,6 @@ Ambiguities:
 
 In general, the same transcription system as that of the EAe is applied. However, Hamzat qaṭʿ is always to be transcribed.
 Titles and names are transcribed without case endings:
+
 _Šarḥ sabab intiqāl mamlakat Sulaymān malik ʾIsrāʾīl ʾilā bilād an-naǧāšīya allatī hiya al-ḥabaša_
 
