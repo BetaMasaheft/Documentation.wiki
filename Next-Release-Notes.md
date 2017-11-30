@@ -60,3 +60,5 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - added template to match lists of types to auth.xsl
 - resources.xql updated to include in the results a thumbnail of the decoration (if marked and if images are available) also added two input boxes and updated the search to search into text of legends and other text in gez into the descriptions
 - added lucene text index on foreign
+- apprest, app, item.xqm updated to change the list in modal for the manuscripts from one institutions into a link to the institutions list view.
+- added print out of editionStmt in web and pdf view
