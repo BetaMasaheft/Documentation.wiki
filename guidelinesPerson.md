@@ -81,12 +81,16 @@ Epithet should be recorded as `addName[@type='epithet']` and should have their `
 
 ````xml
 <persName xml:lang="gez" xml:id="n1">ኢየሱስ፡ ክርስቶስ፡</persName>
-<persName xml:lang="gez" type="normalized" corresp="#n1">Iyasus Krǝstos</persName>
+<persName xml:lang="gez" type="normalized" corresp="#n1">ʾIyasus Krǝstos</persName>
 <persName xml:lang="gez" type="alt" xml:id="n2">ክርስቶስ፡</persName>
 <persName xml:lang="gez" corresp="#n2">Krǝstos</persName> 
 <persName xml:lang="gez" xml:id="MadhaneAlam"><addName type="epithet">መድኃኔ፡ ዓለም</addName> </persName>
-<persName xml:lang="gez" corresp="#MadhaneAlam">Madḫane ʿĀlam</persName>
+<persName xml:lang="gez" corresp="#MadhaneAlam">Madḫāne ʿĀlam</persName>
 ````
+## Unknown or incomplete names
+
+If the name of a person is only partly attested in a manuscript, the `<persName>` in the person record should only contain the attested part of the name or be normalized. It should not be marked up in any way. Mark up should instead be carried out in the text of the manuscript which contains this name.
+Note that it is not necessary to create a record if there is not enough information available on the person to ensure the record's correctness.
 
 ## Information about this person
 `occupation` can take `@type` attribute with one of the following values.
