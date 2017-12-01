@@ -197,6 +197,14 @@ Each relationship should be listed separately in a `relation`.
       </relation>
     </listBibl>
 
+The relationship between a work and its subject is expressed in the person record:
+
+```xml
+<relation name="ecrm:P129i_is_subject_of"
+active="PRS4585Georgeo"
+passive="LIT1455GadlaG"/>
+```
+
 ## Authors
 Please Note that we will encode **AUTHORSHIP** as a relation in the work record, to be more specific and explicit about the sort of authorship.
 
