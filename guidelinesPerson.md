@@ -164,6 +164,13 @@ Each relationship should be listed separately in a `relation`.
 
 As usual all elements can take a `@xml:lang`.
 
+The relationship between a work and its subject is expressed in the person record:
+
+```xml
+<relation name="ecrm:P129i_is_subject_of"
+active="PRS4585Georgeo"
+passive="LIT1455GadlaG"/>
+```
 
 A template with comments for a person description is available [here](https://github.com/SChAth/schema/blob/master/modelfilePerson.xml)
 
@@ -183,10 +190,10 @@ For distinct groups of people as an abstract notion (so a "specific group of mon
    <listRelation>
      <relation 
        name="contains" 
-                     active="#PRS10775Trinity" 
-                     passive="#PRS5684JesusCh 
-                              #PRS3697egziabe 
-                              #PRS10774Paraq">
+                     active="PRS10775Trinity" 
+                     passive="PRS5684JesusCh 
+                              PRS3697egziabe 
+                              PRS10774Paraq">
                 </relation>
      </listRelation>
 </listPerson>
