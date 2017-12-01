@@ -10,8 +10,8 @@ It can be expanded with much more information, following TEI guidelines for [`pe
          <listPerson>
             <person sex="1">
                <persName xml:lang="gez" xml:id="n1">አበከራዙን</persName>
-               <persName xml:lang="gez" type="normalized" corresp="#n1">Abäkäräzun</persName>
-               <persName type="alt"><roleName type="title">abba</roleName> Abäkǝräzun</persName>
+               <persName xml:lang="gez" type="normalized" corresp="#n1">ʾAbakarazun</persName>
+               <persName type="alt"><roleName type="title">abba</roleName> ʾAbakǝrazun</persName>
                <nationality>Christian Ethiopia</nationality>
                <faith>EOTC</faith>
                
@@ -20,13 +20,13 @@ It can be expanded with much more information, following TEI guidelines for [`pe
                <death>1471</death>
                <floruit notBefore="1390" notAfter="1471">1390-1471</floruit>
                <residence>
-                  <placeName ref="LOC2331DabraQ">Däbrä Qäʿat</placeName>
+                  <placeName ref="LOC2331DabraQ">Dabra Qaʿat</placeName>
                </residence>
             </person>
 
          <listRelation>
-               <relation name="fatherOf" active="PRS1009Abakaraz" passive=“PRS1000Abakaraz PRS1020Abakaraz"/>
-               <relation name="husbandOf" active="PRS1009Abakaraz" passive=“PRS1030Abakaraz">
+               <relation name="bm:fatherOf" active="PRS1009Abakaraz" passive=“PRS1000Abakaraz PRS1020Abakaraz"/>
+               <relation name="bm:husbandOf" active="PRS1009Abakaraz" passive=“PRS1030Abakaraz">
                     <desc>It is always a nice idea to provide a description of this relations with a sentence or two.         
                    </desc>
             </relation>
@@ -150,7 +150,7 @@ However, if the element contains text, the value will not be visualized. The dat
 <floruit when="1605" evidence="internal">He  refused to side with his brother <roleName type="title">ʾaṣe</roleName> 
 <persName ref="PRS9038Susenyos">Susǝnyos</persName>
 in a struggle against the young <roleName type="title">ʾaṣe</roleName> 
-<persName ref="PRS10198Yaeqob">Yāʿǝqob</persName> in <date>1605</date>.
+<persName ref="PRS10198Yaeqob">Yāʿqob</persName> in <date>1605</date>.
 </floruit>
 ```
 
