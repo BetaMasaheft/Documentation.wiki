@@ -155,7 +155,7 @@ in a struggle against the young <roleName type="title">ʾaṣe</roleName>
 ```
 
 ## Relationships
-Each relationship should be listed separately in a `relation`. 
+Each relationship should be listed separately in a `relation`, even if the same relationship exists between this and more than one other entity. 
 `@name` contains the name of the relation. Allowed values are those in the [SNAP Ontology](http://snap.dighum.kcl.ac.uk/ontology/). you can filter them out in oXygen typing snap: in the value list.
 
 `@active` should contain the xml:id of the current person.
@@ -191,9 +191,17 @@ For distinct groups of people as an abstract notion (so a "specific group of mon
      <relation 
        name="contains" 
                      active="PRS10775Trinity" 
-                     passive="PRS5684JesusCh 
-                              PRS3697egziabe 
-                              PRS10774Paraq">
+                     passive="PRS5684JesusCh">
+                </relation>
+  <relation 
+       name="contains" 
+                     active="PRS10775Trinity" 
+                     passive="PRS3697egziabe">
+                </relation>
+  <relation 
+       name="contains" 
+                     active="PRS10775Trinity" 
+                     passive="PRS10774Paraq">
                 </relation>
      </listRelation>
 </listPerson>
