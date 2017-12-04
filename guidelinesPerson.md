@@ -175,37 +175,26 @@ passive="LIT1455GadlaG"/>
 A template with comments for a person description is available [here](https://github.com/SChAth/schema/blob/master/modelfilePerson.xml)
 
 ## Groups
-For distinct groups of people as an abstract notion (so a "specific group of monks", but not "friary" or "family") we use a record in TEI which is the same as that for a person, but contains a `persongrp` in the listPerson, with the persNames of the group. Relations should then be used to provide evidence for members of this group, which can be fixed or flexible.
+For distinct groups of people as an abstract notion (so a "specific group of monks", but not "friary" or "family") we use a record in TEI which is the same as that for a person, but contains a `persongrp` in the listPerson, with the persNames of the group. Relations should then be used to provide evidence for members of this group, which can be fixed or flexible. The members of the group can be indicated in the group record by using snap:Group, however, it is sufficient to include the relation saws:isMemberOf in each individual person record of members of the group.
 
-````xml
+```xml
 <listPerson>
-   <personGrp>
-      <persName xml:lang="gez" xml:id="n1">ሥላሴ፡</persName>
-      <persName xml:lang="gez" type="normalized" corresp="#n1">Śǝllase</persName>
-      <persName xml:lang="en">Trinity</persName>
-      <persName xml:lang="it">Trinità</persName>
-      <persName xml:lang="de">Dreieinigkeit</persName>
-   </personGrp>
+            <personGrp>
+               <persName xml:lang="gez" xml:id="n1">ደቂቀ፡ ኤዎስጣቴዎስ፡</persName>
+               <persName xml:lang="gez" type="normalized" corresp="#n1">daqiqa ʾEwosṭātewos</persName>
+               <persName xml:lang="en">ʾEwosṭāteans</persName>
+               <floruit notBefore="1300" precision="medium">The ʾEwostāteans are a religious movement and network of monasteries going back to <persName ref="PRS3932Ewostate"/>. They originated
+                  in Eastern <placeName ref="LOC6569Tegray"/> and were widely involved in the Christianization of the Northern Ethiopian provinces in the <date>14th and 15th century</date>.
+               </floruit>
+            </personGrp>
+         </listPerson>
+```
 
-   <listRelation>
-     <relation 
-       name="contains" 
-                     active="PRS10775Trinity" 
-                     passive="PRS5684JesusCh">
-                </relation>
-  <relation 
-       name="contains" 
-                     active="PRS10775Trinity" 
-                     passive="PRS3697egziabe">
-                </relation>
-  <relation 
-       name="contains" 
-                     active="PRS10775Trinity" 
-                     passive="PRS10774Paraq">
-                </relation>
-     </listRelation>
-</listPerson>
-````
+```xml
+ <relation name="saws:isMemberOf"
+                         active="PRS11228Yaeqob"
+                         passive="PRS11207Ewostateans"/>
+```
 Members of the group should have a relation saws:isMemberOf linking to the group record. This is valid for example for monks belonging to the orders of Takla Hāymānot, Sāmuʾel of Waldəbbā or ʾEwosṭātewos.
 
 [guidelines](guidelines)
