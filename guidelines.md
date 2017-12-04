@@ -623,6 +623,8 @@ This relations can be much more precise than a simple list of ref elements stati
 
 in the @active, @passive and @mutual attributes, please don't use # as this hinders the possibility to use further specific ids within the record, and to point to a specific msItem, e.g.
 
+It is preferable to have a separate `<relation>` for each relationship, even if the same relation exists between one and several more items.
+
 ###### mss-mss
 saws:isDirectCopyOf
 
