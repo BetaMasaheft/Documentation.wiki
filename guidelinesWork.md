@@ -182,7 +182,7 @@ Secondary bibliographic references given in catalogues about a certain work can 
 
 ***
 ## Relations
-Each relationship should be listed separately in a `relation`. 
+Each relationship should be listed separately in a `relation`, even if the same relationship exists between this and more than one other entity. 
 `@name` contains the name of the relation. Allowed values for relations among works and authors are those in the [SAWS Ontology](http://www.ancientwisdoms.ac.uk/media/ontology/doc/) and those used by syriaca.org you can filter them out in oXygen typing syriaca: or saws: in the value list.
 
 `@active` should contain the xml:id of the current item.
