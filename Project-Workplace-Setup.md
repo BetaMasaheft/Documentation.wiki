@@ -2,7 +2,7 @@ This page is intended to guide team members to a stable setting to work for the 
 
 You will need:
 * an account in GIT (github.com)
-* a oXygen Licence
+* Atom (or oXygen with a licence for it)
 * an account in Zotero
 
 # GITHUB
