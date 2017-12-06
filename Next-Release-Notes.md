@@ -63,3 +63,5 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - apprest, app, item.xqm updated to change the list in modal for the manuscripts from one institutions into a link to the institutions list view.
 - added print out of editionStmt in web and pdf view
 - there is now a rdf subdirectory with some files and a xslrdf folder with the test transformation from xml to rdf
+- a module has been added to produce pelagios dumps
+- Jonas added to schema and to editors functions
