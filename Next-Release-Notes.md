@@ -65,3 +65,4 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - there is now a rdf subdirectory with some files and a xslrdf folder with the test transformation from xml to rdf
 - a module has been added to produce pelagios dumps
 - Jonas added to schema and to editors functions
+- updated origin.xsl and provenance.xsl
