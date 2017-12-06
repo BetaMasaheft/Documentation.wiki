@@ -70,6 +70,19 @@ The Wiki, which you are reading now, contains both the specification for the pro
 ## Issues
 Let's say something goes wrong. e.g. I cannot see anymore the values from the schema! or the text displayed is the wrong one!. [Open an issue for that here](https://github.com/SChAth/ScAthiop/issues/new) and give as much detail as possible.
 
+# Atom
+
+You can use [Atom](https://atom.io/) to edit files, but to validate and get schema related support (like autocompletion) you will need to install a package.
+
+[linter-autocomplete-jing](https://atom.io/packages/linter-autocomplete-jing)
+
+once you have Atom installed, inside Atom, go to settings (or preferences on mac), then click on + install on the left and search the above string.
+
+it will find the package. Click on install and say yes to dependencies installation requests. 
+
+you will then see errors messages and will get the autocompletion. it works very well!
+
+
 # oXygen
 oXygen is a text editor which is very smart with XML. But is just a text editor! You could work with XML using notepad or textedit, but these software do not recognize the structure of the information. oXygen is designed to help you write XML and it does it in a wonderful way, with all possible tools to help you in your workflow.
 Very often you will only use a few of the options provided. Some things you might find useful to know:
