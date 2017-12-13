@@ -69,3 +69,4 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - list.xql and apprest.xql updated for #696. two more parameters have been added, clavistype and clavisID, which are used to build another piece of query (for which there is an index)
 - added index for ptr and ptr/@target for issue #664
 - added index to idno and added  it to list of default elements to be searched by string query
+- added new restxq module called ids.xql to call list of used ids organized by repository and collection
