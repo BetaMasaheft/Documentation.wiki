@@ -14,7 +14,7 @@ c) Journal names are quoted using only the 'main' name, i.e. Aethiopica, not Aet
 4. For the names of the authors/editors, Zotero has the option to choose between the “Surname, First name” and simply “Name” (one field) form. Make sure that you use 2 fields for occidental names, and the 1-field mode for oriental (Ethiopian) names. You can switch between the options clicking on the field to the right of the name.
 a) If the name of the authors is not given and not known, use Anon. instead of the author's name.
 b) If the name of the authors is not given on the publication but is known through other sources, the name may be given in square brackets. 
-c) Author's names in Zotero should be given in full as they appear on the publication, but if the full first name is not available please provide the initials as given on the book with full points AND divided by a space (e.g. 'Mudimbe, V. Y.' and NOT 'Mudimbe, V Y' OR 'Mudimbe, V.Y.'
+c) Author's names in Zotero should be given in full as they appear on the publication, but if the full first name is not available please provide the initials as given on the book with full points AND divided by a space (e.g. 'Mudimbe, V. Y.' and NOT 'Mudimbe, V Y' OR 'Mudimbe, V.Y.' Titular prefixes (Sir, Revd, Dr, Captain, etc.) are not needed unless their removal would mislead the reader.
 
 NOTE: The name of the person(s) appearing on the book should be treated consistently with what was the author's and publisher's intention: a person should be marked as an editor or a translator only if this is explicitly written on the book cover and not because the text is in our opinion an edition.
 
