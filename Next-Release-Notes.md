@@ -71,3 +71,4 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - added index for ptr and ptr/@target for issue #664
 - added index to idno and added  it to list of default elements to be searched by string query
 - added new restxq module called ids.xql to call list of used ids organized by repository and collection
+- major collection.xconf clean up. removed several unused indexes added whitespace analyzer for fields with a lot of geez
