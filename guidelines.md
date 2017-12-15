@@ -364,9 +364,35 @@ To create a minimal manuscript record for referencing [follow these simple guida
 Reading of [TEI guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/de/html/MS.html#mspt) is highly recommended. It also says
 > Since each component of such a composite manuscript will in all likelihood have its own content, physical description, history, and so on, the structure of msPart is in the main identical to that of msDesc, allowing one to retain the top level of identity (msIdentifier), but to branch out thereafter into as many parts, or even subparts, as necessary.
 
-This means that for manuscripts made of only one part we will use only `msDesc` only, but in any case where a structure in units occurs we will use `msPart`. msPart can contain other msPart. msFrag can be used when there are at least two parts of one manuscript kept in different repositories. 
+This means that for manuscripts made of only one part we will use only `msDesc`, but in any case where a structure in codicological units occurs we will use `msPart`. msPart can contain other msPart. msFrag can be used when there are at least two parts of one manuscript kept in different repositories. 
 
 As for [issue 368](https://github.com/SChAth/ScAthiop/issues/368) we have decided to use msFrag and msPart as follows in cases where leaves or quires have been moved. The Ms containing currently the unit, will have a msPart with it, with an appropriate description and pointer to the manuscript where the unit comes from. The Ms which has lost a unit will instead have a msFrag pointing to the Ms where the unit is now. Please, do not confuse this with cases where leaves or quires are lost.
+
+### General Structure of Manuscript Records (Simple and Composite)
+
+It is recommended when starting encoding manuscript records to read these guidelines alongside with example records, for example of the BAV or BDL collections.
+ 
+Each manuscript record should contain in `<msDesc>` a description of the manuscript's intellectual and physical content, its history and the source of the record. The intellectual content of the manuscript is encoded in `<msContents>`, divided into as many (nested) `<msItem>`s as needed. The physical description of the manuscript is encoded in `<physDesc>`. `<history>` contains all available information on the manuscript's provenance and further history. The source of the record is encoded in `<additional>`.
+
+The order for these elements should be for simple manuscripts:
+- `<msIdentifier>`, see below
+- `<msContents>` 
+- `<physDesc>`
+- `<history>`
+- `<additional>`
+
+Each codicological unit of a composite manuscript is a `<msPart>`. Since the codicological units of a composite manuscript might have different physical aspects and origins, all the above mentioned elements can and should be used as needed within each separate `<msPart>`. However, the shared aspects of the manuscript - for example parts of its history, or the description of the binding - can also be encoded for the entire manuscript. Therefore, the `<msDesc>` of a composite manuscript might have the following structure:
+
+- `<msIdentifier>`, see below
+- `<physDesc>` Containing the physical description pertaining to the entire manuscript
+- `<history>` Containing information on the origin and provenance pertaining to the entire manuscript
+- `<additional>` Containing the source of this record
+- `<msPart xml:id="p1">` Description of the first codicological unit, possibly including again `<physDesc>`, `<history>` and `<additional>` as pertaining only to this codicological unit
+- `<msPart xml:id="p2">` Description of the second codicological unit, possibly including again `<physDesc>`, `<history>` and `<additional>` as pertaining only to this codicological unit
+-  `<text>` Containing any transcribed text of any `<msPart>`
+
+
+Each `<msPart>` contains the description of its intellectual content in `<msContents>` as well as all the above elements, limited now to the description of this particular `<msPart>`. If no further information is available for example on the history of a particular `<msPart>` or if no other source than the one already specified in the first `<additional>` element concerning the entire manuscript has been used, it is not necessary to repeat these elements. 
 
 ### Identifiers
 Each `msPart`, `msItem` and `msFrag` should have an `@xml:id` with a letter (respectively p, i or f) and a progressive number. For nested msParts numeration should restart and use a full stop for the second level.
@@ -441,7 +467,7 @@ If there are other possible identifiers, add them with the following elements In
 
 ### Into msPart 
 
-There should be a `msIdentifier` for the manuscript as a whole, with a `repository[@ref]`. If this contains `msPart`s than each of these only needs to contain `msIdentifier` with an `idno`
+There should be a `msIdentifier` for the manuscript as a whole, with a `repository[@ref]`. If this contains `msPart`s then each of these only needs to contain `msIdentifier` with an `idno`
 
 A `@class` can also be used in `msItem` with the abbreviated name of the unit type as in [Andrist et. al. 2013.](https://www.zotero.org/groups/comst/items/itemKey/55FG9BDS) [TBD]
 
