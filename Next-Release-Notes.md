@@ -36,6 +36,7 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - app:item and app:showitem updated to have as a main sense title the source and the language only in the info box
 -blocked permissions to use alldillmann.xql
 - sorting in user view changed to take the most recent change by the user
+- in templates/edit.html now jquery is imported (allows the keyboard to display at the centre of the text area
 
 ## release notes BM
 [release 2.5 milestone](https://github.com/BetaMasaheft/Documentation/milestone/12)
