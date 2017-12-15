@@ -1276,6 +1276,17 @@ If a precise date is know, please use `@when` instead of `@notBefore` and `@notA
 
 If the date is documented in the manuscript add `@evidence='internal-date'`. You can also use this attribute in a `date` element , e.g. marking up the colophon text. If the date is known by another source, such as the date of the reign of a ruler or paleography, please choose the relevant value prompted by the schema for @evidence.
 
+It is possible to add more than one `<origDate>` if alternative datings for the manuscript are provided in the catalogue or literature. In these case the source for each date should be specified in a `<note>` inside the respective `<origDate>`. The person responsible for the dating can be indicated with @resp inside `<origDate>`:
+
+```xml
+<origDate notBefore="1540" notAfter="1699" resp="PRS4805Grebaut PRS9530Tisseran"> 
+<note> Date according to <bibl><ptr target="bm:GrebTiss1935Codices"/> <citedRange unit="page">187-190</citedRange></bibl>. </note> 
+</origDate> 
+<origDate notBefore="1550" notAfter="1599" resp="PRS3182ContiRo"> 
+<note>Date according to <bibl><ptr target="bm:ContiRossini1927Inediti"/> <citedRange unit="page">516</citedRange></bibl>.</note> 
+</origDate>
+```
+
 Please, note that almost anywhere text can be annotated, for example with a `date` element which can take the same attributes as described above. If marking up a sentence, for example "in the early 1920s-1930s" there is no need to remove the text just mark it up, as there is no way to consistently output all options for a date value. 
 
 ````xml
