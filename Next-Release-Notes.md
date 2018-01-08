@@ -7,7 +7,7 @@
 
 ## notes for the process
 
-upgrade to exist 3.6 following new upgrade guidelines on the exist website
+upgrade to exist 3.6.1 following new upgrade guidelines on the exist website
 
 The release of the new Dillmann app version must recover DATA an new-id.xml FROM the current online version on data freeze. 
 
