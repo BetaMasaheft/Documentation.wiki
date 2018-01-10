@@ -70,7 +70,7 @@ delete the copied JPG
 add in the TEI record eg
 
 ````xml
-<idno facs="HLZ3/Ethio-Spare3/TIFF/MR/001/MR-001" n="106">MR-001</idno>
+<idno facs="MR/001/MR-001" n="106">MR-001</idno>
 ``````
 
 ## progress
