@@ -1,4 +1,4 @@
-# Make server IIIF ready (LORIS)
+# Make server IIIF ready
 
 ## Description
 
