@@ -3,7 +3,7 @@
 - [Create institutions records for all known institutions holding manuscripts](https://github.com/BetaMasaheft/Documentation/issues/622)
 - make sure all catalogues (see massimo presentation handout and above Menestrel) have a zotero record [list of catalogues](https://github.com/BetaMasaheft/Manuscripts/wiki/List-of-manuscripts) and Massimo handout
 - [fix div nesting in Dillmann lemmas](https://github.com/BetaMasaheft/Documentation/wiki/task4)
-- [add root to Dillmann lemmas](https://github.com/BetaMasaheft/Dillmann/issues/125)
+- [add root to Dillmann lemmas](https://github.com/BetaMasaheft/Dillmann/issues/142)
 - add wikidata item ids to places, especially those which are commonly referred to but are out of scope for the ethiopic gazetter
 - add coordinates in wikidata for places in ethiopia
 - add Wikidata ids to people who are in VIAF (start from kings/rulers, search VIAF or Wikidata, add the id)
