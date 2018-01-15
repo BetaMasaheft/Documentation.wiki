@@ -1,7 +1,7 @@
 - add manifest link to Vatican manuscripts [from here](http://digi.vatlib.it/search?k_f=0&k_v=Etiopic&f[]=f%3Amss) where missing 
 - [change all geonames id to wikidata ids and eventually add geonames id property there](https://github.com/BetaMasaheft/Documentation/issues/631)
 - [Create institutions records for all known institutions holding manuscripts](https://github.com/BetaMasaheft/Documentation/issues/622)
-- [Add settlement wikidata to all insitutions where possible]
+- Add settlement wikidata to all insitutions where possible
 - make sure all catalogues (see massimo presentation handout and above Menestrel) have a zotero record [list of catalogues](https://github.com/BetaMasaheft/Manuscripts/wiki/List-of-manuscripts) and Massimo handout
 - [fix div nesting in Dillmann lemmas](https://github.com/BetaMasaheft/Documentation/wiki/task4)
 - [add root to Dillmann lemmas](https://github.com/BetaMasaheft/Dillmann/issues/142)
