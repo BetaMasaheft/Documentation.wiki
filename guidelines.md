@@ -1670,6 +1670,34 @@ Names containing prepositions are however, spelled as one word:
  
       Naʾakkwǝto Laʾab (not La-ʾAb)
 
+
+### Dubious spelling
+
+The words listed below should be transliterated as follows, according to the TraCES decisions:
+
+* አእላፍ፡ | ʾaʾlāf (not ʾaʾǝlāf)
+* አዕይንት፡ | ʾaʿyǝnt (not ʾaʿǝyyǝnt)
+* እግዚአብሔር፡ | ʾƎgziʾabǝḥer (not ʾƎgziʾabḥer)
+* እሙንቱ፡ | ʾǝmuntu (not ʾǝmuntu)
+* እንድርያስ፡ | ʾƎndrǝyās (three consonants are accepted since the first and the last are sonorant, not ʾƎndǝryās)
+* በእንተ፡ | baʾǝnta (not ba-ʾǝnta)
+* ባሕቱ፡ | bāḥǝttu (not bāḥtu)
+* ግዕዝ፡ | gǝʿz (not gǝʿǝz)
+* ላዕለ፡ | lāʿǝla (not lāʿla)
+* ካዕበ፡ | kāʿǝba (not kāʿba)
+* ምዕራፍ፡ | mǝʿrāf (not mǝʿǝrāf)
+* መልእክት፡ | malʾǝkt (not malǝʿǝkt)
+* ጳጳስ፡ | ṗāṗās (not ṗāṗṗās)
+* ርእስ፡ | rǝʾs (not rǝʾǝs)
+* ርእየ፡ | rǝʾya (not rǝʾǝya)
+* ሰማዕታት፡ | samāʿtāt (not samāʿǝtāt)
+* ትእዛዝ፡ | tǝʾǝzāz (not tǝʾzāz)
+* ተአምር፡ | taʾammǝr (not taʾamǝr, taʾāmmǝr, or taʾāmǝr)
+* ያዕቆብ፡ | Yāʿqob (not Yāʿǝqob)
+
+For other words which raise questions, please open individual issues.
+
+
 ### Standardisation of transcription from Encyclopaedia Aethiopica
 
 * all the above should be applied to transcriptions from ETHIOPIC only.
