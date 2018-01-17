@@ -96,7 +96,7 @@ The words listed below should be transliterated as follows, according to the Tra
 * በእንተ፡ | baʾǝnta (not ba-ʾǝnta)
 * ባሕቱ፡ | bāḥǝttu (not bāḥtu)
 * ግዕዝ፡ | gǝʿz (not gǝʿǝz)
-* ላዕለ፡ | lāʿǝla (not lāʿla)
+* ላዕለ፡ | lāʿla (not lāʿǝla)
 * ካዕበ፡ | kāʿǝba (not kāʿba)
 * ምዕራፍ፡ | mǝʿrāf (not mǝʿǝrāf)
 * መልእክት፡ | malʾǝkt (not malǝʿǝkt)
