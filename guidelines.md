@@ -1588,4 +1588,4 @@ To separate different types of apparatus notes, use the attribute type.
 
 ## Transliteration Principles
 
-For an overview of transliteration principles, please see [Transliteration Principles](https://github.com/BetaMasaheft/Documentation/wiki/Transliteration)
+For an overview of transliteration principles, please see: [Transliteration Principles]  https://github.com/BetaMasaheft/Documentation/wiki/Transliteration.
