@@ -10,6 +10,7 @@
 * [Bibliography principles](zoteroguidelines)
 * [Project requirements and specifications](spec)
 * [easy/repetitive tasks](relatively-easy-or-repetitive-tasks-which-could-be-carried-out)
+* [Transliteration Principles](https://github.com/BetaMasaheft/Documentation/wiki/Transliteration)
 
 ***
 ## Upgrades and Releases
