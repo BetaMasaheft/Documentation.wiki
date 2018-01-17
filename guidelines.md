@@ -20,6 +20,7 @@ If you think something should be automatised, [click here first](https://xkcd.co
 * [Text](#text-encoding)
 * [Transcriptions](#text-transcription)
 * [See also](#see-also)
+* [Transliteration](#transliteration-principles)
 
 
 ***
@@ -1587,4 +1588,4 @@ To separate different types of apparatus notes, use the attribute type.
 
 ## Transliteration Principles
 
-For an overview of transliteration principles, please see [https://github.com/BetaMasaheft/Documentation/wiki/Transliteration](Transliteration Principles)
+For an overview of transliteration principles, please see [Transliteration Principles](https://github.com/BetaMasaheft/Documentation/wiki/Transliteration)
