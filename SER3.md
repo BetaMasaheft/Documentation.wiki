@@ -54,11 +54,12 @@ sudo cp /media/HLZ3/Ethio-Spare3/"MR-Medre Ruba Qeddest Sellase - User"/"MR-001 
 
 run the following script for each directory to produce the tiled tif files
 `````
-sudo /media/add/images/JPG2tif.sh /media/HLZ3/Ethio-Spare3/TIFF/MR/001
+sudo /media/add/images/JPG2tif.sh /media/HLZ3/Ethio-Spare3/TIFF/MR
 `````
+this will look into each directory inside the one in the parameter (eg all the manuscripts in MR)
 or
 `````
-sudo /media/add/images/jpg2tif.sh /media/HLZ3/Ethio-Spare3/TIFF/EMIP/Codices/1
+sudo /media/add/images/jpg2tif.sh /media/HLZ3/Ethio-Spare3/TIFF/EMIP/Codices
 `````
 if the extension of the jpg is smallcaps
 
