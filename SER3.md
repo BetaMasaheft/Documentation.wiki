@@ -68,16 +68,18 @@ this will produce the tiffs in that folder
 cd /media/HLZ3/Ethio-Spare3/TIFF/MR/001
 `````
 
-delete the copied JPG
+for Ethio-Spare Manuscripts, delete the copied JPG, as these are stored in another server.
 `````
 /media/HLZ3/Ethio-Spare3/TIFF/MR/001
 `````
 
-add in the TEI record eg
+add in the TEI record eg for ES manuscripts
 
 ````xml
 <idno facs="MR/001/MR-001" n="106">MR-001</idno>
 ``````
+
+EMIP manuscripts will already have @facs
 
 ## progress
 
@@ -157,4 +159,32 @@ var data = [{manifestUri: "http://digi.vatlib.it/iiif/MSS_Vat.et.1/manifest.json
       });
     </script>
 `````
+
+## EMIP images storage 
+
+- basic metadata from google spreadsheet import is DONE
+
+- Photos needs to be transferred and stored, plan is to do so from the drives which Steve has here (18.1.2018).
+
+- Photos needs to be converted to TIF running once over a week end or for a week the jpg2tif.sh script, which will loop through each of the manuscripts folders and convert to a tiled .tif file
+
+- the copied .jpg files should be kept in this case, they will preserve also the name which will get deleted in the following step.
+
+Photos need to be renamed, to avoid gaps in the sequences for the the IIIF manifests
+
+navigate to the folder with the EMIP images
+
+> /media/HLZ3/Ethio-Spare3/TIFF/EMIP/Codices
+
+then run the python script which will rename the tif files to 3 digits (this removes the need to copy the first part of the filenames in the metadata)
+then run from this directory
+
+> sudo python /media/add/images/renumber.py
+
+this will also loop through each subdirectory of Codices (i.e. the manuscripts) and rename the files.
+
+Photos need to be tidied up from doubles, close ups, etc. (true also for ES!)
+
+Metadata need to be updated with the number of images on the server for one ms (student work?)
+
 [back to list](spec)
