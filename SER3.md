@@ -170,21 +170,21 @@ var data = [{manifestUri: "http://digi.vatlib.it/iiif/MSS_Vat.et.1/manifest.json
 
 - the copied .jpg files should be kept in this case, they will preserve also the name which will get deleted in the following step.
 
-Photos need to be renamed, to avoid gaps in the sequences for the the IIIF manifests
+- Photos need to be renamed, to avoid gaps in the sequences for the the IIIF manifests
 
-navigate to the folder with the EMIP images
+   + navigate to the folder with the EMIP images
 
-> /media/HLZ3/Ethio-Spare3/TIFF/EMIP/Codices
+      > /media/HLZ3/Ethio-Spare3/TIFF/EMIP/Codices
 
-then run the python script which will rename the tif files to 3 digits (this removes the need to copy the first part of the filenames in the metadata)
+    + then run the python script which will rename the tif files to 3 digits (this removes the need to copy the first part of the filenames in the metadata)
 then run from this directory
 
-> sudo python /media/add/images/renumber.py
+      > sudo python /media/add/images/renumber.py
 
-this will also loop through each subdirectory of Codices (i.e. the manuscripts) and rename the files.
+      this will also loop through each subdirectory of Codices (i.e. the manuscripts) and rename the files.
 
-Photos need to be tidied up from doubles, close ups, etc. (true also for ES!)
+     + Photos need to be tidied up from doubles, close ups, etc. (true also for ES!)
 
-Metadata need to be updated with the number of images on the server for one ms (student work?)
+- Metadata need to be updated with the number of images on the server for one ms (student work?)
 
 [back to list](spec)
