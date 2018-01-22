@@ -37,6 +37,7 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 -blocked permissions to use alldillmann.xql
 - sorting in user view changed to take the most recent change by the user
 - in templates/edit.html now jquery is imported (allows the keyboard to display at the centre of the text area
+- Andreas does not receive any notification from the app upon his request
 
 ## release notes BM
 [release 2.5 milestone](https://github.com/BetaMasaheft/Documentation/milestone/12)
@@ -73,3 +74,5 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - added index to idno and added  it to list of default elements to be searched by string query
 - added new restxq module called ids.xql to call list of used ids organized by repository and collection
 - major collection.xconf clean up. removed several unused indexes added whitespace analyzer for fields with a lot of geez
+- iiif.xqm, app.xqm, apprest.xqm and viewer.xqm have all been modified to host EMIP metadata and images
+- 
