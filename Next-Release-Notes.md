@@ -38,7 +38,7 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - sorting in user view changed to take the most recent change by the user
 - in templates/edit.html now jquery is imported (allows the keyboard to display at the centre of the text area
 - Andreas does not receive any notification from the app upon his request
-- log.xqm modified to produce a new log file each day
+- log.xqm modified to produce a new log file each day. **guest actions not to be logged anymore**
 
 ## release notes BM
 [release 2.5 milestone](https://github.com/BetaMasaheft/Documentation/milestone/12)
@@ -76,6 +76,6 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - added new restxq module called ids.xql to call list of used ids organized by repository and collection
 - major collection.xconf clean up. removed several unused indexes added whitespace analyzer for fields with a lot of geez
 - iiif.xqm, app.xqm, apprest.xqm and viewer.xqm have all been modified to host EMIP metadata and images
-- log.xqm modified to produce a new log file each day
+- log.xqm modified to produce a new log file each day **NO MORE LOGGING FOR GUEST**
 - user view to check collection instead of log file for information
 - lookup.js changed to look for a check and search either within the title or lookup an id. the form in newentry.html and as.html has also been changed to have a select instead of a datalist and the checkbox. a javascript line makes sure that the other option is always unchecked.
