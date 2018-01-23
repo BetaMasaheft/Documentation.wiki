@@ -78,3 +78,4 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - iiif.xqm, app.xqm, apprest.xqm and viewer.xqm have all been modified to host EMIP metadata and images
 - log.xqm modified to produce a new log file each day
 - user view to check collection instead of log file for information
+- lookup.js changed to look for a check and search either within the title or lookup an id. the form in newentry.html and as.html has also been changed to have a select instead of a datalist and the checkbox. a javascript line makes sure that the other option is always unchecked.
