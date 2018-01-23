@@ -5,7 +5,17 @@ if you reboot,
 sudo reboot
 ````
 
-you need at the moment also to restart the iipi image server 
+you need at the moment also to restart the IIP image server 
+
+check with printenv that the WATERMARK variables are there, if not set them
+
+`````
+export WATERMARK=/media/add/images/watermark.tif
+export WATERMARK_PROBABILITY=0.5
+export WATERMARK_OPACITY=0.5
+`````
+
+then spawn the fcgi process (start the iipimage server)
 
 ````
 spawn-fcgi -f /usr/lib/iipimage-server/iipsrv.fcgi -a 127.0.0.1 -p 9000
