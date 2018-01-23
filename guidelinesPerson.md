@@ -196,5 +196,29 @@ For distinct groups of people as an abstract notion (so a "specific group of mon
                          passive="PRS11207Ewostateans"/>
 ```
 Members of the group should have a relation saws:isMemberOf linking to the group record. This is valid for example for monks belonging to the orders of Takla Hāymānot, Sāmuʾel of Waldəbbā or ʾEwosṭātewos.
+In a similar way, various bodies of military regiments are also be represented as
+<personGrp>
+     <persName xml:lang="gez" xml:id="n1">ቊርባን፡</persName>
+  <persName xml:lang="gez" corresp="#n1" type="normalized">Qʷurbān</persName>
+                    
+                    
+                    <occupation type="military">guarding the king</occupation>
+                   <floruit notBefore="1563" notAfter="1597">They were a distinct household troops of King 
+                  <persName ref="Śarḍa Dǝngǝl">Śarḍa Dǝngǝl</persName>.</floruit>
+               
+                 
+                    <floruit/>
+                </personGrp>
+                <listRelation>
+                    <relation name="lawd:hasAttestation"
+                        active="PRS11801Qurban"
+                        passive="LIT3951ChronSusenyos"/>
+                </listRelation>
+            </listPerson>
+         
+     
+
+
+                
 
 [guidelines](guidelines)
