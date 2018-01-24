@@ -189,13 +189,12 @@ Each relationship should be listed separately in a `relation`, even if the same 
 `@passive` should contain the ids of the related works, people, places, separated by a space
 `@mutual` can be used for any participant into a relation
 
-    <listBibl type="relations">
-      <bibl></bibl>
+    <listRelation>
       <relation name="syriaca:share-a-title" mutual="LIT1001Homili LIT1002title">
             <desc>It is always a nice idea to provide a description of this relations with a sentence or two.         
             </desc>
       </relation>
-    </listBibl>
+    </listRelation>
 
 The relationship between a work and its subject is expressed in the person record:
 
