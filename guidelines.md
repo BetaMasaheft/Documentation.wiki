@@ -631,18 +631,17 @@ If you want to specify within the file a relation between a bibliographic entry 
 
 
 ##### Relations
-Relations can be listed as well for manuscript in a specific `listBibl[@type='relations']`. This will contain relation element with `@name` taken from a subset of SAWS ontology.
+Relations can be listed as well for manuscript in a specific `listRelation`. This will contain relation element with `@name` taken from a subset of SAWS and other ontologies. The values are in the work in progress schema and can be updated.
 
 Within a `msItem` such relations and a description of them should be given within the element `filiation`
 
 ````xml
 <filiation> This text describes in general the relations to other surviving manuscripts
-<listBibl type="relations">
-    <bibl></bibl>
+<listRelation>
     <relation name="saws:isRelatedTo" active="ESam002" passive="ESam003">
          <desc>It is always a nice idea to provide a description of this relations with a sentence or two.</desc>
     </relation>
-</listBibl>
+</listRelation>
 </filiation>
 ````
 This relations can be much more precise than a simple list of ref elements stating similarity, and this is therefore the recommended way to encode similar manuscripts. multiple relations can be stated if needed, for example if a manuscript A is a copy from two different manuscripts B and C of which one is certainly a translation from a coptic manuscript D, one might have a relation between A and B, A and C, C and D. or parts.
