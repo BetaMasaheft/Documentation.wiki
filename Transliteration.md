@@ -110,6 +110,11 @@ The words listed below should be transliterated as follows, according to the Tra
 
 For other words which raise questions, please open individual issues.
 
+### Capitalisation
+
+In transliterated titles (whether the title of the work record or the title of a manuscript containing the work), the first word and all proper names should be spelled with a capital, so for example Wəddāse ʾAmlāk.
+
+Please open individual issues for particular cases that need discussing.
 
 ### Standardisation of transcription from Encyclopaedia Aethiopica
 
