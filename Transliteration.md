@@ -95,7 +95,7 @@ The words listed below should be transliterated as follows, according to the Tra
 * እንድርያስ፡ | ʾƎndrǝyās (three consonants are accepted since the first and the last are sonorant, not ʾƎndǝryās)
 * በእንተ፡ | baʾǝnta (not ba-ʾǝnta)
 * ባሕቱ፡ | bāḥǝttu (not bāḥtu)
-* ግዕዝ፡ | gǝʿz (not gǝʿǝz)
+* ግዕዝ፡ | gǝʿz (not gǝʿǝz) [but this needs further discussion]
 * ላዕለ፡ | lāʿla (not lāʿǝla)
 * ካዕበ፡ | kāʿǝba (not kāʿba)
 * ምዕራፍ፡ | mǝʿrāf (not mǝʿǝrāf)
@@ -108,7 +108,7 @@ The words listed below should be transliterated as follows, according to the Tra
 * ተአምር፡ | taʾammǝr (not taʾamǝr, taʾāmmǝr, or taʾāmǝr)
 * ያዕቆብ፡ | Yāʿqob (not Yāʿǝqob)
 
-For other words which raise questions, please open individual issues.
+For other cases which raise questions, please open individual issues.
 
 ### Capitalisation
 
