@@ -1,13 +1,11 @@
 - next release: 2.5
-- Freeze starts: Monday **15 January 2018 at 12.00**
+- Freeze starts: Monday **5 February 2018 at 12.00**
 - Apps down: Monday Afternoon and Tuesday Morning.
-- Official Release date: (after testing complete): **18 January 2018**.
+- Official Release date: (after testing complete): **9 February 2018**.
 
 ***
 
 ## notes for the process
-
-upgrade to exist 3.6.1 following new upgrade guidelines on the exist website
 
 The release of the new Dillmann app version must recover DATA an new-id.xml FROM the current online version on data freeze. 
 
