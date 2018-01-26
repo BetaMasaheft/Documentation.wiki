@@ -39,7 +39,7 @@ The release of the new Dillmann app version must recover DATA an new-id.xml FROM
 - in templates/edit.html now jquery is imported (allows the keyboard to display at the centre of the text area
 - Andreas does not receive any notification from the app upon his request
 - log.xqm modified to produce a new log file each day. **guest actions not to be logged anymore**
-- attestations.js changed to search with or without ፡ in BM. ተውሳክ and ተውሳክ፡ so that also ተውሳክ ፡ will be found
+- REVERTED: attestations.js changed to search with or without ፡ in BM. ተውሳክ and ተውሳክ፡ so that also ተውሳክ ፡ will be found **THIS CHANGE CAUSED REST.xql in bm to hang on forever leaving at each access to a lexicon page a db process running**
 
 ## release notes BM
 [release 2.5 milestone](https://github.com/BetaMasaheft/Documentation/milestone/12)
