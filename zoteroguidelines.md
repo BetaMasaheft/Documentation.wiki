@@ -18,7 +18,7 @@ c) The following punctuation should be used in titles:
 - If more subtitles are present, they should be divided by a comma and capitalized.
 - Use a full stop between titles in different languages in publications with a double title.
 e.g.:
-Raineri, O. 1996. _Santi e guerrieri a cavallo: Tele etiopiche, Tele di Qēs Adamu Tesfaw. Warrios Saints on Horseback: Ethiopian Paintings, Paintings by Qēs Adamu Tesfaw_ (Clusone: Ferrari Edizioni, 1996)
+Raineri, O. 1996. _Santi e guerrieri a cavallo: Tele etiopiche, Tele di Qēs Adamu Tesfaw. Warriors Saints on Horseback: Ethiopian Paintings, Paintings by Qēs Adamu Tesfaw_ (Clusone: Ferrari Edizioni, 1996)
 
 d) For titles in Ethiopic provide the original in fidäl, the scientific transcription in brackets and the translation into English.
 
