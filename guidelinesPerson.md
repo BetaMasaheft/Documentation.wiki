@@ -106,7 +106,15 @@ Note that it is not necessary to create a record if there is not enough informat
 * other
 you can also use multiple `occupation` elements and add @from and @to attributes to assign the occupation to a period. Also only one of the two is ok.
 The use of `<occupation type="academic">` should be restricted to scholars involved in the study of Ethiopian manuscripts. All persons whose records contain `<occupation type="academic">` are displayed on the homepage.
+Try to limit the use of `<occupation>` to actual occupations. If you are unsure about whether some information on a person should be added in `<occupation>`, open a new issue. "Angel", for instance, is not an occupation, but can be added to the record as a keyword:
 
+```xml
+<textClass>
+<keywords>
+<term key="angel"/>
+</keywords>
+</textClass>
+```
 also for `faith`you will find a list of values for `@type`
 * EOTC
 * Christianity
