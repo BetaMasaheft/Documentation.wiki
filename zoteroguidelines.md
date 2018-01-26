@@ -4,10 +4,23 @@ When adding titles to the EthioStudies Group bibliography please make sure you f
 
 1. Make sure that the entry is not there already. And make sure that you choose the correct publication type (Journal article, Encyclopedia article, etc.). For papers in Conference proceedings - use "Book section" in Zotero, do not use "Conference paper" as the publication type as then you cannot enter series number and some other things in the mask.
 
-2. The titles must be quoted in full (not abbreviated), in the way they appear on the frontispiece. All diacritics must be preserved. If the title is in UPPER CASE, then copy it capitalising only the first letter of the first word, proper names, language names (even if adjectives), nationalities, first letters of alternative or sub-titles. If the title is not in upper case follow the capitalisation as it appears on the book cover. 
-a) For titles in Ethiopic provide the original in fidäl AND the scientific transcription in brackets. 
-b) For titles in other scripts other than Ethiopic, provide the scientific transcription only.
-c) Journal names are quoted using only the 'main' name, i.e. Aethiopica, not Aethiopica. International Journal of Ethiopian and Eritrean Studies. 
+2. The titles must be quoted in full (not abbreviated), in the way they appear on the frontispiece. All diacritics must be preserved. 
+NOTES.
+a) Titles in English should use maximal capitalization (i.e. capitalize every words apart from articles and conjunctions), unless the title is not originally in upper case, then follow the capitalization as it appears on the book cover. Titles in languages other than English should use minimal capitalization (i.e. capitalize only the words which must be capitalized according to the rules of the language in question, e.g. nouns in German).
+b) The first word of subtitles should always be capitalized.
+c) The following punctuation should be used in titles:
+- The punctuation of the original title must be preserved.
+- A colon (:) should be used between the main title and a subtitle.
+- If more subtitles are present, they should be divided by a comma and capitalized.
+- Use a full stop between titles in different languages in publications with a double title.
+e.g.:
+Raineri, O. 1996. _Santi e guerrieri a cavallo: Tele etiopiche, Tele di Qēs Adamu Tesfaw. Warrios Saints on Horseback: Ethiopian Paintings, Paintings by Qēs Adamu Tesfaw_ (Clusone: Ferrari Edizioni, 1996)
+
+d) For titles in Ethiopic provide the original in fidäl, the scientific transcription in brackets and the translation into English.
+e) For titles in scripts other than Ethiopic (Arabic, Cyrillic, etc.), provide the scientific transcription and translation only (i.e. not the title in the original script).
+f) A translation in English is necessary for titles in any language apart from the three in which Aethiopica accepts publications (Italian, French and German).
+g) Pay attention not to incorporate in the title elements that do not belong to it, e.g. information such as ‘edited and translated by’.
+h) Journal names are quoted using only the 'main' name, i.e. Aethiopica, not Aethiopica. International Journal of Ethiopian and Eritrean Studies. 
 
 3. The names of all authors, editors and translators must be provided - in full and as they appear on the book. Make sure that you enter editors as editors and authors as authors, not e.g. editors as authors in the mask. 
 
