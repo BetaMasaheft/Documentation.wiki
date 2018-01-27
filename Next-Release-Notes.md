@@ -7,7 +7,9 @@
 
 ## notes for the process
 
-The release of the new Dillmann app version must recover DATA an new-id.xml FROM the current online version on data freeze. 
+- **ACHTUNG!** NGINX needs to be updated to redirect http://betamasaheft.eu/rdf to http://betamasaheft.aai.uni-hamburg.de:8080/exist/rest/rdf/
+
+- The release of the new Dillmann app version must recover DATA an new-id.xml FROM the current online version on data freeze. 
 
 ## previous BM releases
 - [notes for 2.2](https://github.com/BetaMasaheft/BetMas/commit/55eb31f56acebc25cecad6e7e99bf59d783ccc5b)
