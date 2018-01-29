@@ -88,3 +88,4 @@
 - some xslt modules in exist 3.6.1 had to be modified to contain a xhtml namespace declaraion
 - gitsync.xqm now validates to the schema directly on github. the schema hook is on only to keep the schema there for documentation purposes
 - added RDF data and SPARQL querying support via https://github.com/ljo/exist-sparql and interface, see issue https://github.com/BetaMasaheft/Documentation/issues/675
+- updated titles.xql and coordinates.xql not to use the xqjson module
