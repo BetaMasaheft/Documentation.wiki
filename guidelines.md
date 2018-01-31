@@ -187,9 +187,10 @@ When adding records to the Zotero Group Library, please follow the principles [a
     
 <locus from=“5ra" to="43vb"/>
 
-When a line number is given, use simply
+When a line number is given, use:
 
-`<locus from="1v" to="2ra">the text begins on 1v in line 1 and ends on 2ra in line 6</locus>`
+- in case of an exact locus, line indicated by @n: `<locus target="#1v" n="1"/>`
+- in case of a range, lines indicated as a content  : `<locus from="1v" to="2ra">the text begins on 1v in line 1 and ends on 2ra in line 6</locus>` OR with two `<locus>` elements: `<locus from="134rb" n="11"/> <locus to="135ra" n="28"/>`
 
  A list of individual references at page level (without line indication) can be given in a single `layout` with a `@target`
 
