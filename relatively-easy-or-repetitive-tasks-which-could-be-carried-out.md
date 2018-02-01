@@ -1,4 +1,3 @@
-- [add manifest link to Vatican manuscripts](https://github.com/BetaMasaheft/Documentation/issues/745)
 - [Add settlement wikidata to all insitutions where possible](https://github.com/BetaMasaheft/Documentation/issues/746)
 - [make sure all catalogues (see massimo presentation handout and above Menestrel) have a zotero record](https://github.com/BetaMasaheft/Documentation/issues/747)
 - [fix div nesting in Dillmann lemmas](https://github.com/BetaMasaheft/Documentation/wiki/task4)
