@@ -90,3 +90,5 @@
 - added RDF data and SPARQL querying support via https://github.com/ljo/exist-sparql and interface, see issue https://github.com/BetaMasaheft/Documentation/issues/675
 - updated titles.xql and coordinates.xql not to use the xqjson module
 - added pelagios logo in footer
+- places.xql module updated to render TimeSpan with begin and end, not just TimeStamp with when.
+- rest.xql api:search updated with a new parameter homophones with a boolean value to avoid passing the query string to all:substitutions
