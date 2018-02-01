@@ -1,9 +1,9 @@
-- add manifest link to Vatican manuscripts [from here](http://digi.vatlib.it/search?k_f=0&k_v=Etiopic&f[]=f%3Amss) where missing 
-- Add settlement wikidata to all insitutions where possible
-- make sure all catalogues (see massimo presentation handout and above Menestrel) have a zotero record [list of catalogues](https://github.com/BetaMasaheft/Manuscripts/wiki/List-of-manuscripts) and Massimo handout
+- [add manifest link to Vatican manuscripts](https://github.com/BetaMasaheft/Documentation/issues/745)
+- [Add settlement wikidata to all insitutions where possible](https://github.com/BetaMasaheft/Documentation/issues/746)
+- [make sure all catalogues (see massimo presentation handout and above Menestrel) have a zotero record](https://github.com/BetaMasaheft/Documentation/issues/747)
 - [fix div nesting in Dillmann lemmas](https://github.com/BetaMasaheft/Documentation/wiki/task4)
 - [add root to Dillmann lemmas](https://github.com/BetaMasaheft/Dillmann/issues/142)
-- add wikidata item ids to places, especially those which are commonly referred to but are out of scope for the ethiopic gazetter
-- add coordinates in wikidata for places in ethiopia
-- add Wikidata ids to people who are in VIAF (start from kings/rulers, search VIAF or Wikidata, add the id)
-- go through Alessandro bibliogrpahic echantillons to update the EthioStudies group
+- [add wikidata item ids to places](https://github.com/BetaMasaheft/Documentation/issues/748)
+- [add coordinates in wikidata for places in ethiopia](https://github.com/BetaMasaheft/Documentation/issues/749)
+- [add Wikidata ids to people who are in VIAF](https://github.com/BetaMasaheft/Documentation/issues/750) 
+- [go through Alessandro bibliogrpahic echantillons](https://github.com/BetaMasaheft/Documentation/issues/751)
