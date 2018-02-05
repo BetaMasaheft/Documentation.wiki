@@ -99,4 +99,9 @@ location /rest/ {
 location /rdf/ {
             proxy_pass http://localhost:8080/exist/rest/rdf/;
         }
--removed from nginx locations all proxy_cache off; statements
+- removed from nginx locations all proxy_cache off; statements
+- testing the package for point 7 of the release process, after extracting the data collection, from local version I had to
+    - remove timeline.xql and timeline.html
+    - remove xqjson module from exist and remove last remaining call to it from annotations.xql 
+    - update view.xql not to import timeline.xql
+    - rebuild with ant
