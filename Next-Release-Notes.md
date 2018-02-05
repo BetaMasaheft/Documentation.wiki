@@ -7,6 +7,7 @@
 
 ## notes for the process
 
+- restore rdf from local backup
 - The release of the new Dillmann app version must recover DATA an new-id.xml FROM the current online version on data freeze. 
 
 ## previous BM releases
