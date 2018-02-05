@@ -20,7 +20,7 @@ The apps can be packaged in two ways
 
 2. If the release includes an upgrade of exist-db to a new stable version, this will require probably one extra day and will begin on Thursday at noon, rather than Friday.
 
-1. Thoroughly test the new app with the latest data, download it, remove it and reload it in the local version before closing the new candidate release. on release of 2.3. this encountered a problem with the creation of the .xar package which cannot actually be added or removed. 
+1. Thoroughly test the new app with the latest data, download it, remove it and reload it in the local version before closing the new candidate release.
 
 2. This version is then uploaded in place of the previous version of the app on the server
     1. save the current online version in the app backups
