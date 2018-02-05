@@ -93,3 +93,11 @@
 - places.xql module updated to render TimeSpan with begin and end, not just TimeStamp with when.
 - rest.xql api:search updated with a new parameter homophones with a boolean value to avoid passing the query string to all:substitutions
 - a new module has been added to allow printing to a pdf multiple entries from list views. the pagination includes a button, which calls a js script opening the module and passing to it the ids as parameters. printSelection.xql then uses the templates of Aethiopica and the structure of the bm export to print results to one pdf with a table of contents
+- added to nginx.conf 
+location /rest/ {
+            proxy_pass http://localhost:8080/exist/rest/apps/;
+        }
+location /rdf/ {
+            proxy_pass http://localhost:8080/exist/rest/rdf/;
+        }
+-removed from nginx locations all proxy_cache off; statements
