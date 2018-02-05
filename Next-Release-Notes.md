@@ -7,8 +7,6 @@
 
 ## notes for the process
 
-- **ACHTUNG!** NGINX needs to be updated to redirect http://betamasaheft.eu/rdf to http://betamasaheft.aai.uni-hamburg.de:8080/exist/rest/rdf/
-
 - The release of the new Dillmann app version must recover DATA an new-id.xml FROM the current online version on data freeze. 
 
 ## previous BM releases
