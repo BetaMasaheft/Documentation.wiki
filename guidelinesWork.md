@@ -147,6 +147,8 @@ We use `<witness>` for those manuscripts which are **actually used** for the edi
 `listWit`s can be nested if needed for example to group them in families. Each `witness` will have to take a `@corresp` pointing to the manuscript `@xml:id`. If the manuscript is in beta mesaheft catalogue that is enough.
 If the manuscript is into an external catalogue, than use @type='external' as in listBibl[type='mss'] in the manuscript entity. You can use `@cert` to specify a degree of certainty regarding the manuscript you are listing. Please, note that each witness element can take a fully marked up description in relation to the text.
 
+As information provided by the catalogues we are working with should not be lost, whenever a catalogue description contains references to other manuscripts containing the same work, mini ms records containing the work ID should be created for those manuscripts. This assures that all the manuscripts containing the same work can be retrieved by the app while reserving `listWit` in the work records mainly for the manuscripts used for the edition.
+
 ***
 ## Bibliography
 At the moment there are no text to be entered. However there will be. The body of the Work entity will contain a series of `div`s for marked up text
