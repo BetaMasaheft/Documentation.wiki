@@ -106,3 +106,4 @@ location /rdf/ {
     - update view.xql not to import timeline.xql
     - rebuild with ant
 - loaded first bunch of transformed rdf to rdf collection in db and indexed.
+- removed further calls to xqjson from modules
