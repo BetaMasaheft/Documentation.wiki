@@ -213,7 +213,7 @@ You now have exist running, it just lacks the apps!
 
 * open package manager in dashboard (it might take sometime the first time)
 * import packages
-    * [xqjson](http://exist-db.org/exist/apps/public-repo/packages/xqjson.html) (version 0.1.6)
+    * [exist-sparql](https://github.com/ljo/exist-sparql)
     * [expath](http://exist-db.org/exist/apps/public-repo/packages/expath-crypto-exist-lib.html?eXist-db-min-version=2.3.0)
 * create new admin account (if not Pietro, you will need to change password where used)
 * open eXide and the eXide app, modify configuration.xml to disallow any other user from running code there
