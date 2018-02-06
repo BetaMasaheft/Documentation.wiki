@@ -107,3 +107,4 @@ location /rdf/ {
     - rebuild with ant
 - loaded first bunch of transformed rdf to rdf collection in db and indexed.
 - removed further calls to xqjson from modules
+- the package tested locally and installed successfully got stuck on the server on upload through package manager. second attempt made without data and without timeline
