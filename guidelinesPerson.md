@@ -214,7 +214,7 @@ In a similar way, various bodies of military regiments are also be represented a
                     
                     
                     <occupation type="military">guarding the king</occupation>
-                   <floruit notBefore="1563" notAfter="1597">They were a distinct household troops of King 
+                   <floruit notBefore="1563" notAfter="1607">They were a distinct household troops of King 
                   <persName ref="Śarḍa Dǝngǝl">Śarḍa Dǝngǝl</persName>.</floruit>
                
                  
