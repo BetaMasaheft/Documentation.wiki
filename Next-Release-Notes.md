@@ -46,3 +46,4 @@
 - updated config.xql, apprest.xql, tei2fo.xql and item.xql with newly assigned DOI for Beta Masaheft
 - updated and validated institutions-geojson.js
 - reverted changes to gitsync.xql which did not allow it to save the rdf. the message in the hook is wrong, but the function works
+- added sparqlRest.xql module with call that retrives the versions given a version or the main entry and return the text
