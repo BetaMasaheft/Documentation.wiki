@@ -45,3 +45,4 @@
 [release 2.6 milestone](https://github.com/BetaMasaheft/Documentation/milestone/13)
 - updated config.xql, apprest.xql, tei2fo.xql and item.xql with newly assigned DOI for Beta Masaheft
 - updated and validated institutions-geojson.js
+- reverted changes to gitsync.xql which did not allow it to save the rdf. the message in the hook is wrong, but the function works
