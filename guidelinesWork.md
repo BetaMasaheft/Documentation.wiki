@@ -225,6 +225,9 @@ you can use many of this and also have different types for one work. If you come
 
 You might need to express concept which need more than one relation. For example if Person A is author of a translation B of a work C in arabic, you will need a relation of authorship between A and B (A isAuthorOf B) and the relation stating the fact that B is a translation of C (B isLooseTranslationOf C). If a digital edition of the translated work exists, please use that as a value in the relation. If no such edition exist you might point to the id of the title in the language of the original.
 
+*** 
+## Versions
+If you have multiple recensions/version of a text, these can be linked with a relation with `@name='saws:isVersionOf'` this will be used to pick up these in the text view. the same parallel content in the different versions should have the same xml:id and there should always be a @resp in the div[@type='edition'] with either the initial of the editor or the pointer to the xml:id of the bibl element which has a pointer to the edition.
 
 ***
 ## Dates
