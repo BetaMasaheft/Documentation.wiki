@@ -47,3 +47,5 @@
 - updated and validated institutions-geojson.js
 - reverted changes to gitsync.xql which did not allow it to save the rdf. the message in the hook is wrong, but the function works
 - added sparqlRest.xql module with call that retrives the versions given a version or the main entry and return the text
+- the divEdition.xsl has been modified to have also this button version. Clicking this will send a call to a new module sparqlRest.xql taking the id and the xml:id of the chapter and returning the results of a sparql query to the data returning a union of the version of the current id and the texts it is a version of. this guarantees that both calling it from the main record or from a version all releted texts are returned. versions.js than takes this input and produces a div for each version with its title, references and source.
+- the functions getting the names or the initial of the editors have been scorporated into a module editors.xqm called by modules using one of those functions
