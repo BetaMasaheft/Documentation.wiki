@@ -52,3 +52,4 @@
 - the function getting the table of values and ids from wikidata has been scorporated into a module wikitable.xqm called by modules using this function
 - created index.js and split functions app:count, app:latest, app:academics, responsible for the ages it took to load the page, into rest functions in rest.xql leaving the html to the new js module.
 - modified style.css to enlarge logos in footer, restiled nav:footer
+- added range indexes on ref@corresp, ref@target, relation@mutual 
