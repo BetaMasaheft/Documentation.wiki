@@ -56,3 +56,4 @@
 - removed calls to item:sameRole from the item:persSameRole function
 - limited the lookup for secondary relations in api:relNodes. only secondary relations with less than 10 connected id will be shown and also the institutions relations are omitted.
 - modified api:role (/BetMas/api/hasrole/{$role}) because some values in the new datasets where making those calls impossible: [. != 'PRS0476IHA'][. != 'PRS0204IHA']. I have asked Michele Petrone if it is really possible that they have both donated 1774 manuscripts. I hope not and there is then a problem in the IHA transformation
+- samerole.js is now used by analytic item view to process in two steps requests for other people with the same role and for where this is stated
