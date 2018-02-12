@@ -53,3 +53,5 @@
 - created index.js and split functions app:count, app:latest, app:academics, responsible for the ages it took to load the page, into rest functions in rest.xql leaving the html to the new js module.
 - modified style.css to enlarge logos in footer, restiled nav:footer
 - added range indexes on ref@corresp, ref@target, relation@mutual 
+- removed calls to item:sameRole from the item:persSameRole function
+- limited the lookup for secondary relations in api:relNodes. only secondary relations with less than 10 connected id will be shown and also the institutions relations are omitted.
