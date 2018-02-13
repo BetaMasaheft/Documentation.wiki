@@ -59,3 +59,4 @@
 - samerole.js is now used by analytic item view to process in two steps requests for other people with the same role and for where this is stated
 - also personswithrole.js has been updated to use the same logic and return quicker a list with hits and then allow the user to query for the ones he is interested in.
 - rest.xql has now a new query to return only the items of which a person is declared having a role
+- updated apidoc.html
