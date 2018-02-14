@@ -1538,7 +1538,7 @@ You might have to encode excerpts or text. Please see BLorient719.xml for an exa
 |unclear letters or words|`unclear`||word/letter?|
 |undeciphrable words|`orig`||text grey|
 |Words or lines skipped in omitted by the editor in transcription|`gap[@reason='omitted']`||.....|
-|ellipsis of words by author scribe|`gap[@reason='ellipsis']`||(...)|
+|Text omitted from the edition by the editor, for whatever reason (brevity, context, language, etc.)|`gap[@reason='ellipsis']`||(...)|
 |Lost text |`gap[@reason='lost']`|used to indicate a material loss or a portion of text that is to be hypothesized for material reasons ("it was there!"), but which is lost for loss of the material|[- ca. @quantity @unit -]|
 |text supplied by editor|`supplied[@reason='lost']`|are used to indicate some portions of text that were restored on the basis of philological and textual considerations|[the supplied text]|
 |text supplied by editor|`supplied[@reason='omitted']`|are used to indicate some portions of text that were integrated on the basis of philological and textual considerations|&lt;the supplied text&gt;|
