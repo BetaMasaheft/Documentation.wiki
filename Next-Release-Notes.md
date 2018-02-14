@@ -62,3 +62,4 @@
 - updated apidoc.html
 - three new functions in resources.xql support search of the binding descriptions which is displayed by bindings.html and redirected to from the /bindings url by the controller
 - sparql.html now uses it own template loading d3sparql.js for the visualization of the results, which are now taken from an handmade json serialization of the SPARQL XML results
+- huge timeline and huge relation graphs have been killed. both the html and the module have been removed
