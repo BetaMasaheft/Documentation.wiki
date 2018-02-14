@@ -61,3 +61,4 @@
 - rest.xql has now a new query to return only the items of which a person is declared having a role
 - updated apidoc.html
 - three new functions in resources.xql support search of the binding descriptions which is displayed by bindings.html and redirected to from the /bindings url by the controller
+- sparql.html now uses it own template loading d3sparql.js for the visualization of the results, which are now taken from an handmade json serialization of the SPARQL XML results
