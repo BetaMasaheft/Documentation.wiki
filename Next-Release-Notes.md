@@ -68,3 +68,4 @@
 - I fixed my stupidity in titles.js, where I was sending a call to the api for each element, even if this was there 200 times = 200calls. now the script first builds a list of ids and then runs the call once for each distinct id and updates all the matching elements
 - updated collection.xconf to have xs:date typed indexes also on origDate, birth, death and floruit, which had no such index.
 - added facets to some selectors using range:index-keys-for-field but this returns a total of documents FOR THE WHOLE DATA, not just for the current selection of data.
+- updated as.html with facets
