@@ -1591,3 +1591,25 @@ To separate different types of apparatus notes, use the attribute type.
 ## Transliteration Principles
 
 For an overview of transliteration principles, please see: [Transliteration Principles]  https://github.com/BetaMasaheft/Documentation/wiki/Transliteration.
+
+## summary on the use of @ref and @corresp
+internal references
+- `<ref target="#q12"> `
+- `<ref type="quire" corresp="#q12"> `
+- `@corresp="#id"` (# is the id anchor) points always to a @xml:id WITHIN THE DOCUMENT
+
+otherwise if `@corresp` is used to point to an element inside another document with an id, as for witness and div in a work record, then it does not need an initial #
+
+| element        | @ref           | @corresp  
+| -------------  |-------------| -----|
+|ref               || X|
+|witness       | | X|
+|div              |  |X|
+|title             | X ||
+|persName  | X||
+|placeName | X ||
+|origPlace    | X ||
+|repository   | X ||
+|country       | X ||
+|settlement  | X ||
+|region         | X ||
