@@ -70,3 +70,4 @@
 - added facets to some selectors using range:index-keys-for-field but this returns a total of documents FOR THE WHOLE DATA, not just for the current selection of data.
 - updated as.html with facets
 - collation.xsl updated to test for cases where there is an even number of leaves and an odd number of stubs, which is impossible. collation1.xsl updated to deal with more than 2 added leaves.
+- new script hypothesis.js with script updated from the ETT work of last year to send a call to the hypothes.is api. modified also item.xqm for the button and apprest.xqm for the reference to the script
