@@ -376,4 +376,3 @@ The model file for a Narrative Unit is much simpler. Just assign a title to your
 
 Narrative units can also be created for text portions (paragraphs, chapters, miracles, etc.) which are extant as different versions in multiple recensions of the same work or even in different works. Creating these narrative units allows displaying in the app all the existing interrelated version of that text.
 See, e.g., NAR0013pelican, i.e., the chapter on the pelican in the Physiologus. Once a single narrative unit ID is provided as `div[@corresp]` in correspondence of the text edition in the Work records of the different recensions (e.g., `<div type="textpart" subtype="chapter" xml:id="ch4" n="4"  corresp="NAR0013pelican">`), all the existing versions of that narrative unit will be visualized in the app by clicking the Versions button in the Text page of the work record.
-The same can also be done for th
