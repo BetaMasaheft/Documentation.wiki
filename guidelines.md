@@ -779,7 +779,7 @@ Into `supportDesc` a series of information about the material support are given.
 In `material/@key` enter the a value from the Writing Material taxonomy proposed from the schema. oXygen should prompt the values from the schema.
 
 
-`extent` contains information about the global dimensions of the object
+`extent` contains information about the global dimensions of the object. "Outer" indicates the external dimensions, including the board, the cover, and the spine. "Leaf" indicates the size of the leaf.
 ```xml
 <extent>
   <measure unit="leaf">183</measure>
