@@ -227,7 +227,7 @@ You might need to express concept which need more than one relation. For example
 
 *** 
 ## Versions
-If you have multiple recensions/version of a text, these can be linked with a relation with `@name='saws:isVersionOf'` this will be used to pick up these in the text view. the same parallel content in the different versions should have the same xml:id and there should always be a @resp in the div[@type='edition'] with either the initial of the editor or the pointer to the xml:id of the bibl element which has a pointer to the edition.
+If you have multiple recensions/version of a text, these can be linked with a relation with `@name='saws:isVersionOf'` this will be used to pick up these in the text view. The same parallel content in the different versions should have the same @corresp to a NAR unit and there should always be a @resp in the div[@type='edition'] containing this text part with multiple versions with either the initials of the editor or the pointer to the xml:id of the bibl element which has a pointer to the edition.
 
 ***
 ## Dates
