@@ -790,6 +790,10 @@ In `material/@key` enter the a value from the Writing Material taxonomy proposed
       <width>270</width>
       <depth>115</depth>
   </dimensions>
+  <dimensions type="leaf" unit="mm">
+      <height>365</height>
+      <width>265</width>
+  </dimensions>
 </extent>
 ```
 Measurements in `dimensions` should always be given in millimiters.
