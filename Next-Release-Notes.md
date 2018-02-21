@@ -75,3 +75,4 @@
 - collation.xsl updated to test for cases where there is an even number of leaves and an odd number of stubs, which is impossible. collation1.xsl updated to deal with more than 2 added leaves.
 - new script hypothesis.js with script updated from the ETT work of last year to send a call to the hypothes.is api. modified also item.xqm for the button and apprest.xqm for the reference to the script
 - apprest:relentitiestable modified to print a http link instead of a bm link. additional functoin apprest:decidelink added
+- text.xsl, divEdition.xsl and versions.js, as well as style.css updated for parallel version
