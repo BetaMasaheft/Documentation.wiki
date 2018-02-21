@@ -44,6 +44,7 @@
 - notifications have been restricted to system admin on insistent request by the editors not to be bothered with messages they do not even have to read.
 - app.xql, edit.xql, save-new-entry.xql, delete.xql, delete-confirmation.xql, diff.js all updated to notify the editors only on the will of the contributor. delete.js has also been created to react on the delete confirmation.
 - latestchanges.html updated to list changes and allow to filter by type
+- save-new-entry has been edited as it was sending to the log function a parameter with the wrong id.
 
 ## release notes BM
 [release 2.6 milestone](https://github.com/BetaMasaheft/Documentation/milestone/13)
