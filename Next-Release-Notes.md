@@ -81,3 +81,5 @@
 - added in authority-files subfolder interpretation for seg/@ana values from EMA
 - added in collection.xconf range indexes for seg/@ana, item/@xml:id, full text on seg and ignor seg inline (for q index)
 - added sample bnfet152 file 
+- added values for type to title from EMA
+- added values for note/@type from EMA
