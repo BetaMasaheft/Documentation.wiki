@@ -77,6 +77,7 @@
 - apprest:relentitiestable modified to print a http link instead of a bm link. additional functoin apprest:decidelink added
 - text.xsl, divEdition.xsl and versions.js, as well as style.css updated for parallel version
 - added corpora folder to data for EMA cooperation
-- added in resources.xqm lists:listadditions(), lists:addRes() and updated additions.html
+- added in resources.xqm lists:listadditions(), lists:addRes(), lists:additionsform() and updated additions.html
 - added in authority-files subfolder interpretation for seg/@ana values from EMA
-- added in collection.xconf range indexes for seg/@ana, item/@xml:id
+- added in collection.xconf range indexes for seg/@ana, item/@xml:id, full text on seg and ignor seg inline (for q index)
+- added sample bnfet152 file 
