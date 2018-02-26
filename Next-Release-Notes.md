@@ -83,3 +83,4 @@
 - added sample bnfet152 file 
 - added values for type to title from EMA
 - added values for note/@type from EMA
+- item.xql modified for corpus view (/corpus)
