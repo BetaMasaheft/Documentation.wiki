@@ -84,3 +84,8 @@
 - added values for type to title from EMA
 - added values for note/@type from EMA
 - item.xql modified for corpus view (/corpus)
+- a new button show attestations has been added to all main xslt templates
+- clicking the above mentioned button loads all attestations from a new function stored in rest.xql which uses whatpointshere functions and prints out several informations as requested from Wion, Valieva and Karlsson
+- allattestations.js is the script responsable for the output
+- styles have been updated
+- the new view for corpus implements now a colouring function for seg with @ana as in Wion presentation
