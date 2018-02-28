@@ -129,6 +129,7 @@ Please specify the `@type` for each reference. The values of type are
    * pers
    * group
    * deco
+   * authFile
 
 To link to a manuscript in vHMML, please, use the provided permalink in the metadata.
 
