@@ -89,3 +89,4 @@
 - allattestations.js is the script responsable for the output
 - styles have been updated
 - the new view for corpus implements now a colouring function for seg with @ana as in Wion presentation
+- added rest function to call parallel diplomatique segments
