@@ -92,3 +92,4 @@
 - added rest function to call parallel diplomatique segments
 - new page diplomatique.html will show occurrences of a given type of seg/@ana for comparison
 - for the above functions app:interpretationSegments(), app:diplomatiqueforms(), app:diplomatiqueResults() have been added to app.xql 
+- added rule to schema discouraging the use of roleName outside of a persName
