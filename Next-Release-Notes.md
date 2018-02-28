@@ -90,3 +90,5 @@
 - styles have been updated
 - the new view for corpus implements now a colouring function for seg with @ana as in Wion presentation
 - added rest function to call parallel diplomatique segments
+- new page diplomatique.html will show occurrences of a given type of seg/@ana for comparison
+- for the above functions app:interpretationSegments(), app:diplomatiqueforms(), app:diplomatiqueResults() have been added to app.xql 
