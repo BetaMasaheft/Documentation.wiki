@@ -93,3 +93,6 @@
 - new page diplomatique.html will show occurrences of a given type of seg/@ana for comparison
 - for the above functions app:interpretationSegments(), app:diplomatiqueforms(), app:diplomatiqueResults() have been added to app.xql 
 - added rule to schema discouraging the use of roleName outside of a persName
+- added language filter to additions list view
+- added button to use sparqletable.xsl for the sparql results (OPTIONALS are apparently not handled by d3sparql.js)
+- updated the data2rdf to fix mistake in the transformation (P80_beginning instead of P80_end)
