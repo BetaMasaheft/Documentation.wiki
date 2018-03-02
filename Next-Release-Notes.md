@@ -96,3 +96,5 @@
 - added language filter to additions list view
 - added button to use sparqletable.xsl for the sparql results (OPTIONALS are apparently not handled by d3sparql.js)
 - updated the data2rdf to fix mistake in the transformation (P80_beginning instead of P80_end)
+- added 404 response to config.xql
+- modified data2rdf to provide better modeling with uris for every meaningful part
