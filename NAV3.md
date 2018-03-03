@@ -60,6 +60,46 @@ fall backs of filelook up do not work. probably due to externalization of proces
 * = ???
 
 ## Prerequisites
+Synthax du Codex ontology
+(issue 327)[#327] could be represented like this
+`````xml
+<listRelation>
+         <relation active="BDLaethe8#p3" name="SdC:constituteUnit" passive="BDLaethe8#UniCirc1"/>
+         <relation active="BDLaethe8#p3" name="SdC:undergoesTransformation" passive="BDLaethe8#tr1"/>
+         <relation active="BDLaethe8#p1" name="SdC:undergoesTransformation" passive="BDLaethe8#tr1"/>
+         <relation active="BDLaethe8#p2" name="SdC:undergoesTransformation" passive="BDLaethe8#tr1"/>
+         <relation active="BDLaethe8#tr1" name="SdC:hasTransformationModel" passive="SdC:A1"/>
+         <relation active="BDLaethe8#tr1" name="SdC:produces" passive="BDLaethe8#UniCirc2"/>
+         <relation active="BDLaethe8#UniCirc2" name="skos:exactMatch" passive="BDLaethe8"/>
+         
+      </listRelation>
+````
 
+which produces the following graph
+`````xml
+
+   <rdf:Description rdf:about="http://betamasaheft.eu/BDLaethe8/mspart/p3">
+      <SdC:constituteUnit rdf:resource="http://betamasaheft.eu/BDLaethe8/UniCirc/UniCirc1"/>
+   </rdf:Description>
+   <rdf:Description rdf:about="http://betamasaheft.eu/BDLaethe8/mspart/p3">
+      <SdC:undergoesTransformation rdf:resource="http://betamasaheft.eu/BDLaethe8/transformation/tr1"/>
+   </rdf:Description>
+   <rdf:Description rdf:about="http://betamasaheft.eu/BDLaethe8/mspart/p1">
+      <SdC:undergoesTransformation rdf:resource="http://betamasaheft.eu/BDLaethe8/transformation/tr1"/>
+   </rdf:Description>
+   <rdf:Description rdf:about="http://betamasaheft.eu/BDLaethe8/mspart/p2">
+      <SdC:undergoesTransformation rdf:resource="http://betamasaheft.eu/BDLaethe8/transformation/tr1"/>
+   </rdf:Description>
+   <rdf:Description rdf:about="http://betamasaheft.eu/BDLaethe8/transformation/tr1">
+      <SdC:hasTransformationModel rdf:resource="http://Synthax.du.Codex/ontology#A1"/>
+   </rdf:Description>
+   <rdf:Description rdf:about="http://betamasaheft.eu/BDLaethe8/transformation/tr1">
+      <SdC:produces rdf:resource="http://betamasaheft.eu/BDLaethe8/UniCirc/UniCirc2"/>
+   </rdf:Description>
+   <rdf:Description rdf:about="http://betamasaheft.eu/BDLaethe8/UniCirc/UniCirc2">
+      <skos:exactMatch rdf:resource="http://betamasaheft.eu/BDLaethe8"/>
+   </rdf:Description>
+`````
+which says that the three parts, but only to the part 3 is assigned also the status of Circulation Unit. Each part is by default in the UniProd class. all three parts have undergone a transformation which gets an id, this annotation is added to a class in the ontology and is said to produces a new Circulation unit, which also gets a new id and is declared to be what we have now by equating it to the current ms.
 
 [back to list](spec)
