@@ -73,7 +73,8 @@ Synthax du Codex ontology
          <relation active="BDLaethe8#UniCirc2" name="skos:exactMatch" passive="BDLaethe8"/>
          
       </listRelation>
-````
+`````
+
 
 which produces the following graph
 `````xml
@@ -100,6 +101,9 @@ which produces the following graph
       <skos:exactMatch rdf:resource="http://betamasaheft.eu/BDLaethe8"/>
    </rdf:Description>
 `````
+
 which says that the three parts, but only to the part 3 is assigned also the status of Circulation Unit. Each part is by default in the UniProd class. all three parts have undergone a transformation which gets an id, this annotation is added to a class in the ontology and is said to produces a new Circulation unit, which also gets a new id and is declared to be what we have now by equating it to the current ms.
+
+this is now correctly serialized as jsonld for d3.js usage and has been integrated in the analytic view, although labels do not yet work
 
 [back to list](spec)
