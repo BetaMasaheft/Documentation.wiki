@@ -780,7 +780,7 @@ Into `supportDesc` a series of information about the material support are given.
 In `material/@key` enter the a value from the Writing Material taxonomy proposed from the schema. oXygen should prompt the values from the schema.
 
 
-`extent` contains information about the global dimensions of the object. "Outer" indicates the external dimensions, including the board, the cover, and the spine. "Leaf" indicates the size of the leaf.
+`extent` contains information about the global dimensions of the object. "Outer" indicates the external dimensions, including the board, the cover, and the spine. "Leaf" indicates the size of the leaf. The leaf from which the measurements have been taken can be added in a `<note>`:
 ```xml
 <extent>
   <measure unit="leaf">183</measure>
@@ -791,10 +791,14 @@ In `material/@key` enter the a value from the Writing Material taxonomy proposed
       <width>270</width>
       <depth>115</depth>
   </dimensions>
-  <dimensions type="leaf" unit="mm">
+  <dimensions type="leaf" unit="mm" xml:id="leafdim">
       <height>365</height>
       <width>265</width>
   </dimensions>
+<note corresp="#leafdim">
+Data on leaves dimensions 
+taken from <locus target="#6r"/>.
+</note>
 </extent>
 ```
 Measurements in `dimensions` should always be given in millimiters.
@@ -946,6 +950,27 @@ or
          <locus from=“1r” to=“20v”>
          …
       </layout>
+
+The leaf from which the measurements have been taken can be indicated in a `<note>` inside `<layout>`:
+
+```xml
+  <layout columns="2" writtenLines="26">
+                           <locus from="119ra" to="132ra"/>
+                              <note corresp="#textarea #margin">Data on text area and margin dimensions taken from <locus
+                                 target="#119r"/>.</note>
+                           <dimensions unit="mm" xml:id="textarea">
+                              <height>145</height>
+                              <width>100</width>
+                           </dimensions>
+                           <dimensions type="margin" unit="mm" xml:id="margin">
+                              <dim type="top">15</dim>
+                              <dim type="bottom">30</dim>
+                              <dim type="right">20</dim>
+                              <dim type="left">5</dim>
+                              <dim type="intercolumn">10</dim>
+                           </dimensions>
+                        </layout>
+```
 
 * `@columns` contains the number of columns on a page.
 * `@writtenLines` contains the number of lines on a page.
