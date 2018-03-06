@@ -111,6 +111,37 @@ which says that the three parts, but only to the part 3 is assigned also the sta
 The case of BDLaethf11 and BDLaethf12 is also one where we should use this kind of relational encoding.
 also, both of them should be encoded with msPart, as they are not reconstructed manuscript at any stage, they represent the current Circulation Units.
 
+In this case some repetition is not necessary but I think useful, because the user could start from either of the entities.
+
+in BDLaethf11 one could add
+````xml
+<listRelation>
+            <relation active="BDLaethf11#UniCirc1" name="SdC:undergoesTransformation" passive="BDLaethf11#tr1"/>
+            <relation active="BDLaethf11#UniCirc1" name="dcterms:hasPart" passive="BDLaethf11#p1 BDLaethf11#p2 BDLaethf12"/>
+            <relation active="BDLaethf11#tr1" name="SdC:hasTransformationModel" passive="SdC:D3"/>
+            <relation active="BDLaethf11#tr1" name="SdC:produces" passive="BDLaethf11#UniCirc2 BDLaethf11#UniCirc3"/>
+            <relation active="BDLaethf11#UniCirc2" name="skos:exactMatch" passive="BDLaethf11"/>
+            <relation active="BDLaethf11#UniCirc3" name="skos:exactMatch" passive="BDLaethf12"/>
+         </listRelation>
+
+````
+
+and in  BDLaethf12 one could add
+
+`````xml
+<listRelation>
+            <relation active="BDLaethf12#UniCirc1" name="SdC:undergoesTransformation" passive="BDLaethf12#tr1"/>
+            <relation active="BDLaethf11#UniCirc1" name="skos:exactMatch" passive="BDLaethf12#UniCirc1"/>
+            <relation active="BDLaethf12#tr1" name="skos:exactMatch" passive="BDLaethf11#tr1"/>
+            <relation active="BDLaethf12#tr1" name="SdC:hasTransformationModel" passive="SdC:D3"/>
+            <relation active="BDLaethf12#UniCirc1" name="dcterms:hasPart" passive="BDLaethf11#p1 BDLaethf11#p2 BDLaethf12"/>
+            <relation active="BDLaethf12#tr1" name="SdC:produces" passive="BDLaethf12#UniCirc2 BDLaethf12#UniCirc3"/>
+            <relation active="BDLaethf12#UniCirc2" name="skos:exactMatch" passive="BDLaethf11"/>
+            <relation active="BDLaethf13#UniCirc3" name="skos:exactMatch" passive="BDLaethf12"/>
+         </listRelation>
+`````
+in the second there are a couple more equations to entities declared in the previous, but this also allows to analyze one only
+
 ### Example 3 BNFet45 and BNFet165 
 
 BNF _et_ 45 and BNF _et_ 165, which contains leaves detached from BNF _et_ 45. 
