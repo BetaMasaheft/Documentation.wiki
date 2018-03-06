@@ -80,11 +80,11 @@ Synthax du Codex ontology
 
 which produces the following graph
 `````xml
-
-   <rdf:Description rdf:about="http://betamasaheft.eu/BDLaethe8/mspart/p3">
+ <rdf:Description rdf:about="http://betamasaheft.eu/BDLaethe8/mspart/p3">
       <SdC:constituteUnit rdf:resource="http://betamasaheft.eu/BDLaethe8/UniCirc/UniCirc1"/>
    </rdf:Description>
-   <rdf:Description rdf:about="http://betamasaheft.eu/BDLaethe8/mspart/p3">
+   <rdf:Description rdf:about="http://betamasaheft.eu/BDLaethe8/UniCirc/UniCirc1">
+      <rdf:type rdf:resource="http://Synthax.du.Codex/ontology#UniCirc"/>
       <SdC:undergoesTransformation rdf:resource="http://betamasaheft.eu/BDLaethe8/transformation/tr1"/>
    </rdf:Description>
    <rdf:Description rdf:about="http://betamasaheft.eu/BDLaethe8/mspart/p1">
@@ -94,16 +94,21 @@ which produces the following graph
       <SdC:undergoesTransformation rdf:resource="http://betamasaheft.eu/BDLaethe8/transformation/tr1"/>
    </rdf:Description>
    <rdf:Description rdf:about="http://betamasaheft.eu/BDLaethe8/transformation/tr1">
+      <rdf:type rdf:resource="http://Synthax.du.Codex/ontology#Transformation"/>
       <SdC:hasTransformationModel rdf:resource="http://Synthax.du.Codex/ontology#A1"/>
    </rdf:Description>
    <rdf:Description rdf:about="http://betamasaheft.eu/BDLaethe8/transformation/tr1">
+      <rdf:type rdf:resource="http://Synthax.du.Codex/ontology#Transformation"/>
       <SdC:produces rdf:resource="http://betamasaheft.eu/BDLaethe8/UniCirc/UniCirc2"/>
    </rdf:Description>
    <rdf:Description rdf:about="http://betamasaheft.eu/BDLaethe8/UniCirc/UniCirc2">
+      <rdf:type rdf:resource="http://Synthax.du.Codex/ontology#UniCirc"/>
       <skos:exactMatch rdf:resource="http://betamasaheft.eu/BDLaethe8"/>
    </rdf:Description>
 `````
 which says that the three parts, but only to the part 3 is assigned also the status of Circulation Unit. Each part is by default in the UniProd class. all three parts have undergone a transformation which gets an id, this annotation is added to a class in the ontology and is said to produces a new Circulation unit, which also gets a new id and is declared to be what we have now by equating it to the current ms.
+
+the class assignment are derivated by the ids processed by the data2rdf.xslt transformation
 
 **This is now correctly serialized as jsonld for d3.js usage and has been integrated in the analytic view, although labels do not yet work**
 
