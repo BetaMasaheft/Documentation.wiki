@@ -61,6 +61,8 @@ fall backs of filelook up do not work. probably due to externalization of proces
 
 ## Prerequisites
 Synthax du Codex ontology
+
+### example 1 BDLaethe8
 (issue 327)[#327] could be represented like this
 `````xml
 <listRelation>
@@ -101,9 +103,56 @@ which produces the following graph
       <skos:exactMatch rdf:resource="http://betamasaheft.eu/BDLaethe8"/>
    </rdf:Description>
 `````
-
 which says that the three parts, but only to the part 3 is assigned also the status of Circulation Unit. Each part is by default in the UniProd class. all three parts have undergone a transformation which gets an id, this annotation is added to a class in the ontology and is said to produces a new Circulation unit, which also gets a new id and is declared to be what we have now by equating it to the current ms.
 
-this is now correctly serialized as jsonld for d3.js usage and has been integrated in the analytic view, although labels do not yet work
+**This is now correctly serialized as jsonld for d3.js usage and has been integrated in the analytic view, although labels do not yet work**
+
+### Example 2 BDLaethf11 and BDLaethf12
+The case of BDLaethf11 and BDLaethf12 is also one where we should use this kind of relational encoding.
+also, both of them should be encoded with msPart, as they are not reconstructed manuscript at any stage, they represent the current Circulation Units.
+
+### Example 3 BNFet45 and BNFet165 
+
+BNF _et_ 45 and BNF _et_ 165, which contains leaves detached from BNF _et_ 45. 
+
+BNF _et_ 45 is not a reconstructed manuscript, is there, just it does not have any more those leaves, which constitute a fragment of it. 
+
+This situation is described in La Synthax du codex as MA1. it will be encoded relationally with properties and classes from the ontology.
+ideally we will have in BNFet45
+````xml
+<listRelation>
+            <relation active="BNFet45#UniCirc1" name="dcterms:hasPart" passive="BNFet45#p1 BNFet45#f2"/>
+            <relation active="BNFet45#UniCirc1" name="SdC:undergoesTransformation" passive="BNFet45#tr1"/>
+            <relation active="BNFet45#tr1" name="SdC:hasTransformationModel" passive="SdC:D2"/>
+            <relation active="BNFet45#tr1" name="SdC:produces" passive="BNFet45#UniCirc2"/>
+            <relation active="BNFet45#tr1" name="SdC:produces" passive="BNFet45#UniProd1"/>
+            <relation active="BNFet45#tr1" name="SdC:isPartOfTransformation" passive="BNFet45#tr3"/>
+            <relation active="BNFet45#UniCirc2" name="dcterms:hasPart" passive="BNFet45#p1"/>
+            <relation active="BNFet45#UniCirc2" name="skos:exactMatch" passive="BNFet45"/>
+            <relation active="BNFet45#UniProd1" name="dcterms:hasPart" passive="BNFet45#f2"/>
+            <relation active="BNFet45#UniProd1" name="SdC:undergoesTransformation" passive="BNFet45#tr2"/>
+            <relation active="BNFet45#tr2" name="SdC:hasTransformationModel" passive="SdC:A4"/>
+            <relation active="BNFet45#tr2" name="skos:exactMatch" passive="BNFet165#tr1"/>
+            <relation active="BNFet45#tr2" name="SdC:isPartOfTransformation" passive="BNFet45#tr3"/>
+            <relation active="BNFet45#tr3" name="SdC:hasTransformationModel" passive="SdC:MA1"/>
+         </listRelation>
+`````
+and in BNF et 165
+
+````xml
+<listRelation>
+           <relation active="BNFet165#UniCirc1" name="dcterms:hasPart" passive="BNFet165#p1 BNFet165#p2 BNFet165#p3 BNFet165#p5 BNFet165#p6"/>
+           <relation active="BNFet165#UniCirc1" name="SdC:undergoesTransformation" passive="BNFet165#tr1"/>
+           <relation active="BNFet165#tr1" name="SdC:hasTransformationModel" passive="SdC:A4"/>
+           <relation active="BNFet165#tr1" name="SdC:isPartOfTransformation" passive="BNFet45#tr3"/>
+           <relation active="BNFet165#tr1" name="skos:exactMatch" passive="BNFet45#tr2"/>
+           <relation active="BNFet165#tr1" name="SdC:produces" passive="BNFet165#UniCirc2"/>
+           <relation active="BNFet165#UniCirc2" name="dcterms:hasPart" passive="BNFet165#p1 BNFet165#p2 BNFet165#p3 BNFet165#p4 BNFet165#p5 BNFet165#p6"/>
+           <relation active="BNFet165#UniCirc2" name="skos:exactMatch" passive="BNFet165"/>           
+           <relation active="BNFet165#p4" name="skos:exactMatch" passive="BNFet45#f2"/>
+        </listRelation> 
+````
+
+note that I assume in this example that BNF et 45 has a msPart with id p1 and a msFrag with id f2 
 
 [back to list](spec)
