@@ -911,6 +911,30 @@ Inside `collation` you can use `signatures` for quire marks and decoration of qu
 
 ````
 
+You might also use `foliation` with a list of items in it to describe different numbering systems used.
+
+````xml
+<foliation>
+<list>
+<item xml:id="fol1">
+    <locus from="1r" to="98v"/>
+    arabic numbers on the top right corner
+<item>
+
+<item xml:id="fol2">
+    <locus from="1r" to="45v"/>
+    ethiopic numbers on the left right corner
+<item>
+
+<item xml:id="fol3">
+    <locus from="1r" to="102v"/>
+    quire numbers on the bottom right
+<item>
+</list>
+</foliation>
+````
+
+
 You can also add a `condition` element containing a full markedup description of the condition of the manuscript. Do indicate any way a general value from the State of Preservation Taxonomy for indexing purposes.
 
     <condition key=“deficient”/> 
