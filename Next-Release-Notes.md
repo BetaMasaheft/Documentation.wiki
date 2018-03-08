@@ -98,3 +98,5 @@
 - updated the data2rdf to fix mistake in the transformation (P80_beginning instead of P80_end)
 - added 404 response to config.xql
 - modified data2rdf to provide better modeling with uris for every meaningful part
+- a new data.js renders a table as in la synthax du codex
+- a new graph view hosts a force graph and table view of a manuscript
