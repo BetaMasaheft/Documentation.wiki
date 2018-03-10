@@ -811,8 +811,8 @@ You can also specify which leaves are blank, adding a `locus` immediately after 
 <collation>
     <list>
        <item xml:id="q1">
-           <dim unit="leaf">10</dim>
-           <locus from="1r" to="10v"/>
+           <dim unit="leaf">8</dim>
+           <locus from="1r" to="8v"/>
 3, stub after 6
 6, stub after 3
        </item>
