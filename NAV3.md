@@ -154,6 +154,10 @@ BNF _et_ 45 and BNF _et_ 165, which contains leaves detached from BNF _et_ 45.
 BNF _et_ 45 is not a reconstructed manuscript, is there, just it does not have any more those leaves, which constitute a fragment of it. 
 
 This situation is described in La Synthax du codex as MA1. it will be encoded relationally with properties and classes from the ontology.
+
+Note that I assume in this example that BNF et 45 has a msPart with id p1 and a msFrag with id f2 
+
+
 ideally we will have in BNFet45
 ````xml
 <listRelation>
@@ -173,6 +177,8 @@ ideally we will have in BNFet45
             <relation active="BNFet45#tr3" name="SdC:hasTransformationModel" passive="SdC:MA1"/>
          </listRelation>
 `````
+
+
 and in BNF et 165
 
 ````xml
@@ -189,6 +195,7 @@ and in BNF et 165
         </listRelation> 
 ````
 
+### Example 4 BNFet45 and BNFet165 
 In BAVcerulli37 a unit has probably been added
 `````xml
 <relation active="BAVcerulli37#p1" name="SdC:constituteUnit" passive="BAVcerulli37#UniProd1"/>
@@ -204,6 +211,5 @@ In BAVcerulli37 a unit has probably been added
                 <relation active="BAVcerulli37#UniCirc2" name="dcterms:hasPart" passive="BAVcerulli37#p1 BAVcerulli37#p2"/>
                 `````
 
-note that I assume in this example that BNF et 45 has a msPart with id p1 and a msFrag with id f2 
 
 [back to list](spec)
