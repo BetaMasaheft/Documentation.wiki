@@ -189,6 +189,21 @@ and in BNF et 165
         </listRelation> 
 ````
 
+In BAVcerulli37 a unit has probably been added
+`````xml
+<relation active="BAVcerulli37#p1" name="SdC:constituteUnit" passive="BAVcerulli37#UniProd1"/>
+                <relation active="BAVcerulli37#p2" name="SdC:constituteUnit" passive="BAVcerulli37#UniProd2"/>
+                <relation active="BAVcerulli37#UniProd2" name="SdC:hasCertainty" passive="SdC:Hypothetique"/>
+                <relation active="BAVcerulli37#UniProd1" name="SdC:undergoesTransformation" passive="BAVcerulli37#tr1"/>
+                <relation active="BAVcerulli37#UniProd2" name="SdC:undergoesTransformation" passive="BAVcerulli37#tr1"/>
+                <relation active="BAVcerulli37#tr1" name="SdC:hasTransformationModel" passive="SdC:A1"/>
+                <relation active="BAVcerulli37#tr1" name="SdC:produces" passive="BAVcerulli37#UniCirc2"/>
+                <relation active="BAVcerulli37" name="skos:exactMatch" passive="BAVcerulli37#UniCirc2"/>
+                <relation active="BAVcerulli37#UniProd1" name="SdC:constituteUnit" passive="BAVcerulli37#UniCirc1"/>
+                <relation active="BAVcerulli37#UniCirc1" name="dcterms:hasPart" passive="BAVcerulli37#p1"/>
+                <relation active="BAVcerulli37#UniCirc2" name="dcterms:hasPart" passive="BAVcerulli37#p1 BAVcerulli37#p2"/>
+                `````
+
 note that I assume in this example that BNF et 45 has a msPart with id p1 and a msFrag with id f2 
 
 [back to list](spec)
