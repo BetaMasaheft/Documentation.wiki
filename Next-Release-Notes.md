@@ -47,7 +47,7 @@
 - save-new-entry has been edited as it was sending to the log function a parameter with the wrong id.
 
 ## release notes BM
-[release 2.6 milestone](https://github.com/BetaMasaheft/Documentation/milestone/13)
+[release 3.0 milestone](https://github.com/BetaMasaheft/Documentation/milestone/13)
 - updated config.xql, apprest.xql, tei2fo.xql and item.xql with newly assigned DOI for Beta Masaheft
 - updated and validated institutions-geojson.js
 - reverted changes to gitsync.xql which did not allow it to save the rdf. the message in the hook is wrong, but the function works
@@ -100,3 +100,4 @@
 - modified data2rdf to provide better modeling with uris for every meaningful part
 - a new data.js renders a table as in la synthax du codex
 - a new graph view hosts a force graph and table view of a manuscript
+- two new js scripts will print a table and a force graph with the SdC triples
