@@ -67,6 +67,8 @@ If the name contains a role, please tag it as `roleName` and add a @type from th
 * rank
 * other
 
+Please note that `roleName` always has to be encoded within `persName` and see the mark up guidelines for its proper use.
+
 ## Commemoration
 
 For Saints you might wish to record the commemoration dates. Please follow this example
@@ -155,9 +157,10 @@ If you want to give extremes of the date also in `@when` `@notBefore` `@notAfter
 is sufficient.
 However, if the element contains text, the value will not be visualized. The date should therefore be included explicitly in the content:
 ```xml
-<floruit when="1605" evidence="internal">He  refused to side with his brother <roleName type="title">ʾaṣe</roleName> 
+<floruit when="1605" evidence="internal">He  refused to side with his brother 
+<persName ref="PRS9038Susenyos"><roleName type="title">ʾaṣe</roleName></persName> 
 <persName ref="PRS9038Susenyos">Susǝnyos</persName>
-in a struggle against the young <roleName type="title">ʾaṣe</roleName> 
+in a struggle against the young <persName ref="PRS10198Yaeqob"><roleName type="title">ʾaṣe</roleName></persName>
 <persName ref="PRS10198Yaeqob">Yāʿqob</persName> in <date>1605</date>.
 </floruit>
 ```
