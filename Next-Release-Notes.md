@@ -101,3 +101,4 @@
 - a new data.js renders a table as in la synthax du codex
 - a new graph view hosts a force graph and table view of a manuscript
 - two new js scripts will print a table and a force graph with the SdC triples
+- collationstep1.xsl logic in variable leaf3 entirely revised on the sample of the complex structure of GAet7
