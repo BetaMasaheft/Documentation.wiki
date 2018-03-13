@@ -325,6 +325,38 @@ Information about a place should be entered in the TEI record for that person fo
 
 Information about a person should be entered in the TEI record for that person following the [guidelines for a Person entity](guidelinesPerson).
 
+
+
+   > IF YOU CHANGE AN ID, YOU SHOULD ALSO MAKE SURE TO UPDATE ANY REFERENCE IN ANY FILE WHICH ALREADY CONTAINS IT  
+
+***
+Filenames and IDs should correspond EXACTLY and as always they are case sensitive. The main xml:id of a record is directly into the `TEI` root element.
+  
+`   <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="PRS1009Abakaraz">  `
+
+
+### roleName and @role
+
+The titles of persons, such as ʾabbā, wayzaro, makʷannǝn etc., should be encoded with `<roleName type="title">` at the place in the texts where they occur. In order to be reasonably retrievable, `<roleName>` always has to be encoded within `<persName>`. The name of the person can be typed in the `<persName>`, or, if avoiding typing it is preferable, the `<persName>` element with the same ID can be repeated immediately after the first `<persName>` which contains `<roleName>`:
+
+```xml
+It lists the books belonging to <persName ref="PRS10796Tasfo"><roleName type="title">ʾabbā</roleName></persName><persName ref="PRS10796Tasfo"/>
+```
+and 
+
+```xml
+It lists the books belonging to <persName ref="PRS10796Tasfo"><roleName type="title">ʾabbā</roleName> Tasfo</persName>
+```
+
+will both be visualized as: It lists the books belonging to ʾabbā Tasfo. 
+
+Therefore, if only the title encoded should be visualized (without the name of the person it refers to), it should be marked up in the following way:
+
+```xml
+he was also appointed as <persName ref="PRS5309hesanMo"><roleName type="title">qāla nǝguś</roleName></persName> of King <persName ref="PRS2334BaedaM">Baʾǝda Māryām I</persName>
+```
+The use of `<roleName>` has to be clearly separated from the use of @role. The first is used to mark up a concrete title mentioned in a text, the second specifies the role the person has in regard to the record in which it is mentioned. This applies for instance to scribes or owners of manuscripts.
+
 If possible, persNames should take a `@role` where relevant in the description, and then don't need to be listed again in `<listPers>`:
 
 ```xml
@@ -336,17 +368,6 @@ If possible, persNames should take a `@role` where relevant in the description, 
 
 If there is no sensible place within the description, then the information on the role can also be encoded in `<listPers>` in `particDesc`.
 
-   > IF YOU CHANGE AN ID, YOU SHOULD ALSO MAKE SURE TO UPDATE ANY REFERENCE IN ANY FILE WHICH ALREADY CONTAINS IT    
-
-The title of a person, such as ʾabbā, wayzaro, makʷannǝn etc., should be encoded separately from the `<persName>` with `<roleName>`:
-```xml
-It lists the books belonging to <roleName>ʾabbā</roleName> <persName ref="PRS10796Tasfo"/>
-```
-
-***
-Filenames and IDs should correspond EXACTLY and as always they are case sensitive. The main xml:id of a record is directly into the `TEI` root element.
-  
-   <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="PRS1009Abakaraz">
 
 ## Entities ID structure
  * Manuscripts 
