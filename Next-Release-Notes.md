@@ -7,9 +7,11 @@
 
 ## notes for the process
 
+- transform all data to RDF
 - restore rdf from local backup
 - The release of the new Dillmann app version must recover DATA an new-id.xml FROM the current online version on data freeze. 
-- upgrade to Exist-db 4.0.0
+- upgrade to Exist-db 4.0.1 if available
+
 
 ## previous BM releases
 - [notes for 2.2](https://github.com/BetaMasaheft/BetMas/commit/55eb31f56acebc25cecad6e7e99bf59d783ccc5b)
