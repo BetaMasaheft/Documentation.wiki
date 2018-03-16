@@ -105,3 +105,9 @@ b) The abbreviations to be used are EC for Ethiopian Calendar and H for Hegira.
 29. EACH Encyclopaedia entry must have volume and short title indicated if you want to get the correct citation style for Aethiopica. eg. ‘Mikaʾel Sǝḥul’, EAe, III (2007), 962b–964b (J. Abbink)
 
 30. Do not upload PDFs in the group bibliography. If they are necessary to substantiate your bibliographic entry, then please add a note to explain what is in the pdf which provides evidence for the decisions taken in entering the data in the record and perhaps inform on the PDF availability.
+
+31. If your entry is to be used in BetaMasaheft or Dillmann Online, then you need to add a tag with this format and using only latin alphabet letters
+
+ bm:AuthorYYYYkeyword
+
+Please make sure **this contains no special characters, umlaut, underdots and other combining diacritics**, only digits and latin characters. To check that this is unique, after saving the record in Zotero, click on the tag and check that only one item has this tag. If not, change the keyword of the tag just assigned.
