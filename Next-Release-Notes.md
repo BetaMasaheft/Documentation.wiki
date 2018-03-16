@@ -48,7 +48,8 @@
 - latestchanges.html updated to list changes and allow to filter by type
 - save-new-entry has been edited as it was sending to the log function a parameter with the wrong id.
 - rest search function updated to search * instead of only . and allow a full search in any element as in the app
-- css updated to add separator to lemma and prev next arrow
+- attestations.js updated to add separator to lemma and prev next arrow
+- videas.js updated to exclude from searches commas, brakets, etc.
 
 ## release notes BM
 [release 3.0 milestone](https://github.com/BetaMasaheft/Documentation/milestone/13)
