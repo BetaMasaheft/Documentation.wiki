@@ -596,6 +596,7 @@ Subscriptions stating that the text is completed,  which have not been added lat
  <explicit type="subscription" xml:lang="gez">ተፈጸመ፡ ነገር፡ ዘጦቢት፡ ወጦቢያ፡ ወልዱ፡፡ 
  በረከቶሙ፡ ትኲን፡ ምስለ፡ ንጉሥነ፡ ኢያሱ፡ ለዓለመ፡ ዓለም፡፡ አሜን፡፡</explicit>
 ```
+Similarly, supplications written at the same time as the main text should be encoded, depending on their location in the text, as `<incipit type="supplication">` or `<explicit type="supplication">`. 
 
 ###### Musical notation
 
