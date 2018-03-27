@@ -110,3 +110,4 @@
 - removed white space analyzer, which was unsuccessfully introduced for the numbers and gve the problem of the punctuation not being ignored
 - added draft notification in PDF
 - changed publisher statement everywhere
+- citations and bibliography order now the authors according to the number of change elements entered
