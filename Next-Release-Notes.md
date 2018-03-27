@@ -108,3 +108,5 @@
 - two new js scripts will print a table and a force graph with the SdC triples
 - collationstep1.xsl logic in variable leaf3 entirely revised on the sample of the complex structure of GAet7
 - removed white space analyzer, which was unsuccessfully introduced for the numbers and gve the problem of the punctuation not being ignored
+- added draft notification in PDF
+- changed publisher statement everywhere
