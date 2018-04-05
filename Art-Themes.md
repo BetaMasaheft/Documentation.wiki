@@ -27,6 +27,8 @@ Each `ATID` should contain a brief description outlining its subject-matter and 
 
 In addition to this basic information you may choose to provide references to `WorkIDs` that inform the content of the `ATID` (e.g The Crucifixion will include a reference to the Gospels) and/or, where possible, to the relevant passages of that work with `@cRef`. Finally, the description can be expanded to mention whether a theme type is attested in other traditions, in which case provide relevant bibliographic data.
 
+Similarly, `WorkIDs` can be used to specify the particular scene in a miniature with a generic `ATID` within a `decoNote`.
+
 Ex. 2
 ```xml
 <abstract>
