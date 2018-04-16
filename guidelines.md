@@ -753,6 +753,10 @@ inside any msItem in the description of the contents a `colophon` with `@xml:id=
 
 ```
 
+Bilingual colophons can have a `foreign` element with `@xml:lang=‘...’` of the second language used (see e.g. ESakm010).
+
+
+
 ##### Extra information from the catalogues
 
 Information given in the catalogues about manuscripts belonging to other traditions, i.e. Arabic, should not be included in our description.
