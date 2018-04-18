@@ -111,3 +111,5 @@
 - added draft notification in PDF
 - changed publisher statement everywhere
 - citations and bibliography order now the authors according to the number of change elements entered
+- several cosmetic changes to the XSLTs
+- RDFa added for msitems (test, not sure it is of any use)
