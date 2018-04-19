@@ -114,3 +114,4 @@
 - several cosmetic changes to the XSLTs
 - RDFa added for msitems (test, not sure it is of any use)
 - data2rdf.xsl completely reworked to include much more SdC and CIDOC-CRM
+- added traces folder, xslt transformation to convert TEI from geta to div type edition for Beta Masaheft, added repo and webhook to update repo
