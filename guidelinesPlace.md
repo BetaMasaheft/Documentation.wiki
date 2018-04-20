@@ -16,9 +16,21 @@ It can be expanded with much more information, following TEI guidelines for [`pl
       <body>
          <listPlace>
             <place type="monastery">
-               <placeName>Asir Mätira</placeName>
-               <placeName type="alt">Asira Mätira; Asǝr Mätira</placeName>
-               <placeName type="alt">Ašǝr Mätira</placeName>
+ <placeName xml:id="n1" xml:lang="gez">አሲር፡ መቲራ፡</placeName>
+               <placeName corresp="#n1" xml:lang="gez" type="normalized">ʾAsir Matirā</placeName>
+               <placeName type="alt" xml:id="n2" xml:lang="gez">አሲር፡ መቲራ፡  ደብረ፡ ዓለማ፡ ቅድስት፡ ማርያም፡</placeName>
+               <placeName type="normalized" corresp="#n2" xml:lang="gez">ʾAsir Matirā Dabra ʿĀlamā Qǝddǝst Maryam</placeName>
+               <placeName type="alt" xml:id="n3" xml:lang="gez">አሲረ፡ መቲራ፡  </placeName>
+               <placeName type="normalized" corresp="#n3" xml:lang="gez">ʾAsira Matirā</placeName>
+
+
+                  <country ref="LOC3010Ethiop"/>
+               <region notBefore="1991" type="RegionalState" ref="LOC5932Tegray"/>
+               
+               <settlement type="province" ref="LOC5932Tegray"/>
+               <settlement when="2009-11-16" ref="LOC1564ASbiW" type="warada"/>
+                 
+               <settlement when="2009-11-16" ref="LOC6526Asir" type="qushat"/>
                <location>
                    <geo>51.969604 -2.893146</geo>
                </location>
@@ -143,7 +155,7 @@ Please, note the `@subtype=‘institution’`.
                <note>
                   <date type="foundation" notBefore="1400" notAfter="1500">1400-1500</date>
                   <desc type="foundation">Existed aready in the pre-Christian time as the religious site of South Arabian migrants; the church was founded in a later period.</desc>
-                  <ab type="history">Däbr. A new large church is under construction outside of the compound of the old church, both standing on the rock outcrop (below is the river of <placeName corresp="LOC6519Wafadabbo">Wäfädäbbo</placeName>).
+                  <ab type="history">Dabr. A new large church is under construction outside of the compound of the old church, both standing on the rock outcrop (below is the river of <placeName corresp="LOC6519Wafadabbo">Wafadabbo</placeName>).
                      </ab>
                   <ab type="tabot">
                      <measure quantity="8"/>
@@ -160,6 +172,8 @@ Please, note the `@subtype=‘institution’`.
 
          </listPlace>
 ````
+If a tābot is dedicated to an inanimate entity, use a `<ref>` with appropriate type to point to a relevant ID, as in `<ref type="authFile" corresp="Masqal">Cross</ref>`
+
 
 ### administrative location
 If you want to give other administrative location information, use `settlement`. One settlement for each set of information, but only one if there is only one set. Please do not remove text if it is there, simply mark it up as in the following example. If you are adding info and you want to do it more quickly you can also enter only empty `placeName`s withe corresp and type. 
