@@ -172,7 +172,7 @@ Please, note the `@subtype=‘institution’`.
 
          </listPlace>
 ````
-If a tābot is dedicated to an inanimate entity, use a `<ref>` with appropriate type to point to a relevant ID, as in `<ref type="authFile" corresp="Masqal">Cross</ref>`
+
 
 
 ### administrative location
@@ -227,16 +227,17 @@ On referring to places, please look carefully for available records. e.g.:
 - LOC6568Amhara (ʾAmhārā historical province) vs LOC1426Amhara (contemporary regional state)
 - LOC3577Gondar (Gondar town) vs LOC6554GondarineK (Gondarine Kingdom) 
 
-### Tabots
-For tabots please use an `ab[@type='tabot’]` including the number of the tabots and persNames[@type='tabot'] for each of the dedicatory persons. Avoid using @type for other persons mentioned in the texts.
+### Tābots
+For tābotat please use an `ab[@type='tabot’]` including the number of the tābots and persNames[@type='tabot'] for each of the dedicatory persons. Avoid using @type for other persons mentioned in the texts.
 ````xml
 <ab type="tabot">
    <measure quantity="4"/>
-   Tabots of <persName ref="PRS3249Cyriacus" type="tabot">Qirqos</persName>, <persName 
+   Tābots of <persName ref="PRS3249Cyriacus" type="tabot">Qirqos</persName>, <persName 
    ref="PRS9684Uriel" type="tabot">Urael</persName>, <persName ref="PRS6819Mary" type="tabot">Mary</persName>, <persName         
    ref="PRS10777Madhane" type="tabot">Madḫane ʿĀlam</persName>
 </ab>
 ````
+If a tābot is dedicated to an inanimate entity, use a `<ref>` with appropriate type to point to a relevant ID, as in `<ref type="authFile" corresp="Masqal">Cross</ref>`
 
 ## syriaca historical Geography schema alignment
 to encode historical places we follow in the above and what follows the Syriaca.org TEI manual for Historical Geography, with some divergences due to our project
