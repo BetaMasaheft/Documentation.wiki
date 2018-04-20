@@ -673,7 +673,7 @@ For example, within a `msItem` such relations and a description of them should b
 This relations can be much more precise than a simple list of ref elements stating similarity, and this is therefore the recommended way to encode similar manuscripts. multiple relations can be stated if needed, for example if a manuscript A is a copy from two different manuscripts B and C of which one is certainly a translation from a coptic manuscript D, one might have a relation between A and B, A and C, C and D. or parts.
 
 
-In the @active, @passive and @mutual attributes, please don't use # as this hinders the possibility to use further specific ids within the record, and to point to a specific msItem, e.g.
+In the @active and @passive attributes, please don't use # as this hinders the possibility to use further specific ids within the record, and to point to a specific msItem, e.g.
 
 It is preferable to have a separate `<relation>` for each relationship, even if the same relation exists between one and several more items.
 
@@ -1530,7 +1530,7 @@ You can also add the exact link to a page in a `@facs` in each `pb` inside the t
 ### `@corresp` and `@ref`
 
 * if you point to an internal id, use #
-* if you point to an external id don't use #. That is why `witness`does not take that, as `@active`, `@passive` and `@mutual` inside `relation` should not. In fact you want to be able to point to ids within the records you are pointing to.
+* if you point to an external id don't use #. That is why `witness` does not take that, as `@active`, `@passive` inside `relation` should not. In fact you want to be able to point to ids within the records you are pointing to.
 
 ### certainty
 
