@@ -171,7 +171,6 @@ Each relationship should be listed separately in a `relation`, even if the same 
 
 `@active` should contain the xml:id of the current person.
 `@passive` should contain the ids of the related persons, separated by a space
-`@mutual` can be used for participant into a relation
 
 As usual all elements can take a `@xml:lang`.
 
