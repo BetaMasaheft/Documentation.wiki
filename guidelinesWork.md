@@ -189,10 +189,9 @@ Each relationship should be listed separately in a `relation`, even if the same 
 
 `@active` should contain the xml:id of the current item.
 `@passive` should contain the ids of the related works, people, places, separated by a space
-`@mutual` can be used for any participant into a relation
 
     <listRelation>
-      <relation name="syriaca:share-a-title" mutual="LIT1001Homili LIT1002title">
+      <relation name="syriaca:share-a-title" active="LIT1001Homili" passive="LIT1002title">
             <desc>It is always a nice idea to provide a description of this relations with a sentence or two.         
             </desc>
       </relation>
