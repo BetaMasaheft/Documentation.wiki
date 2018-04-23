@@ -8,7 +8,10 @@
 ## notes for the process
 
 - transform all data to RDF
+- reupload EMIP, EMML, IHA
+- change the backup configuration: it is too often sending the db into read-only. 6 backups are enough to fill up the space available. it is the only backup place for Dillmann.... 
 - restore rdf from local backup
+- restore logs from the online version of the app
 - The release of the new Dillmann app version must recover DATA an new-id.xml FROM the current online version on data freeze. 
 - upgrade to Exist-db 4.0.1 if available
 
