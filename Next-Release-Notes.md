@@ -1,7 +1,7 @@
 - next BM and Dillmann release: 2.6
-- Freeze starts: Monday **13 April 2018 at 12.00**
-- Apps down: Monday Afternoon and Tuesday Morning.
-- Official Release date: (after testing complete): **16 April 2018**.
+- Freeze starts: Thursday **26 April 2018 at 12.00**
+- Apps down: Thursday Afternoon to Monday Morning.
+- Official Release date: (after testing complete): **30 April 2018**.
 
 ***
 
