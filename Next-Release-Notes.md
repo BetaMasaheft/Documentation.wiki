@@ -8,7 +8,7 @@
 ## notes for the process
 
 - transform all data to RDF
-- reupload EMIP, EMML, IHA
+- reupload EMIP, EMML, IHA, EMA
 - change the backup configuration: it is too often sending the db into read-only. 6 backups are enough to fill up the space available. it is the only backup place for Dillmann.... 
 at https://exist-db.org/exist/apps/doc/backup.xml
 it looks like it could be enough to point this to /media/add/backups
