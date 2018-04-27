@@ -1,7 +1,7 @@
-- next BM and Dillmann release: 2.6
-- Freeze starts: Thursday **26 April 2018 at 12.00**
+- next BM and Dillmann release: 3.1
+- Freeze starts: Thursday **21 June 2018 at 12.00**
 - Apps down: Thursday Afternoon to Monday Morning.
-- Official Release date: (after testing complete): **30 April 2018**.
+- Official Release date: (after testing complete): **2 July 2018**. Due to inspection in the week after
 
 ***
 
@@ -27,6 +27,7 @@ it looks like it could be enough to point this to /media/add/backups
 - [notes for 2.3](https://github.com/BetaMasaheft/BetMas/commit/a8df70ed2ddb9a60deb2c209123485ddc4abab0f) |  [release 2.3 milestone](https://github.com/BetaMasaheft/Documentation/milestone/10)
 - [notes for 2.4](https://github.com/BetaMasaheft/BetMas/commit/ad55a6303e5c907a897d911fa23b39f531b5ef0e) | [release 2.4 milestone](https://github.com/BetaMasaheft/Documentation/milestone/11)
 - [notes for 2.5](https://github.com/BetaMasaheft/BetMas/commit/258f518266a0d8aea3c782c4e54dd3c7ac86ab92) | [release 2.5 milestone](https://github.com/BetaMasaheft/Documentation/milestone/12)
+- [notes for 3.0](https://github.com/BetaMasaheft/BetMas/commit/bbd4ea098d684df938be12258ec52f27df49b110) | [release 3.0 milestone](https://github.com/BetaMasaheft/Documentation/milestone/13)
 
 ## release notes Dillmann
 [release 2.6 milestone](https://github.com/BetaMasaheft/Dillmann/milestone/1)
@@ -61,3 +62,4 @@ it looks like it could be enough to point this to /media/add/backups
 - videas.js updated to exclude from searches commas, brakets, etc.
 
 ## release notes BM
+[release 3.1 milestone](https://github.com/BetaMasaheft/Documentation/milestone/14)
