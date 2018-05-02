@@ -1,3 +1,8 @@
+# THIS VERSION OF THE GUIDELINES IS SOON TO BE DISMISSED. PLEASE DON'T EDIT.
+[NEW version of the GUIDELINES](http://betamasaheft.eu/Guidelines/)
+
+
+
 Each Person’s record contains a simple TEI header as the [Manuscript Description](guidelines) which can be filled accordingly.
 
 This record contains information about a single individual, including names, occupation, nationality, birth, death, residence, etc. 
