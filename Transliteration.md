@@ -1,3 +1,7 @@
+# THIS VERSION OF THE GUIDELINES IS SOON TO BE DISMISSED. PLEASE DON'T EDIT.
+[NEW version of the GUIDELINES](http://betamasaheft.eu/Guidelines/)
+
+
 ## Transliteration Principles
 
 For any questions regarding transliteration that should arise after reading the guidelines, individual issues should be opened.
