@@ -1,4 +1,4 @@
-# THESE VERSION OF THE GUIDELINES IS SOON TO BE DISMISSED. PLEASE DON'T EDIT.
+# THIS VERSION OF THE GUIDELINES IS SOON TO BE DISMISSED. PLEASE DON'T EDIT.
 [NEW version of the GUIDELINES](http://betamasaheft.eu/Guidelines/)
 
 TEI should always be referred to for definitions and use of elements and attributes.
