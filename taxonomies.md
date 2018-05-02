@@ -1,3 +1,8 @@
+# THIS VERSION OF THE GUIDELINES IS SOON TO BE DISMISSED. PLEASE DON'T EDIT.
+[NEW version of the GUIDELINES](http://betamasaheft.eu/Guidelines/)
+
+
+
 # Taxonomies
 
 In the Authority-Files repo there are currently a series of files generated from lists which have nothing but a title and an id. 
