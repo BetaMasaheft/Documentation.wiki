@@ -1,3 +1,7 @@
+# THIS VERSION OF THE GUIDELINES IS SOON TO BE DISMISSED. PLEASE DON'T EDIT.
+[NEW version of the GUIDELINES](http://betamasaheft.eu/Guidelines/)
+
+
 In the Schema repository there should be four file and the README.md
 
 The `.xml` files are the ODD (One Document Does it all) and the `.rng` are the actual RelaxNG schema files used for validation.
