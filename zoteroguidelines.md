@@ -1,3 +1,7 @@
+# THIS VERSION OF THE GUIDELINES IS SOON TO BE DISMISSED. PLEASE DON'T EDIT.
+[NEW version of the GUIDELINES](http://betamasaheft.eu/Guidelines/)
+
+
 # Zotero Bibliography Guidelines
 
 When adding titles to the EthioStudies Group bibliography please make sure you follow the rules:
