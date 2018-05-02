@@ -1,3 +1,8 @@
+# THIS VERSION OF THE GUIDELINES IS SOON TO BE DISMISSED. PLEASE DON'T EDIT.
+[NEW version of the GUIDELINES](http://betamasaheft.eu/Guidelines/)
+
+
+
 We consider **a Work any text with an independent circulation**. This does not mean it should be alone in a manuscript. A text which sometimes is added to another is also an independent work. So _Genesis_ is a Work as _Pentateuch_ is a Work which contains it. But _Chapter 1 of Genesis_ is not a Work, is a part of the Work _Genesis_. 
 
 * consider if the text you are dealing with is a WORK or a Narrative Unit Orlandi 2010, _A Terminology for the identification of Coptic Literary Documents_ . A Work "only refers to fixed contents and a precise sequence" [Bausi 2010, 34 n3](https://www.zotero.org/groups/ethiostudies/items/itemKey/NWT4X3K9/q/corpus-organizers)
