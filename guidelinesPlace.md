@@ -1,3 +1,7 @@
+# THESE VERSION OF THE GUIDELINES IS SOON TO BE DISMISSED. PLEASE DON'T EDIT.
+[NEW version of the GUIDELINES](http://betamasaheft.eu/Guidelines/)
+
+
 please read the content at the following links before starting:
 https://pleiades.stoa.org/help/conceptual-overview
 
