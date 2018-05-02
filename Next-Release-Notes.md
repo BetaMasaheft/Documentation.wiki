@@ -63,3 +63,5 @@ it looks like it could be enough to point this to /media/add/backups
 
 ## release notes BM
 [release 3.1 milestone](https://github.com/BetaMasaheft/Documentation/milestone/14)
+- app:ListQueryParam() updated to make special query for tabots
+- titles:printsubtitle and printTitleID updated to deal as REST.xql with the titles with ids of a work
