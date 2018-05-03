@@ -66,3 +66,4 @@ it looks like it could be enough to point this to /media/add/backups
 - app:ListQueryParam() updated to make special query for tabots
 - titles:printsubtitle and printTitleID updated to deal as REST.xql with the titles with ids of a work
 - tei2string function updated to deal in much better way with anchors used inside ref. based on the name of the element where the id is found, the script will apply different behaviours to print a label
+- several changes introduced to the xslt transformations already uploaded live
