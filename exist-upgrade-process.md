@@ -60,17 +60,17 @@ there are regular backups triggered from conf.xml which are saved on the server 
 <job type="system" class="org.exist.storage.ConsistencyCheckTask"
     cron-trigger="0 0 5 * * ?">
     <!-- the output directory. paths are relative to the data dir -->
-    <parameter name="output" value="export"/>
+    <parameter name="output" value="/media/add/backups"/>
     <parameter name="zip" value="yes"/>
     <parameter name="backup" value="yes"/>
     <parameter name="incremental" value="yes"/>
         <parameter name="incremental-check" value="no"/>
- <parameter name="max" value="2"/>
+ <parameter name="max" value="4"/>
 </job>
    `````
 [cron-trigger](http://www.quartz-scheduler.org/documentation/quartz-2.x/tutorials/crontrigger.html)
  is currently set to fire at 5:00 every day and do an incremental backup. 
-Every two incremental it will do a full backup, which means a full backup every 2 days. One day incremental, one day full.
+Every four incremental it will do a full backup, which means a full backup every 4 days. 
 A full backup takes at the moment more or less 500Mb (due to the presence of the .xar files in system/repo/), which means that the space available on the main disk will be over very quickly.
 Therefore weekly the /webapp/WEB-INF/data/export directory needs to be cleaned.
 `crontab` has a job as follows to move every week all the files in this directory to the additional hard disk with 100GB space at /media/add
@@ -83,7 +83,7 @@ running
 
 will make sure this job is there. There is [no need for sudo in the cron job](https://askubuntu.com/questions/173924/how-to-run-a-cron-job-using-the-sudo-command). 
 
-
+But this does not work, so the above setting has been changed to save the backups directly to /media/add/backups
 
 ## take the occasion to also upgrade the server!
 ````
