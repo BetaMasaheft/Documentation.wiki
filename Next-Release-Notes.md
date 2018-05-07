@@ -68,3 +68,4 @@ it looks like it could be enough to point this to /media/add/backups
 - tei2string function updated to deal in much better way with anchors used inside ref. based on the name of the element where the id is found, the script will apply different behaviours to print a label
 - several changes introduced to the xslt transformations already uploaded live
 - updated SdCtable.js, sparql.html, graph view in item.xql and rest.xql to provide enrichment for SdC table
+- upgraded to exist 4.1, had to change the catalague view, as the : in the query was not fine, modified list.xql, apprest.xql apprest:listrest()
