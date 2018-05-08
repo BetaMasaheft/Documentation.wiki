@@ -72,3 +72,4 @@ it looks like it could be enough to point this to /media/add/backups
 - updated decoration list query to use range indexes
 - cleaned up resources.xql
 - fixed regex conversion problem in places.xql, I was getting an error about the regex at line 423.
+- optimized catalogues list view into a table with count of the entries referring to that bibliographic record
