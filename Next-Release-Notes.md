@@ -69,3 +69,6 @@ it looks like it could be enough to point this to /media/add/backups
 - several changes introduced to the xslt transformations already uploaded live
 - updated SdCtable.js, sparql.html, graph view in item.xql and rest.xql to provide enrichment for SdC table
 - upgraded to exist 4.1, had to change the catalague view, as the : in the query was not fine, modified list.xql, apprest.xql apprest:listrest()
+- updated decoration list query to use range indexes
+- cleaned up resources.xql
+- fixed regex conversion problem in places.xql, I was getting an error about the regex at line 423.
