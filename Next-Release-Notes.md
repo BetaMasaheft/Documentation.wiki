@@ -76,3 +76,7 @@ it looks like it could be enough to point this to /media/add/backups
 - there is a new module used by compare.xql and list.xql which produces using google developer charts some graphic from the data in the selection, it is called charts.xql
 - the list search has been restructured has also the as.html search filters to take a specific contex, thus fixing the wrong facets.
 - new functions for the search filters have been added on the model of the ones used by as.html, which allow to call via a rest function stored in a new module search.xql the different filters. These all take a parameter context, which forced me to change the logic of all the form filters to have this parameter, which makes sense because in this way the results and the factes are always relative to the context
+- added many more graphs to chart.xqm and to the SNAPGraph.js
+- fixed printselected.xql to say draft
+- fixed namespaces in certainty module
+- fixed handling of birth and death in the RDF transformation previously invalidating queries with invalid data
