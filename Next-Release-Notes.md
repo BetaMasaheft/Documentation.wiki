@@ -82,3 +82,4 @@ it looks like it could be enough to point this to /media/add/backups
 - fixed handling of birth and death in the RDF transformation previously invalidating queries with invalid data
 - all list views updated with filters for searches and facets.
 - charts also have periodization as in project definitions
+- a new api function returns html with organized list of role attestations
