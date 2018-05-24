@@ -83,3 +83,4 @@ it looks like it could be enough to point this to /media/add/backups
 - all list views updated with filters for searches and facets.
 - charts also have periodization as in project definitions
 - a new api function returns html with organized list of role attestations
+- a new rest function has been added to pick up quotations of passages with a ref[@cRef]. a script quotations.js calls this from the text view to print the list of existing quotations for that passage
