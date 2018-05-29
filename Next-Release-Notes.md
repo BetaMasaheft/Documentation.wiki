@@ -6,17 +6,9 @@
 ***
 
 ## notes for the process
-
+- to allow the collatex functions to work, install collatex from jar and run it with `java -jar collatex-tools-1.7.1.jar --http`
 - transform all data to RDF
-- reupload EMIP, EMML, IHA, EMA
-- change the backup configuration: it is too often sending the db into read-only. 6 backups are enough to fill up the space available. it is the only backup place for Dillmann.... 
-at https://exist-db.org/exist/apps/doc/backup.xml
-it looks like it could be enough to point this to /media/add/backups
-`````
-<!-- the output directory. paths are relative to the data dir -->
-    <parameter name="output" value="export"/>
-`````
-- restore rdf from local backup
+- reupload IHA, EMA
 - restore logs from the online version of the app
 - The release of the new Dillmann app version must recover DATA an new-id.xml FROM the current online version on data freeze. 
 - upgrade to Exist-db 4.0.1 if available
