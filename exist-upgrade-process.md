@@ -37,6 +37,10 @@ sudo ./client.sh -i -c /db -u AdminUN -P AdminPassword
 `````
 
 ## upgrading, long story made short, more details below
+follow steps here: https://exist-db.org/exist/apps/doc/upgrading.xml with the only variation that it is useful to actually copy on a side together with the data directory also the conf.xml and the wrapper.conf so that they don't need to be edited later.
+
+or
+
 - make sure you have a recent backup
 - remove the old install
 - reinstal from the .jar exist 
