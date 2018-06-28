@@ -52,6 +52,7 @@
 - rest search function updated to search * instead of only . and allow a full search in any element as in the app
 - attestations.js updated to add separator to lemma and prev next arrow
 - videas.js updated to exclude from searches commas, brakets, etc.
+- added bibliography search
 
 ## release notes BM
 [release 3.1 milestone](https://github.com/BetaMasaheft/Documentation/milestone/14)
@@ -77,3 +78,4 @@
 - a new api function returns html with organized list of role attestations
 - a new rest function has been added to pick up quotations of passages with a ref[@cRef]. a script quotations.js calls this from the text view to print the list of existing quotations for that passage
 - there is a new image viewer in the edition text page view which takes the information from manifests of witnesses and shows them below the text and translation.
+- list views now also have a name filter which searches only in the elements which contain primary labels. This highly increases the usability of the list views.
