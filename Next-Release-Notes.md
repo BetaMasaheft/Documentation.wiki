@@ -79,3 +79,4 @@
 - a new rest function has been added to pick up quotations of passages with a ref[@cRef]. a script quotations.js calls this from the text view to print the list of existing quotations for that passage
 - there is a new image viewer in the edition text page view which takes the information from manifests of witnesses and shows them below the text and translation.
 - list views now also have a name filter which searches only in the elements which contain primary labels. This highly increases the usability of the list views.
+- added links from work and work list to Voyant Tools
