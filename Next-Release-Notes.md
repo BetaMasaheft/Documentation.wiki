@@ -1,7 +1,7 @@
 - next BM and Dillmann release: 3.1
-- Freeze starts: Thursday **21 June 2018 at 12.00**
+- Freeze starts: Thursday **18 October 2018 at 12.00**
 - Apps down: Thursday Afternoon to Monday Morning.
-- Official Release date: (after testing complete): **2 July 2018**. Due to inspection in the week after
+- Official Release date: (after testing complete): **22 October 2018**. Due to inspection in the week after
 
 ***
 
