@@ -84,3 +84,4 @@
 - apparatus renders also notes
 - handling of alternative identification of places
 - div[edition] without any child div is now treated like the div[textpart]
+- text view fixes, for witnesses, containers and placeNames
