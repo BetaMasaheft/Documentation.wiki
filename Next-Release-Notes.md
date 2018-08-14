@@ -80,3 +80,6 @@
 - there is a new image viewer in the edition text page view which takes the information from manifests of witnesses and shows them below the text and translation.
 - list views now also have a name filter which searches only in the elements which contain primary labels. This highly increases the usability of the list views.
 - added links from work and work list to Voyant Tools
+- pdf rendering improved for witnessess and bibliography
+- apparatus renders also notes
+- handling of alternative identification of places
