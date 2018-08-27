@@ -85,3 +85,9 @@
 - handling of alternative identification of places
 - div[edition] without any child div is now treated like the div[textpart]
 - text view fixes, for witnesses, containers and placeNames
+- added void.xql module with calls which link the various rdf types
+- added <link> to all items view pointing to RDF representation
+- place annotations for pelagios and in RDF adjusted
+- updated data2rdf
+- added linked data documentation
+- updated with imports the ontology
