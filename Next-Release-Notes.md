@@ -6,12 +6,10 @@
 ***
 
 ## notes for the process
-- to allow the collatex functions to work, install collatex from jar and run it with `java -jar collatex-tools-1.7.1.jar --http`
-- transform all data to RDF
-- reupload IHA, EMA
+
 - restore logs from the online version of the app
 - The release of the new Dillmann app version must recover DATA an new-id.xml FROM the current online version on data freeze. 
-- upgrade to Exist-db 4.0.1 if available
+- upgrade to newest stable eXist-db
 
 
 ## previous BM releases
@@ -91,3 +89,4 @@
 - updated data2rdf
 - added linked data documentation
 - updated with imports the ontology
+- made collation service visible while running collatex in background
