@@ -27,6 +27,18 @@ Then to mount the disk where the images actually are
 sudo mount -t cifs //VSHLZ3.nds.uni-hamburg.de/HLZ3 /media/HLZ3 -o username=fonv565,uid=1000,gid=1000,file_mode=0600,dir_mode=0700,noperm,vers=2.0,sec=ntlmv2i
 ````
 
+Additionally to start Collatex in background and make the collation service available, run the following
+
+````
+nohup java -jar collatex-tools-1.7.1.jar --http &
+````
+then close the terminal to terminate nohup. the process should be running in background and this can be checked by 
+sshing again in and running
+
+````
+ps -ef
+````
+
 to restart exist it might be simply a metter of rebooting the server, because the deamon is used as far as I understand.
 
 Sometimes it breaks and complains it cannot find anymore the template module. This has been fixed in the past by  reindexing all the db as follows.
