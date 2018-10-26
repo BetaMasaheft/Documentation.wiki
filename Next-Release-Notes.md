@@ -90,3 +90,4 @@
 - added linked data documentation
 - updated with imports the ontology
 - made collation service visible while running collatex in background
+- added support for Trismegistos identifiers
