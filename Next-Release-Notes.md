@@ -91,3 +91,17 @@
 - updated with imports the ontology
 - made collation service visible while running collatex in background
 - added support for Trismegistos identifiers
+-  updated nginx.conf which was not logging at all. now access.log and error.log exist and are written. 
+ filter out all the php calls which appeared in exist.log. I added this 
+
+`location ~ \.php$ {`
+  `access_log /path/to/log/nginx_deny.log name_log;`
+  `deny all;`
+`}`
+I also added a blockips.conf file to the nginx.conf with a list of these ips.
+
+I also updated my iptables and I set nginx following these instructions
+https://www.buildersociety.com/threads/block-unwanted-bots-on-apache-nginx-constantly-updated.1898/
+
+Removing from the list github, and archive.org to allow communicatio with github as well as crawling from archive.
+
