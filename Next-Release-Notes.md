@@ -106,3 +106,4 @@ https://www.buildersociety.com/threads/block-unwanted-bots-on-apache-nginx-const
 Removing from the list github, and archive.org to allow communicatio with github as well as crawling from archive.
 
 - I have changed placeNames/void and the single manuscripts and works requests so that with a slightly bigger void, with one entry for each annotated thing, there could be less stress on places.xql for the large annotation files which are produced with /placeNames/works/all and /placeName/manuscripts/all. I also updated the functions to return consistent results and moved away from titles:printTitleID in favour of titles:printTitleMainID
+- subjects keywords now include in the graph view the breakdown by period and flow chart
