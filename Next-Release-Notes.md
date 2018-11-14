@@ -18,8 +18,7 @@
 - [notes for 2.4](https://github.com/BetaMasaheft/BetMas/commit/ad55a6303e5c907a897d911fa23b39f531b5ef0e) | [release 2.4 milestone](https://github.com/BetaMasaheft/Documentation/milestone/11)
 - [notes for 2.5](https://github.com/BetaMasaheft/BetMas/commit/258f518266a0d8aea3c782c4e54dd3c7ac86ab92) | [release 2.5 milestone](https://github.com/BetaMasaheft/Documentation/milestone/12)
 - [notes for 3.0](https://github.com/BetaMasaheft/BetMas/commit/bbd4ea098d684df938be12258ec52f27df49b110) | [release 3.0 milestone](https://github.com/BetaMasaheft/Documentation/milestone/13)
-- [release 3.1 milestone](https://github.com/BetaMasaheft/Documentation/milestone/14)|
-[notes for 3.1](https://github.com/BetaMasaheft/BetMas/commit/e59827932ea6946ade4fda9fd30e498abe188701)
+- [notes for 3.1](https://github.com/BetaMasaheft/BetMas/commit/e59827932ea6946ade4fda9fd30e498abe188701) | [release 3.1 milestone](https://github.com/BetaMasaheft/Documentation/milestone/14)
 
 ## release notes Dillmann
 [release 2.6 milestone](https://github.com/BetaMasaheft/Dillmann/milestone/1)
