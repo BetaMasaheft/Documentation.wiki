@@ -109,3 +109,4 @@ Removing from the list github, and archive.org to allow communicatio with github
 - subjects keywords now include in the graph view the breakdown by period and flow chart
 - a new module LitFlowRest.xql returns a page with a list of Subject Keywords which can be selected (also multiple) to produce the Literature Flow charts
 - restored missing maps (I had wrongly purged a leafleat library)
+- deleted from system collection some old stuff from Summer School and OEDUC. huge indexes probably will lighten the application
