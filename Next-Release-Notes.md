@@ -54,3 +54,4 @@
 - added bibliography search
 
 ## release notes BM
+[release 3.2 milestone](https://github.com/BetaMasaheft/Documentation/milestone/32)
