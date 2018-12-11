@@ -1,5 +1,25 @@
 ### restarting
 
+#### restart eXist
+````
+sudo service eXist-db stop
+````
+
+````
+sudo service eXist-db status
+````
+
+````
+sudo service eXist-db start
+````
+
+exist resides in /media/add/exist/exist
+where /media/add/exist is owned by the existdb user and the exist directory in it is the cloned github repository at the 4.5 tag at the moment.
+
+This has been built using ./build.sh and the conf.xml and wrapper.conf of yajsw have been copied over
+note the wrapper.app.user has been uncommented in yajsw in the wrapper to use existdb user, before running the installDeamon.sh 
+
+#### reboot
 if you reboot, 
 ````
 sudo reboot
