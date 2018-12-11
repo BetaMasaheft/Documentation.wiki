@@ -129,6 +129,7 @@ if dashboard does not work but exist is running, use to backup the following com
 sudo bin/backup.sh -u Admin -p admin-password -b /db -d /etc/nameofdirectory
 `````
 
+
 ## install JAVA and eXist-db
 * upgrade to required JAVA version 
 * stop exist if running
@@ -271,6 +272,16 @@ and then import configuration
 `````
 sudo bin/backup.sh -u admin -p adminPass -P adminpassofbackup -r /etc/ExistBackupDATE/db/system/config/__contents__.xml
 `````
+
+
+alternatively, before restarting eXist a restore can be done with 
+`````
+sudo bin/backup.sh -u admin -p adminPass -P adminpassofbackup -r /media/add/backups/full00000.zip -ouri=xmldb:exist:///db
+`````
+faster than restoring with database on
+
+
+
 
 
 
