@@ -1,5 +1,6 @@
 ## Guidelines
 * [Markup guidelines](http://betamasaheft.eu/Guidelines)
+* [Small tasks](small-tasks-list)
 * [Boilerplate](Ideas)
 * [Project requirements and specifications](spec)
 
