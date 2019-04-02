@@ -6,3 +6,7 @@
 * * places
 * * persons
 * * works
+
+* Creating a neat, searchable PDF of the standard "Mashafa qeddase" (for the right version, please ask me - DN); typing in the portion of "Litanies".
+
+* Creating a neat, searchable PDF of the standard "Mäshafä säatat" (for the right version, please ask me - DN); typing in the portion of "Litanies".
