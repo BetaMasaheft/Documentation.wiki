@@ -10,3 +10,5 @@
 * Creating a neat, searchable PDF of the standard "Mashafa qeddase" (for the right version, please ask me - DN); typing in the portion of "Litanies".
 
 * Creating a neat, searchable PDF of the standard "Mäshafä säatat" (for the right version, please ask me - DN); typing in the portion of "Litanies".
+
+* Someone could type in large portion of Ethiopic text from Turaev's "Efiopskie rukopisi v St. Peterburge", pp. 56-59,  This would be helpful. 
