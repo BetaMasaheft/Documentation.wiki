@@ -68,6 +68,62 @@ cd /etc/exist/bin
 sudo ./client.sh -i -c /db -u AdminUN -P AdminPassword
 `````
 
+## exist does not start anymore
+
+make a copy of the wrapper.conf and conf.xml files.
+
+`````
+sudo service eXist-db stop
+`````
+and eventually if still there are running processes, 
+
+`````
+sudo kill -9 <PID>
+`````
+with exist shut down make sure all is "clean"
+
+do an [Emergency backup](https://exist-db.org/exist/apps/doc/upgrading.xml)
+
+`````
+java -jar start.jar org.exist.backup.ExportMain -x -z
+`````
+
+to upgrade to new binary compatible exist I should be able in media add just to checkuot the new tagged branch and then run build.sh and restart
+install wrapper with the new user 
+
+git fetch --tags
+Git checkout exist4.6.1 (whatever the name of the tag is)
+
+
+change to existdb user 
+
+`````
+sudo -su existdb
+`````
+change user to run exist db on server to existdb (password is same as remote disk)
+
+change to the directory where exist is installed
+`````
+sudo media/add/exist/exist
+`````
+
+the exist user should run the installation and the restore (without sudo) so the zip file needs to be changed of owner. 
+`````
+move the backup to /media/add/exist
+sudo chown existdb:existdb full000.zip
+`````
+then 
+`````
+cd /media/add/exist/exist
+````
+and restore (with exist shut down)
+`````
+bin/backup.sh -u admin  -P Hdt7.10 -r /media/add/exist/full20190509-0500.zip -ouri=xmldb:exist:///db
+`````
+
+in wrapper also wrapper.app.user needs to be changed
+
+
 ## upgrading, long story made short, more details below
 follow steps here: https://exist-db.org/exist/apps/doc/upgrading.xml with the only variation that it is useful to actually copy on a side together with the data directory also the conf.xml and the wrapper.conf so that they don't need to be edited later.
 
