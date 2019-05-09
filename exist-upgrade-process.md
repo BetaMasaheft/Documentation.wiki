@@ -91,9 +91,10 @@ java -jar start.jar org.exist.backup.ExportMain -x -z
 to upgrade to new binary compatible exist I should be able in media add just to checkuot the new tagged branch and then run build.sh and restart
 install wrapper with the new user 
 
+`````
 git fetch --tags
 Git checkout exist4.6.1 (whatever the name of the tag is)
-
+`````
 
 change to existdb user 
 
@@ -103,19 +104,21 @@ sudo -su existdb
 change user to run exist db on server to existdb (password is same as remote disk)
 
 change to the directory where exist is installed
+
 `````
 sudo media/add/exist/exist
 `````
 
 the exist user should run the installation and the restore (without sudo) so the zip file needs to be changed of owner. 
-`````
+
 move the backup to /media/add/exist
+`````
 sudo chown existdb:existdb full000.zip
 `````
 then 
 `````
 cd /media/add/exist/exist
-````
+`````
 and restore (with exist shut down)
 `````
 bin/backup.sh -u admin  -P Hdt7.10 -r /media/add/exist/full20190509-0500.zip -ouri=xmldb:exist:///db
