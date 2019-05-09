@@ -121,7 +121,7 @@ cd /media/add/exist/exist
 `````
 and restore (with exist shut down)
 `````
-bin/backup.sh -u admin  -P Hdt7.10 -r /media/add/exist/full20190509-0500.zip -ouri=xmldb:exist:///db
+bin/backup.sh -u admin  -P BACKUPPASSWORD -r /media/add/exist/full20190509-0500.zip -ouri=xmldb:exist:///db
 `````
 
 in wrapper also wrapper.app.user needs to be changed
