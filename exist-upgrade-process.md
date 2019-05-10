@@ -385,7 +385,34 @@ $ sudo nano conf.xml
 
 ````
 $ sudo tools/yajsw/bin/startDaemon.sh
+
 ````
+
+## restore notes from May 2019
+
+After exist 4.5 crashed I tried to simply restart and it would not. I had a full backup from the same morning. Some processes where continuing and restarted when I tried to start newly the database. I then decided to reinstall exist and to take the occasion to upgrade to 4.6.1. I had a note from a conversation on this list suggesting to upgrade JDK and so I upgraded from oracle java 8 131 to OpenJDK 11. 
+I initially tried to simply checkout the git tag for the release and then build again, but was not able to do so, and only when I had already opted out of that I discovered that the error was in my wrapper.conf. I installed the package from the jar file and tried to start it as it was with YAJWS. I had some success so that I could see  Monex, dashboard and other friends. So I repeated this newly and in the sequence I did the following
+
+- installing exist4.6.1 from .jar 
+- restoring all the backup before starting exist with 
+bin/backup.sh -u admin  -P BACKUPPASSWORD -r /media/add/exist/full20190509-0500.zip -ouri=xmldb:exist:///db
+I then 
+- updated my wrapper.conf (updated some environment variable and wrapper.app.user)
+- updated my conf.xml (adding cron job and sparql module), 
+- installDaemon.sh
+- startDaemon.sh 
+- service eXist-db start
+
+I then run a script with repair as instructed by the backup and all my packages where repaired, except for the SPARQL module. because the repair had sent my computer in swap I then stopped exist and rebooted.
+
+on reboot exist would not start any longer, with exist.log and wrapper.log complaining that the dashboard package could not be found. I assume here my mistake was to restore the old dashboard in the new exist. fair enough.
+
+I then did the same as above again skipping the restore before starting eXist and once I had eXist 4.6.1 running I restored the applications and libraries one by one with the normal restore command (pointing to the unzipped backup and without -ouri) with eXist running. I first restored users, then config, then data libraries and finally the applications, omitting the core applications. I then run the repair which hit the java heap space for the SPARQL module. I reinstalled the module from package manager as well as other modules I use which are not my applications. I then registered all RESTxq with exrest:register-module and reindexed the rdf. 
+
+And finally everything seems to be working again!
+
+
+
 
 ## done?
 * fix problems....
