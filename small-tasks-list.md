@@ -18,3 +18,4 @@ Geez knowledge needed:
 No Geez knowledge needed:
 * add wikidata to records of biblical persons
 * change bibliography inherited from EthioSPaRe to zotero tags (in many work records)
+https://www.aai.uni-hamburg.de/en/ethiostudies/research/ethiospare/results/data/biblio.html
