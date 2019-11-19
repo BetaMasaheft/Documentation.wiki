@@ -47,6 +47,17 @@ Then to mount the disk where the images actually are
 sudo mount -t cifs //VSHLZ3.nds.uni-hamburg.de/HLZ3 /media/HLZ3 -o username=fonv565,uid=1000,gid=1000,file_mode=0600,dir_mode=0700,noperm,vers=2.0,sec=ntlmv2i
 ````
 
+You then need to start tomcat and Fuseki within it.
+
+````
+export PATH=$PATH:$JENA_HOME/bin
+````
+move to the location of tomcat and run
+
+````
+catalina start
+````
+
 Additionally to start Collatex in background and make the collation service available, run the following
 
 ````
