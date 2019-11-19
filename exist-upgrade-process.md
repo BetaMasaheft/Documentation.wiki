@@ -52,10 +52,10 @@ You then need to start tomcat and Fuseki within it.
 ````
 export PATH=$PATH:$JENA_HOME/bin
 ````
-move to the location of tomcat and run
+move to the location of tomcat (cd $TOMCAT_H) and run with sudo
 
 ````
-catalina start
+bin/catalina start
 ````
 
 Additionally to start Collatex in background and make the collation service available, run the following
