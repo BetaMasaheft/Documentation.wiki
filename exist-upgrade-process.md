@@ -1,6 +1,17 @@
 ### restarting
 
 #### restart eXist
+new server
+````
+sudo systemctl start exist-db
+````
+
+````
+sudo systemctl stop exist-db
+````
+
+
+old server
 ````
 sudo service eXist-db stop
 ````
