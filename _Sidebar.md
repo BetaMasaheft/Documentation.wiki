@@ -11,3 +11,4 @@
 * [Next Release notes](next-release-notes)
 * [Application Req & Func](spec#application-requirements)
 * [Offline Installation](offline-installation)
+* [Server Migration](server-migration)
