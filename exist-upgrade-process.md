@@ -30,16 +30,19 @@ where /media/add/exist is owned by the existdb user and the exist directory in i
 This has been built using ./build.sh and the conf.xml and wrapper.conf of yajsw have been copied over
 note the wrapper.app.user has been uncommented in yajsw in the wrapper to use existdb user, before running the installDeamon.sh 
 
-#### reboot
+### reboot
 if you reboot, 
 ````
 sudo reboot
 ````
+exist will restart automatically
 
-new server
+### Image server
+##### new server
+
 Now systemd has a service set up this way, so no need to spawn anymore, on reboot iipimage server is launched by the user iipimagerunner (owner of the entire iipimage-server data folder).
 
-Old server
+##### Old server
 
 you need at the moment also to restart the IIP image server 
 
@@ -57,12 +60,15 @@ then spawn the fcgi process (start the iipimage server)
 spawn-fcgi -f /usr/lib/iipimage-server/iipsrv.fcgi -a 127.0.0.1 -p 9000
 ````
 
+
+### mount external disk with images
 Then to mount the disk where the images actually are
 
 ````
 sudo mount -t cifs //VSHLZ3.nds.uni-hamburg.de/HLZ3 /media/HLZ3 -o username=fonv565,uid=1000,gid=1000,file_mode=0600,dir_mode=0700,noperm,vers=2.0,sec=ntlmv2i
 ````
 
+### start fuseki
 You then need to start tomcat and Fuseki within it.
 
 ````
@@ -73,6 +79,9 @@ move to the location of tomcat (cd $TOMCAT_H) and run with sudo
 ````
 bin/catalina start
 ````
+
+
+### start collatex
 
 Additionally to start Collatex in background and make the collation service available, run the following
 
@@ -85,6 +94,9 @@ sshing again in and running
 ````
 ps -ef
 ````
+
+
+### troubles
 
 to restart exist it might be simply a metter of rebooting the server, because the deamon is used as far as I understand.
 
