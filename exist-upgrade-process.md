@@ -36,6 +36,11 @@ if you reboot,
 sudo reboot
 ````
 
+new server
+Now systemd has a service set up this way, so no need to spawn anymore, on reboot iipimage server is launched by the user iipimagerunner (owner of the entire iipimage-server data folder).
+
+Old server
+
 you need at the moment also to restart the IIP image server 
 
 check with printenv that the WATERMARK variables are there, if not set them
