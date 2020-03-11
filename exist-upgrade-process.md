@@ -83,7 +83,7 @@ bin/catalina start
 
 ### start collatex
 #### new server
-a service is installed to run this on reboot
+because this is also installed as a war in tomcat, starting tomcat starts this as well
 
 #### old server
 Additionally to start Collatex in background and make the collation service available, run the following
