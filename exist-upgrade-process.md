@@ -49,9 +49,11 @@ you need at the moment also to restart the IIP image server
 check with printenv that the WATERMARK variables are there, if not set them
 
 `````
-export WATERMARK=/media/add/images/watermark.tif
-export WATERMARK_PROBABILITY=0.5
-export WATERMARK_OPACITY=0.5
+export WATERMARK=/media/add/images/watermarkbw.tif
+export WATERMARK_PROBABILITY=0.2
+export WATERMARK_OPACITY=0.2
+export MAX_CVT=2500
+export MAX_IMAGE_CACHE_SIZE=5
 `````
 
 then spawn the fcgi process (start the iipimage server)
