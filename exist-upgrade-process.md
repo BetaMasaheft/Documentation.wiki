@@ -64,11 +64,17 @@ spawn-fcgi -f /usr/lib/iipimage-server/iipsrv.fcgi -a 127.0.0.1 -p 9000
 
 
 ### mount external disk with images
-Then to mount the disk where the images actually are
+Then to mount the disk where the images actually are (HLZ/Ethio-Spare3)
 
 ````
 sudo mount -t cifs //VSHLZ3.nds.uni-hamburg.de/HLZ3 /media/HLZ3 -o username=fonv565,uid=1000,gid=1000,file_mode=0600,dir_mode=0700,noperm,vers=2.0,sec=ntlmv2i
 ````
+to mount the new drive
+
+`````
+sudo mount -t cifs //fs-s-nas01.rrz.uni-hamburg.de/gw-aai-hlz-bm /media/aai-hlz-bm -o username=bas5357,dom=UNI-HAMBURG.DE,uid=1000,gid=1000,file_mode=0600,dir_mode=0700,noperm,vers=3.0,sec=ntlmv2i
+
+`````
 
 ### start fuseki
 You then need to start tomcat and Fuseki within it.
