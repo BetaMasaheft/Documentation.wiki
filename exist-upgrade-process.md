@@ -55,6 +55,12 @@ http://betamasaheft.eu:8080/exist/apps/monex/index.html
 and log in with admin account and password
 
 
+usually after this has happened I do a bit of navigation of the heavier pages (long lists, etc.) to "warm up" java and store frequent queries to the server cache (set in nginx).
+
+
+
+
+
 
 ### OLDER DOCUMENTATION 
 #### restart eXist
