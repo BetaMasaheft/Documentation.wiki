@@ -1,4 +1,7 @@
-### restarting 2022
+### restarting server short proceedure 
+**updated in January 2022 after changes to set up**
+
+Only restart the server if nothing else works or if you have done a server OS update or upgrade
 
 ssh into the virtual server 
 e.g.
