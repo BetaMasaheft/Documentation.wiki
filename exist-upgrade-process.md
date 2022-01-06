@@ -1,5 +1,43 @@
-### restarting
+### restarting 2022
 
+ssh into the virtual server 
+e.g.
+
+```
+ssh pietro@betamasaheft2.aai.uni-hamburg.de
+```
+
+stop exist 
+````
+sudo systemctl stop exist-db
+````
+
+wait that it finishes before running `sudo reboot`.
+
+wait a minute and then ssh again.
+
+check with `top` what is running
+
+you should see existdb and fusekirunner. 
+
+Control+C to exit top view and proceed mounting the external disk
+
+`````
+sudo mount -t cifs //fs-s-nas01.rrz.uni-hamburg.de/gw-aai-hlz-bm /media/aai-hlz-bm -o username=bas5357,dom=UNI-HAMBURG.DE,uid=1000,gid=1000,file_mode=0600,dir_mode=0700,noperm,vers=3.0,sec=ntlmv2i
+
+`````
+
+you will be asked password of server for sudo and password of the B Kennung used to connect (in this case Pietro's is bas5357)
+
+once exist finishes starting up and eventually reindexing you will see a down usage up to 0.3 % in top open monex to check 
+
+http://betamasaheft.eu:8080/exist/apps/monex/index.html 
+
+and log in with admin account and password
+
+
+
+### OLDER DOCUMENTATION 
 #### restart eXist
 new server
 ````
