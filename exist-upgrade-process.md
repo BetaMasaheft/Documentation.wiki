@@ -1,4 +1,4 @@
-### restarting server short proceedure 
+### restarting server short procedure 
 **updated in January 2022 after changes to set up**
 
 Only restart the server if nothing else works or if you have done a server OS update or upgrade
