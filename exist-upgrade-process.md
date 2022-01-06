@@ -21,7 +21,7 @@ wait a minute and then ssh again.
 
 check with `top` what is running
 
-you should see existdb and fusekirunner. 
+you should see existdb and fusekirunner. Both these and the image server launch on reboot
 
 Control+C to exit top view and proceed mounting the external disk
 
@@ -32,7 +32,23 @@ sudo mount -t cifs //fs-s-nas01.rrz.uni-hamburg.de/gw-aai-hlz-bm /media/aai-hlz-
 
 you will be asked password of server for sudo and password of the B Kennung used to connect (in this case Pietro's is bas5357)
 
-once exist finishes starting up and eventually reindexing you will see a down usage up to 0.3 % in top open monex to check 
+To start Collatex you need to run tomcat, which includes it. Unfortunately the service for this does not currently work.
+
+Change directory to tomcat 9 home
+
+```
+cd /home/linuxbrew/.linuxbrew/Cellar/tomcat@9/9.0.56_1
+```
+
+run 
+
+```
+sudo bin/catalina start
+```
+
+At this stage you should see fuseki with a green dot at the top right at https://betamasaheft.eu/fuseki and the collatex interface at https://betamasaheft.eu/collatex
+
+Once exist finishes starting up and eventually reindexing you will see a down usage up to 0.3 % in top open monex to check 
 
 http://betamasaheft.eu:8080/exist/apps/monex/index.html 
 
