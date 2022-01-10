@@ -58,8 +58,11 @@ and log in with admin account and password
 usually after this has happened I do a bit of navigation of the heavier pages (long lists, etc.) to "warm up" java and store frequent queries to the server cache (set in nginx).
 
 
+should the image server not work it can be restarted running
 
-
+```
+sudo systemctl start iipimage
+```
 
 
 ### OLDER DOCUMENTATION 
