@@ -7,7 +7,7 @@ ssh into the virtual server
 e.g.
 
 ```
-ssh pietro@betamasaheft2.aai.uni-hamburg.de
+ssh bmadmin@betamasaheft2.aai.uni-hamburg.de
 ```
 
 stop exist 
