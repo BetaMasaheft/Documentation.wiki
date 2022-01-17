@@ -79,6 +79,8 @@ In most cases, fixing the problem with a normal procedure and PR will redo all w
 If activity on GitHub continued while the server was unresponsive you may want to use the redeliver function and go through from the point of break and redeliver each payload up to the current time, to bring back in sync the db.
 If the gitsync module refuses for some reason to do its job you can still upload files manually using exide.  
 
+If you are redelivering payload to see what is going on, having also monex and the logs open to see what is going on will help find out the issue.
+
 ### Changing static pages
 
 While most pages are generated from the HTML, many others are static. To change them use exide, the IDE which is shipped with exist. This can be accessed at http://betamasaheft.eu:8080/exist/apps/eXide/index.html using the admin passwords provided to team members. Navigate on the left pane to /db/apps/BetMasWeb, the static html files are directly into that directory, e.g. index.html.
