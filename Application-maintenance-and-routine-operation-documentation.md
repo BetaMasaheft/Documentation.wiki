@@ -64,6 +64,17 @@ should the image server not work it can be restarted running
 sudo systemctl start iipimage
 ```
 
+### Files not updated
+
+If a file which you merged in GitHub does not seem to be 
+- check the webhooks of the repository. This can be done by going to settings and then clicking on the left webhook.
+- click the tab "recent deliveries" and you will see for each action a report of how the server responded. 
+- even if it is green, it does not mean that the server responded correctly. open the Response tab and check the message.
+- This message should replicate in most cases notifications which made their way to you also via email.
+
+Note that the GitSync file need to contain the administration password and to be able to fetch the environment variables from the server. Thus they are not part of the release data and only reside into the database on the server 
+
+
 
 ### OLDER DOCUMENTATION 
 #### restart eXist
