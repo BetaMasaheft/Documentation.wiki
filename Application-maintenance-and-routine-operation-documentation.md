@@ -75,6 +75,9 @@ If a file which you merged in GitHub does not seem to be
 
 Note that the GitSync file need to contain the administration password and to be able to fetch the environment variables from the server. Thus they are not part of the release data and only reside into the database on the server 
 
+In most cases, fixing the problem with a normal procedure and PR will redo all what is needed for you. 
+If activity on GitHub continued while the server was unresponsive you may want to use the redeliver function and go through from the point of break and redeliver each payload up to the current time, to bring back in sync the db.
+If the gitsync module refuses for some reason to do its job you can still upload files manually using exide.  
 
 ### Changing static pages
 
