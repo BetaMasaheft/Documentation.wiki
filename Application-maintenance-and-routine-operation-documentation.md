@@ -81,6 +81,27 @@ While most pages are generated from the HTML, many others are static. To change 
 
 Please, note that the repository BetMas containing the application data is NOT synced with the database as instead the data is.
 
+Use of exide is documented by exist-db. Use their documentation and communication channels.
+
+### Backup
+
+Because many things (Dillmann Data, Traces, annotations, logs, lists, etc.) are updated only in the database, you want to back it up regularly.
+- open the dashboard of exist on the server from a browser
+- log in
+- click on the launcher on the left on backup
+- select zip, do not select incremental unless you know what you are doing with it
+- trigger backup
+- wait
+
+this takes some time and is better done at times when not many users are online, e.g. early morning in the EU = late night in the US
+
+- download the zipped backup 
+- store it somewhere safe.
+
+Sometimes the only way to resolve issues is restoring from backup. You definitely want a recent one. 
+
+
+
 
 ### OLDER DOCUMENTATION 
 #### restart eXist
