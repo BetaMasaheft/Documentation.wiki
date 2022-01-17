@@ -81,7 +81,7 @@ If the gitsync module refuses for some reason to do its job you can still upload
 
 If you are redelivering payload to see what is going on, having also monex and the logs open to see what is going on will help find out the issue.
 
-### Changing static pages
+### Changing static pages (ending with .html)
 
 While most pages are generated from the HTML, many others are static. To change them use exide, the IDE which is shipped with exist. This can be accessed at http://betamasaheft.eu:8080/exist/apps/eXide/index.html using the admin passwords provided to team members. Navigate on the left pane to /db/apps/BetMasWeb, the static html files are directly into that directory, e.g. index.html.
 
