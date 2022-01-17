@@ -75,6 +75,12 @@ If a file which you merged in GitHub does not seem to be
 Note that the GitSync file need to contain the administration password and to be able to fetch the environment variables from the server. Thus they are not part of the release data and only reside into the database on the server 
 
 
+### Changing static pages
+
+While most pages are generated from the HTML, many others are static. To change them use exide, the IDE which is shipped with exist. This can be accessed at http://betamasaheft.eu:8080/exist/apps/eXide/index.html using the admin passwords provided to team members. Navigate on the left pane to /db/apps/BetMasWeb, the static html files are directly into that directory, e.g. index.html.
+
+Please, note that the repository BetMas containing the application data is NOT synced with the database as instead the data is.
+
 
 ### OLDER DOCUMENTATION 
 #### restart eXist
