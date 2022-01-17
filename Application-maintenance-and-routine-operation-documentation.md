@@ -89,6 +89,8 @@ Please, note that the repository BetMas containing the application data is NOT s
 
 Use of exide is documented by exist-db. Use their documentation and communication channels.
 
+You will also see that a connection with the database can be established from oXygen. Using the administrator credential you have you can follow instructions available for setting this up with the dedicated wizard. https://www.oxygenxml.com/doc/versions/24.0/ug-editor/topics/how-to-exist.html Note that you will be editing files directly in the database in this way. It is quite easy to mistake one file for the other since you may have the same data on your machine, so, pay attention. You can use the oxygen connection also to upload or export data from the db.
+
 ### Backup
 
 Because many things (Dillmann Data, Traces, annotations, logs, lists, etc.) are updated only in the database, you want to back it up regularly.
