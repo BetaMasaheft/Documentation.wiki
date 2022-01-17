@@ -105,7 +105,7 @@ this takes some time and is better done at times when not many users are online,
 - store it somewhere safe.
 
 Sometimes the only way to resolve issues is restoring from backup. You definitely want a recent one. 
-
+Be careful: to use the backup to restore you need to know the credential of the user which did the backup. I suggest to do the backup always with the general admin account and always restore using that account, hence the same password.
 
 
 
