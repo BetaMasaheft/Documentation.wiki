@@ -109,6 +109,13 @@ this takes some time and is better done at times when not many users are online,
 Sometimes the only way to resolve issues is restoring from backup. You definitely want a recent one. 
 Be careful: to use the backup to restore you need to know the credential of the user which did the backup. I suggest to do the backup always with the general admin account and always restore using that account, hence the same password.
 
+### adding a user
+Typically a new user does not need an account on the database. You need instead to make sure it is accounted for in the data.
+- update the schema with the initials and full name in the places where other names occur
+- compile the RNG and push to master the new schema version
+- open eXide and edit the file /db/apps/lists/editors.xml adding the same initials and full name
+
+An account on the database is only needed for creating record in the application, and this in turn is only strictly necessary for Works. Given this, and that creating record in the app requires to follow additional steps to keep the app and data in sync, consider really carefully if it is needed. If it is, open dashboard and user manager and add a new user. Add this user to the Cataloguers and Editors groups.
 
 
 ### OLDER DOCUMENTATION 
