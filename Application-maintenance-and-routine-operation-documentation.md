@@ -120,13 +120,30 @@ An account on the database is only needed for creating record in the application
 ### Batch changes to data
 In rare and mostly avoidable cases, you may want to change many files in one go. There is a limit to how much and how many files can be synced from GitHub and unless that limitation is removed, you will have in such cases to work around. 
 
+If you have to change more than  a couple hundred files and in many different subcollections, consider waiting a release, so the changes will be made when refreshing the entire dataset in the application.
+
+Otherwise, here are the steps to be taken
+
 1. turn of the webhook, by going to settings, opening the webhook and unticking the activate button
 2. merge your PR. The db will not even get to know.
 3. open exide, go to File menu and click Manage, navigate to the BetMasData collection
 
 OR
 
-3.
+3. open you db connection in oxygen
+Selectively upload the changed files in BetMasData in their correct position (the structure is the same as in GitHub)
+
+4. Once all the changed files have been stored in this collection, they need to be expanded to become available for other. 
+5. Open from BetMasService the module makeExpand
+6. change the path in the collection function to the collection containing the changed files
+7. execute the script (either in exide or in oxygen)
+
+This operation does not
+- update lists
+- update bibliography
+- update RDF
+
+These are all things which are done when merging and syncing and when doing a release, hence, consider carefully if you cannot either split in many manageable PRs or wait for a release to do the changes. 
 
 
 
