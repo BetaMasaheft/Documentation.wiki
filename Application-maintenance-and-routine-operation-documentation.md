@@ -145,7 +145,22 @@ This operation does not
 
 These are all things which are done when merging and syncing and when doing a release, hence, consider carefully if you cannot either split in many manageable PRs or wait for a release to do the changes. 
 
+### Names / Titles not updated
+Sometimes you will encounter things like "No item: ... " This are the fallback of the function producing the titles. This function in all cases will try first to look into a list, so the likelihood that it has found the faulty title there is high. To do this small fix
 
+- open exide or oxygen and navigate to /db/apps/lists
+- open the list with the group of names having troubles.
+- search for the relevant record: for example one which contains "No item: ..." 
+- delete the line without name for the id which is not showing
+- save the file
+
+Next time any page containing that identifier will be called, and need to print the correct title the database will not find a listed title, will then try to compute it newly and update the list. 
+Effect of this is, the first time you load that page, as it updated you may see a blank, all following times it will be fine.
+So, it is useful if you keep the page showing the error open, so you can immediately reload it twice and see if the problem was solved.
+You can also edit the list with the correct name to avoid this one-time blank.
+You can use the occasion to remove all wrongly computed names/titles so that each of these will be recomputed next time it is needed.
+
+If the list with the title is  updated again with an error, then also the function producing the title has failed and got to the fallback. It is likely an issue in the encoding. Fix that and proceed again as described above.
 
 ### OLDER DOCUMENTATION 
 #### restart eXist
