@@ -371,6 +371,15 @@ $ sudo resize2fs /dev/sdb1
 (adjust the file system to the new size)
 `````
 
+alternatively
+`````
+Parted /dev/sdb
+-> resizepart
+-> 1
+ 
+resize2fs /dev/sdb1
+`````
+
 ### backup setup
 there are regular backups triggered from conf.xml which are saved on the server and .xar which are downloaded occasionally (after major changes). full backups in zip are also saved on pietro local computer.
 
