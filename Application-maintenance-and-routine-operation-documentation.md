@@ -34,16 +34,10 @@ you will be asked password of server for sudo and password of the B Kennung used
 
 To start Collatex you need to run tomcat, which includes it. Unfortunately the service for this does not currently work.
 
-Change directory to tomcat 9 home
+Run 
 
 ```
-cd /home/linuxbrew/.linuxbrew/Cellar/tomcat@9/9.0.56_1
-```
-
-run 
-
-```
-sudo bin/catalina start
+sudo /home/linuxbrew/.linuxbrew/Cellar/tomcat@9/9.0.56_1/bin/catalina start
 ```
 
 At this stage you should see fuseki with a green dot at the top right at https://betamasaheft.eu/fuseki and the collatex interface at https://betamasaheft.eu/collatex
@@ -360,6 +354,22 @@ running `dh -f` will tell you how much space is available.
 on 17.7.2017 a new hard disk with 100GB for backups and test images has been installed. In case this will need to be done again, once the disk has been added by RRZ, partition and format following these instructions
 - https://www.tecmint.com/fdisk-commands-to-manage-linux-disk-partitions/
 - https://help.ubuntu.com/community/InstallingANewHardDrive and https://help.ubuntu.com/community/UsingUUID
+
+on 11.01.2023 the /media/add disk space has been increased from 100GB to 200GB. To increase the disk space the following commmands are necessary:
+`````
+$ sudo rescan-scsi-bus 
+(this rescans the space available; rebooting also does)
+$ sudo growpart /dev/sdb 1
+(this increases the partition to the available space)
+$ sudo rescan-scsi-bus
+(rescan may be helpful)
+$ sudo partprobe /dev/sdb1
+(to inform the kernel of the new table, possibly only needed for new partitions, but just in case)
+$ sudo lsblk
+(check the size)
+$ sudo resize2fs /dev/sdb1
+(adjust the file system to the new size)
+`````
 
 ### backup setup
 there are regular backups triggered from conf.xml which are saved on the server and .xar which are downloaded occasionally (after major changes). full backups in zip are also saved on pietro local computer.
