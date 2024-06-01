@@ -719,3 +719,6 @@ efficiently restored via the command-line:
 Note that for this command the database should not run as a server.
 
 Please check `./bin/backup.sh --help` for available command-line options.
+
+
+Rebase git in old branches git pull --rebase origin master
