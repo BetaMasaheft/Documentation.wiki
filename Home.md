@@ -1,6 +1,6 @@
 Welcome to the ScAthiop wiki!
 
-This project wiki is used for [project](http://www1.uni-hamburg.de/ethiostudies/adw.html) workflow and development tracking, bug reporting and other development work.
+This project wiki is used for [project](https://www.betamasaheft.uni-hamburg.de/) workflow and development tracking, bug reporting and other development work.
 
 ### Specification
 A list of [Project requirements and specifications](spec) contains actual requirements and [user stories](stories). While a requirement should correspond to an discrete task which can be accomplished with few dependencies, a user story implies often many requirements. The team can add requirements and stories creating an item in the tables and the corresponding description. 
@@ -23,3 +23,4 @@ Please before you do anything have a look at this: http://www.wwp.northeastern.e
 Stick here anything you did not find a place for
 
 ### [TEI Workshop](teiworkshop)
+
