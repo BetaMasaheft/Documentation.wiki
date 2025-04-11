@@ -688,6 +688,14 @@ To recover from a corrupted index, perform the following steps:
 Please check `./bin/client.sh --help` for available command-line options,
 e.g., for supplying a username and password.
 
+WARNING
+
+Please make sure that the file and directory ownership of the data directory regarding user existdb and group existdb is set properly. For example, executing the commands above as user root will spoil the user and group ownership of files and directories.
+
+A suggested option is to chnage user and group ownership of files and directories in data by issuing the following command in the data directory
+`chown -R existdb:existdb *`
+
+
 ## Deleting all data in the database
 
 > **! WARNING: This really will delete the data in the database !**
