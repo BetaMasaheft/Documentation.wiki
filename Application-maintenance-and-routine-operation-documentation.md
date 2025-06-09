@@ -15,7 +15,15 @@ stop exist
 sudo systemctl stop exist-db
 ````
 
-wait that it finishes before running `sudo reboot`.
+wait that it finishes.
+
+switch to the data repository (currently `media/add/exist/exist2/data`) and delete all .`log` and .`lck `files.
+
+Then you can either restart exist-db 
+````
+sudo systemctl start exist-db
+````
+or restart the server by running `sudo reboot`.
 
 wait a minute and then ssh again.
 
